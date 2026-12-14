@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c181b">
 <title>飞越中大 · CUHK Campus Flight</title>
-<meta name="description" content="驾驶 CU-11 探索香港中文大学的三维校园。在线试玩、观看百万大道起降，或下载 4K 影片与离线游戏。">
+<meta name="description" content="驾驶 CU-11 探索香港中文大学的三维校园。在线驾驶，或滑动对比 20 组 4K 近景，查看梅云堂、逸夫科学大楼和百万大道。">
 <meta property="og:title" content="飞越中大 · CUHK Campus Flight">
 <meta property="og:description" content="驾驶 CU-11 飞过九所书院，在百万大道降落与起飞。">
 <meta property="og:type" content="website">
@@ -43,10 +43,11 @@ h1{font:700 clamp(56px,5.6vw,84px)/1.26 "Songti SC","Noto Serif CJK SC",STSong,S
 .intro p{font-size:clamp(16px,1.16vw,18px);line-height:1.95;color:var(--soft);max-width:24em;text-wrap:balance}
 .begin{grid-area:go;align-self:start;margin-top:32px}
 .actions{gap:20px}
-.launch{background:var(--gold);font-size:17px;font-weight:650;letter-spacing:.03em;color:#172124;min-height:56px;justify-content:center;gap:20px;padding:0 26px;border-radius:7px;flex:1;max-width:226px}
+.launch{white-space:nowrap;background:var(--gold);font-size:17px;font-weight:650;letter-spacing:.03em;color:#172124;min-height:56px;justify-content:center;gap:20px;padding:0 26px;border-radius:7px;flex:1;max-width:226px}
 .launch:hover{background:#ffe0af}
-.actions .guide{color:var(--soft);font-size:14px;display:inline-flex;gap:4px;align-items:center;min-height:44px}
+.actions .guide{font-weight:550;font-size:15px;display:inline-flex;gap:7px;align-items:center;min-height:44px;white-space:nowrap}
 .guide:hover{color:var(--gold)}
+.begin p a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .begin p{font-size:13px;margin-top:14px;color:var(--dim)}
 figure{grid-area:film}
 .frame{position:relative;isolation:isolate;aspect-ratio:16/9;background:#091214;border-radius:12px;box-shadow:0 20px 48px -26px #050a0d80}
@@ -57,7 +58,8 @@ video{display:block;width:100%;height:100%;aspect-ratio:16/9;border-radius:inher
 #fail{position:absolute;inset:0;background:#091214df;display:grid;place-content:center;padding:16px;text-align:center;font-size:14px}
 #fail a{color:var(--gold);text-decoration:underline}
 figcaption{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soft);margin-top:18px}
-figcaption span{font:11px var(--mono);letter-spacing:.075em;color:var(--dim)}
+figcaption a{display:inline-flex;align-items:center;gap:6px}
+figcaption a:hover{color:var(--gold)}
 .chapters{display:grid;grid-template-columns:repeat(3,1fr) 1.3fr 1fr;align-items:stretch;gap:8px;margin-top:12px}
 .step{flex-wrap:wrap;column-gap:9px;row-gap:3px;align-content:flex-start;position:relative;color:var(--soft);font-size:14px;text-align:left;border-top:2px solid #3c5456;line-height:1.55;min-height:48px;padding:10px 0 4px}
 .step time{font:12px var(--mono);color:var(--dim)}
@@ -110,7 +112,7 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
  .brand span{display:none}
  nav{gap:15px;font-size:13px}
  header button{padding:0 10px;min-height:36px;gap:5px}
- .hero{grid-template-columns:1fr;grid-template-areas:"text" "film" "go";gap:20px;padding:28px 0}
+ .hero{grid-template-columns:1fr;grid-template-areas:"text" "go" "film";gap:20px;padding:28px 0}
  .intro p{max-width:none;line-height:1.65;color:var(--soft)}
  .kicker{font-size:11px}
  h1{font-size:42px;margin:8px 0 5px}
@@ -143,6 +145,9 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
  header button{font-size:12px;padding:0 6px}
  .brand{font-size:11px;gap:6px}
  .brand svg{width:26px;height:26px}
+ .actions{gap:12px}
+ .actions .guide{font-size:14px}
+ .launch{padding:0 12px;gap:8px}
  .step{font-size:11px}
  .chapters{gap:4px}
 }
@@ -157,7 +162,7 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
 <header>
  <div class="brand">
   <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" stroke-dasharray="29 4.772"/><path d="M24 7q2.2 1.7 2 11l14 9v2l-14-4-.6 10 4.6 4v1l-6-1.4-6 1.4v-1l4.6-4-.6-10-14 4v-2l14-9q-.1-8.8 2-11Z" fill="currentColor" stroke="none" transform="rotate(24 24 24)"/></svg>
-  CUHK CAMPUS FLIGHT <span>V11</span>
+  CUHK CAMPUS FLIGHT <span>V12</span>
  </div>
  <nav aria-label="项目与分享">
   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight" aria-label="在 GitHub 查看项目"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg><span>GitHub</span></a>
@@ -167,17 +172,17 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
 <main>
  <div class="hero">
   <div class="intro">
-   <div class="kicker" lang="en">CU-11 · GRAND TOUR</div>
+   <div class="kicker" lang="en">CU-11 · CAMPUS FLIGHT</div>
    <h1>飞越中大</h1>
-   <p>驾驶 CU-11 环游香港中文大学，<br>飞过九所书院，在百万大道练习起降。</p>
+   <p>驾驶 CU-11 飞越香港中文大学的九所书院，在百万大道练习起降。</p>
   </div>
-  <figure aria-label="飞越中大演示影片">
+  <figure aria-label="飞越中大 V11 演示影片">
    <div class="frame">
-    <video id="tour" controls playsinline preload="none" poster="./poster.jpg" src="./preview.mp4" aria-label="飞越中大，1 分 48 秒飞行演示"></video>
+    <video id="tour" controls playsinline preload="none" poster="./poster.jpg" src="./preview.mp4" aria-label="飞越中大 V11，1 分 48 秒飞行演示"></video>
     <button id="start" hidden aria-label="播放飞行演示"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></svg></button>
     <div id="fail" hidden role="status">预览暂时无法播放。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4">下载 4K 原片</a></div>
    </div>
-   <figcaption>飞行演示<span>1080P &nbsp;/&nbsp; 01:48</span></figcaption>
+   <figcaption>V11 飞行演示 · 01:48<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4">下载 4K 原片<svg aria-hidden="true"><use href="#down"/></svg></a></figcaption>
    <div class="chapters" role="group" aria-label="跳到指定片段" hidden>
     <button class="step" data-at="0" aria-current="true"><time>00:00</time>启程</button>
     <button class="step" data-at="32"><time>00:32</time>未圆湖</button>
@@ -188,47 +193,47 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
   </figure>
   <div class="begin">
    <div class="actions">
-    <a class="launch" href="./v11/hd.html">4K 驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    <a class="guide" href="./v11/fly.html">轻量驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="launch" href="./v12/hd.html">4K 驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="guide" href="./compare/">4K 近景对比<svg aria-hidden="true"><use href="#arrow"/></svg></a>
    </div>
-   <p id="launchNote">原版支持 iPad 触控，按视野载入实景。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/README.md">驾驶指南 ↗</a></p>
+   <p id="launchNote">按视野加载 · 支持触控　<a href="./v12/">全量版</a>　<a href="./v11/fly.html">轻量驾驶</a></p>
   </div>
  </div>
  <section aria-labelledby="files">
   <div class="shelf">
-   <h2 id="files">下载与存档</h2>
-   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/ARCHIVE.md">全部版本<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+   <h2 id="files">下载 V12</h2>
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/ARCHIVE.md">版本存档<svg aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
   <div class="downloads">
-   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/archive/refs/heads/main.zip">
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v12/CUHK-Campus-v12.html">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12c2 0 2.5 2 3 5l1 6c.3 2.5-2.3 3.8-3.9 1.9L15 15H9l-3.1 3.9C4.3 20.8 1.7 19.5 2 17l1-6c.5-3 1-5 3-5Z"/><path d="M6 10.5h4M8 8.5v4M17.5 9h.1M15.5 12h.1" stroke-width="1.8"/></svg>
-    <div><strong>离线游戏</strong><small>当前版 ZIP · 含源码和地图</small></div>
+    <div><strong>离线游戏</strong><small>HTML · 单文件</small></div>
     <svg aria-hidden="true"><use href="#down"/></svg>
    </a>
-   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>
-    <div><strong>4K 飞行原片</strong><small>MP4 · 863 MiB</small></div>
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v12/CUHK-Campus-v12-Compare.html">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M12 2v20M8 10l-2 2 2 2m8-4 2 2-2 2"/></svg>
+    <div><strong>4K 近景对比</strong><small>HTML · 20 组同机位画面</small></div>
     <svg aria-hidden="true"><use href="#down"/></svg>
    </a>
-   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Source.zip">
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v12/CUHK-Campus-v12-Source.zip">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10m4.5-12.5-9-5"/></svg>
-    <div><strong>完整游戏源码</strong><small>ZIP · 458 MiB</small></div>
+    <div><strong>完整游戏源码</strong><small>ZIP · 含地图与照片</small></div>
     <svg aria-hidden="true"><use href="#down"/></svg>
    </a>
   </div>
-  <p class="hint">完整解压 ZIP，用桌面版 Chrome 打开 v11/index.html，选择刚解压的 v11 文件夹。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html">V11 原版单文件（622 MB）</a> · <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/tag/v11">分镜播放器与逐帧报告</a></p>
+  <p class="hint"><a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v12/CUHK-Campus-v12-Low-Pass.mp4">下载 V12 低空近景短片 · 30 秒 4K</a>　用浏览器打开离线游戏，选择「环校飞行」开始驾驶，或进入「校园近景」查看梅云堂的窗格与遮阳片。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v12/README.md">驾驶指南</a> · <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v12/REFERENCE-V12.md">34 张实景参考</a></p>
  </section>
 </main>
 <footer>
- <p>非官方校园模拟项目。部分校方影像的公开转载许可尚未确认。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/CREDITS.md">影像来源与许可</a> · <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/REFERENCES.md">地图数据</a></p>
- <span>CUHK CAMPUS FLIGHT &nbsp;/&nbsp; V11</span>
+ <p>非官方校园模拟项目。4K 指对比图的输出分辨率，部分立面按照片和测绘数据推算。部分校方影像的公开转载许可尚未确认。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v12/CREDITS.md">影像来源与许可</a> · <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v12/REFERENCES.md">地图数据</a></p>
+ <span>CUHK CAMPUS FLIGHT &nbsp;/&nbsp; V12</span>
 </footer>
 <script>
 if(location.protocol==='file:'){
  document.querySelector('.launch').href='./v11/index.html';
- document.querySelector('.guide').style.display='none';
- document.querySelector('.launch').firstChild.textContent='离线驾驶';
- document.getElementById('launchNote').textContent='请先完整解压，选择本机的 v11 文件夹。';
+ document.querySelector('.guide').href='./compare/index.html';
+ document.querySelector('.launch').firstChild.textContent='V11 离线启动器';
+ document.getElementById('launchNote').textContent='V12 离线游戏请使用下方单文件。V11 请选择解压后的 v11 文件夹。';
 }
 const video=document.getElementById('tour'), start=document.getElementById('start');
 const steps=[...document.querySelectorAll('.step')];

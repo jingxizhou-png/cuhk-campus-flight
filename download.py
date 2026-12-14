@@ -72,7 +72,7 @@ def download(row, folder):
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     choice = cli.add_mutually_exclusive_group(required=True)
-    choice.add_argument('--version', type=int, choices=range(1, 12))
+    choice.add_argument('--version', type=int, choices=range(8, 13))
     choice.add_argument('--all', action='store_true')
     cli.add_argument('--output', type=Path, default=Path('downloads'))
     options = cli.parse_args()
