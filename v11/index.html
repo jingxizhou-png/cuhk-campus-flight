@@ -2160,6 +2160,10 @@
           startup.textContent = '请先完整解压项目，再从 v11 文件夹打开 index.html。';
         };
         document.head.appendChild(helper);
+      } else if (new URLSearchParams(location.search).get('hd') === '1' &&
+                 !new URLSearchParams(location.search).has('full') &&
+                 (navigator.maxTouchPoints > 0 || matchMedia('(any-pointer: coarse)').matches)) {
+        location.replace('./hd.html' + (location.hash === '#smooth' ? '#smooth' : ''));
       } else if (new URLSearchParams(location.search).get('hd') !== '1' && location.hash !== '#smooth') {
         location.replace('./fly.html');
       } else {

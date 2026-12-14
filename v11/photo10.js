@@ -1,17 +1,19 @@
 import * as T from 'three';
+import { streaming, prepareMaterials } from './hd-files.js';
 const files = new Map();
 // Limit simultaneous full-resolution decodes. The largest photo alone is
 // 64 megapixels, even though only a small region is used by the GPU.
 const lanes = [Promise.resolve(), Promise.resolve()];
 async function decodePhoto(tex, name, crop) {
   const im = tex.image;
-  const url = globalThis.campusAssets
+  const plate=streaming ? (await prepareMaterials())(name) : null;
+  const url = plate ? URL.createObjectURL(plate.blob) : globalThis.campusAssets
     ? URL.createObjectURL(await campusAssets.read('photos/' + name))
     : './photos/' + name;
   try {
     im.src = url;
     await im.decode();
-    if (crop) {
+    if (crop && !plate) {
       const [x, y, w, h] = crop;
       const region = document.createElement('canvas');
       region.width = w;
@@ -19,7 +21,8 @@ async function decodePhoto(tex, name, crop) {
       region.getContext('2d', { alpha: false }).drawImage(im, x, y, w, h, 0, 0, w, h);
       tex.image = region;
     }
-    tex.userData.originalSize.set(tex.image.width, tex.image.height);
+    if (plate?.detail) tex.userData.detail=plate.detail;
+    tex.userData.originalSize.set(plate?.width ?? tex.image.width, plate?.height ?? tex.image.height);
     tex.needsUpdate = true;
   } catch (error) {
     throw Error('建筑照片加载失败 · ' + name, { cause: error });

@@ -1,3 +1,5 @@
+import {streaming} from './hd-files.js';
+import {streamEarth} from './hd-earth.js';
 import {survey} from './stream.js';
 import {engineeringClip11} from './engineering11.js';
 import {medClip11} from './med11.js';
@@ -30,28 +32,8 @@ function imageSize(data, start, length) {
   return [1024, 1024];
 }
 
-// The local coordinate system is east/up/south, in metres with the
-// University's map pin for the University Library as the horizontal origin.
-// Each texture is the original image stored in the LandsD b3dm, including
-// the UV mapping and baked colours of the aerial survey.
-export async function loadEarth(scene, notify, redraw) {
-  const [raw] = await Promise.all([survey(notify), loadSurfaces(), photosReady()]);
-  const last = tiles[tiles.length - 1];
-  if (raw.size !== last[1] + last[2] + last[3]) throw Error('地图与游戏版本不匹配');
-  const tour = { value: false };
-  const cast = roadShadow10;
-  const records = [];
-  let progress = 0;
-  const group = new T.Group();
-  group.userData.surveyBase = true;
-  scene.add(group);
-  async function mesh(r) {
-    const [name, off, sz, bytes, count, indices, wide, X, Y, Z, sx, sy, szv] = r;
-    const chunk = new Uint8Array(await raw.slice(off, off + sz + bytes).arrayBuffer());
-    const stream = new Blob([chunk.subarray(0, sz)])
-      .stream()
-      .pipeThrough(new DecompressionStream('deflate'));
-    const data = await new Response(stream).arrayBuffer();
+function tileGeometry(data, r) {
+    const [,,,,count,indices,wide,X,Y,Z,sx,sy,szv]=r;
     const point = new Uint16Array(data, 0, count * 3);
     const pos = new Float32Array(point.length);
     for (let i = 0; i < point.length; i += 3) {
@@ -72,9 +54,15 @@ export async function loadEarth(scene, notify, redraw) {
     g.setIndex(new T.BufferAttribute(idx, 1));
     g.computeBoundingSphere();
     g.computeBoundingBox();
+    return g;
+}
+
+function tileMaterial(tour, cast, distant = false) {
     const mat = new T.MeshBasicMaterial({ side: T.DoubleSide, toneMapped: false });
+    mat.vertexColors = !!distant;
     mat.onBeforeCompile = (shader) => {
       Object.assign(shader.uniforms, stoneMaps);
+      if (distant) shader.uniforms.hdOverview = { value: distant };
       shader.uniforms.scenic = tour;
       shader.uniforms.flyShadow = cast;
       shader.vertexShader =
@@ -85,6 +73,7 @@ export async function loadEarth(scene, notify, redraw) {
         );
 
       shader.fragmentShader =
+        (distant ? 'uniform sampler2D hdOverview;\n' : '') +
         detail9 +
         'varying vec3 surveyPosition; uniform bool scenic; uniform vec4 flyShadow;\n' +
         shader.fragmentShader.replace(
@@ -108,7 +97,20 @@ export async function loadEarth(scene, notify, redraw) {
     if(p.y>5.64 && p.y<11.65 && distance(p.xz,vec2(453.96,381.55))<3.68) discard;
     if(abs(p.x - (450.76 + .207 * (p.z-361.14))) < 1.16 && abs(p.z - 361.14) < 5.15 && p.y<5.2) discard;
     if(abs(p.x-47.67)<1.78 && abs(p.z-1.23)<3.78 && p.y>100.83 && p.y<105.5) discard;
-    #include <map_fragment>
+    #ifdef USE_COLOR
+      // Preserve fine roof and canopy detail between distant vertices.
+      vec3 albedo=sRGBTransferEOTF(vec4(vColor,1.)).rgb;
+      vec2 siteUV=(p.xz+vec2(800.,1024.))/2048.;
+      vec3 overhead=texture2D(hdOverview,siteUV).rgb;
+      vec3 normalLOD=normalize(cross(dFdx(p),dFdy(p)));
+      float roof=smoothstep(.23,.83,abs(normalLOD.y));
+      float same=1.-smoothstep(.18,.73,length(albedo-overhead));
+      if (dot(overhead,overhead)>.0002)
+        albedo=mix(albedo,overhead,(.24+.59*roof)*(.48+.52*same));
+      diffuseColor.rgb=albedo;
+    #else
+      #include <map_fragment>
+    #endif
     // Project the glider silhouette onto the actual survey surface along
     // the same direction as its sunlight, softening it with height.
     if(scenic && flyShadow.y>p.y){
@@ -149,7 +151,38 @@ export async function loadEarth(scene, notify, redraw) {
     if (!scenic) diffuseColor.rgb=clamp(c*1.046-vec3(.012,.014,.017),0.,1.);
    `,
         );
+      if (distant) shader.fragmentShader = shader.fragmentShader.replace('#include <color_fragment>','');
     };
+    return mat;
+}
+
+// The local coordinate system is east/up/south, in metres with the
+// University's map pin for the University Library as the horizontal origin.
+// Each texture is the original image stored in the LandsD b3dm, including
+// the UV mapping and baked colours of the aerial survey.
+export async function loadEarth(scene, notify, redraw) {
+  if (streaming) return streamEarth(scene, notify, redraw, {
+    tileGeometry, tileMaterial, imageSize, loadSurfaces, photosReady, cast: roadShadow10,
+  });
+  const [raw] = await Promise.all([survey(notify), loadSurfaces(), photosReady()]);
+  const last = tiles[tiles.length - 1];
+  if (raw.size !== last[1] + last[2] + last[3]) throw Error('地图与游戏版本不匹配');
+  const tour = { value: false };
+  const cast = roadShadow10;
+  const records = [];
+  let progress = 0;
+  const group = new T.Group();
+  group.userData.surveyBase = true;
+  scene.add(group);
+  async function mesh(r) {
+    const [name, off, sz, bytes] = r;
+    const chunk = new Uint8Array(await raw.slice(off, off + sz + bytes).arrayBuffer());
+    const stream = new Blob([chunk.subarray(0, sz)])
+      .stream()
+      .pipeThrough(new DecompressionStream('deflate'));
+    const data = await new Response(stream).arrayBuffer();
+    const g = tileGeometry(data, r);
+    const mat = tileMaterial(tour, cast);
     const obj = new T.Mesh(g, mat);
     obj.visible = false;
     obj.name = name;

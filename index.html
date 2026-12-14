@@ -188,10 +188,10 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
   </figure>
   <div class="begin">
    <div class="actions">
-    <a class="launch" href="./v11/fly.html">在线驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    <a class="guide" href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/README.md">驾驶指南<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="launch" href="./v11/hd.html">4K 驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="guide" href="./v11/fly.html">轻量驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
    </div>
-   <p id="launchNote">轻量版约 2.8 MB，支持 iPad 触控。进入后可选高清版。</p>
+   <p id="launchNote">原版支持 iPad 触控，按视野载入实景。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/README.md">驾驶指南 ↗</a></p>
   </div>
  </div>
  <section aria-labelledby="files">
@@ -226,6 +226,7 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
 <script>
 if(location.protocol==='file:'){
  document.querySelector('.launch').href='./v11/index.html';
+ document.querySelector('.guide').style.display='none';
  document.querySelector('.launch').firstChild.textContent='离线驾驶';
  document.getElementById('launchNote').textContent='请先完整解压，选择本机的 v11 文件夹。';
 }

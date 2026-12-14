@@ -1,4 +1,5 @@
 import * as T from 'three';
+import { streaming } from './hd-files.js';
 // Nine static shadow views, each with its own centre and width in survey metres.
 // A depth atlas lets window brows, steps and trees cast directional shadows
 // without redrawing the full campus for each frame.
@@ -14,7 +15,7 @@ const sites = [
   [163, 32, -639, 106],
 ];
 export function captureSun(renderer, world) {
-  const tile = renderer.capabilities.maxTextureSize >= 4096 ? 1280 : 640,
+  const tile = streaming ? 512 : renderer.capabilities.maxTextureSize >= 4096 ? 1280 : 640,
     n = tile * 3;
   const depth = new T.DepthTexture(n, n, T.UnsignedIntType);
   depth.minFilter = depth.magFilter = T.NearestFilter;

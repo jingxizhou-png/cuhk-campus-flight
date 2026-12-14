@@ -1,26 +1,38 @@
 import * as T from 'three';
 
+import { streaming, prepareMaterials } from './hd-files.js';
 export const surfaceNames = ['sky0','sky1','sky2'];
 export const stoneMaps = Object.fromEntries(surfaceNames.map((n) => ['u9' + n, { value: null }]));
 let ready;
 async function readMap(name) {
   let blob;
-  if (globalThis.campusAssets) {
+  if (streaming) {
+    blob = (await prepareMaterials())(name+'.jpg').blob;
+  } else if (globalThis.campusAssets) {
     blob = await campusAssets.read('mats/' + name + '.jpg');
   } else {
     const response = await fetch('./mats/' + name + '.jpg');
     if (!response.ok) throw new Error(name + ' material missing');
     blob = await response.blob();
   }
-  const image = await createImageBitmap(blob, {
+  let image;
+  if (streaming) {
+    const url=URL.createObjectURL(blob);
+    try {
+      image=new Image();
+      image.src=url;
+      await image.decode();
+    } finally { URL.revokeObjectURL(url); }
+  } else image = await createImageBitmap(blob, {
     imageOrientation: 'flipY',
     colorSpaceConversion: 'none',
     premultiplyAlpha: 'none',
   });
-  if (image.width !== 4096 || image.height !== 4096) throw new Error(name + ' must be 4K');
+  const size=streaming ? 1024 : 4096;
+  if (image.width !== size || image.height !== size) throw new Error(name + ' size mismatch');
   const tex = new T.Texture(image);
-  tex.name = 'CUHK / ' + name + ' 4096';
-  tex.flipY = false;
+  tex.name = 'CUHK / ' + name + ' ' + size;
+  tex.flipY = !!streaming;
   tex.wrapS = tex.wrapT = T.RepeatWrapping;
   tex.generateMipmaps = true;
   tex.minFilter = T.LinearMipMapLinearFilter;
