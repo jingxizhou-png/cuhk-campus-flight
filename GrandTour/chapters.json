@@ -1,0 +1,112 @@
+[
+  {
+    "start": 0,
+    "cn": "飛越中大",
+    "en": "CUHK GRAND TOUR"
+  },
+  {
+    "start": 4,
+    "cn": "吐露港公路",
+    "en": "TOLO HIGHWAY   /   APPROACH"
+  },
+  {
+    "start": 8,
+    "cn": "接地滑跑",
+    "en": "GROUND ROLL"
+  },
+  {
+    "start": 12,
+    "cn": "抬輪離地",
+    "en": "LIFT OFF"
+  },
+  {
+    "start": 16,
+    "cn": "連續反向轉彎",
+    "en": "UNIVERSITY MALL   /   S-TURNS"
+  },
+  {
+    "start": 22,
+    "cn": "盤旋爬升",
+    "en": "LOWER CAMPUS   /   CLIMBING TURN"
+  },
+  {
+    "start": 28,
+    "cn": "雙座輕型機",
+    "en": "CU–11   /   AIR TO AIR"
+  },
+  {
+    "start": 32,
+    "cn": "未圓湖",
+    "en": "LAKE AD EXCELLENTIAM   /   CHUNG CHI"
+  },
+  {
+    "start": 38,
+    "cn": "崇基禮拜堂",
+    "en": "CHUNG CHI COLLEGE CHAPEL"
+  },
+  {
+    "start": 44,
+    "cn": "工程學大樓",
+    "en": "ENGINEERING BUILDINGS"
+  },
+  {
+    "start": 50,
+    "cn": "科學館",
+    "en": "UNIVERSITY SCIENCE CENTRE"
+  },
+  {
+    "start": 56,
+    "cn": "敬文書院",
+    "en": "C.W. CHU COLLEGE   /   THE COURTYARD"
+  },
+  {
+    "start": 62,
+    "cn": "新亞書院",
+    "en": "NEW ASIA   /   AMPHITHEATRE"
+  },
+  {
+    "start": 68,
+    "cn": "聯合書院",
+    "en": "UNITED COLLEGE   /   THE LADY TOWER"
+  },
+  {
+    "start": 74,
+    "cn": "百萬大道 · 進場降落",
+    "en": "UNIVERSITY MALL   /   TOUCHDOWN"
+  },
+  {
+    "start": 80,
+    "cn": "百萬大道 · 接地滑行",
+    "en": "UNIVERSITY MALL   /   ROLL TO A STOP"
+  },
+  {
+    "start": 84,
+    "cn": "百萬大道 · 加速起飛",
+    "en": "UNIVERSITY MALL   /   TAKEOFF"
+  },
+  {
+    "start": 88,
+    "cn": "飛越大學圖書館",
+    "en": "UNIVERSITY LIBRARY   /   CLIMB OUT"
+  },
+  {
+    "start": 92,
+    "cn": "俯衝進場",
+    "en": "TOLO HIGHWAY   /   DESCENT"
+  },
+  {
+    "start": 96,
+    "cn": "低空拉起",
+    "en": "CUHK MEDICAL CENTRE   /   PULL UP"
+  },
+  {
+    "start": 100,
+    "cn": "越過山脊",
+    "en": "NEW ASIA   /   OVER THE RIDGE"
+  },
+  {
+    "start": 104,
+    "cn": "香港中文大學",
+    "en": "THE CHINESE UNIVERSITY OF HONG KONG"
+  }
+]

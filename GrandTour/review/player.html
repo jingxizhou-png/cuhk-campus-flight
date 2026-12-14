@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>飞越中大 · CUHK Grand Tour</title>
+<style>
+:root{--bg:#101819;--panel:#192425;--dim:#a8baba;--soft:#7e9c9c;--text:#eff4ee;--line:#314143;--gold:#ffd58a;--mint:#a3e0c4;--mono:'SFMono-Regular',Consolas,monospace;--bar:clamp(285px,24vw,352px)}
+*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--bg);font:14px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}main{width:min(95vw,calc(142vh + var(--bar)),1790px);margin:auto}
+header,.row,.tools,.transport,.options,.brand,footer,.buttons{display:flex;align-items:center;gap:12px}header,.row,footer,.tools{justify-content:space-between}
+header{padding:20px 0 18px;gap:16px}.brand{gap:14px}h1,h2,h3,p{margin:0}small{font-size:12px;color:var(--dim)}h1{font:600 25px/1.35 'Songti SC','Songti TC',Georgia,serif;letter-spacing:2px}h1 span{font:italic 22px Georgia,serif;letter-spacing:.02em;color:var(--gold);margin-left:10px}h2{font-size:16px;letter-spacing:.04em}h3{font-weight:500;font-size:14px}
+.logo{width:45px;height:45px;color:var(--gold)}.kicker{font:10px/1.3 var(--mono);color:var(--dim);letter-spacing:.13em;margin-top:5px}
+a,button,input,select{color:inherit;font:inherit;cursor:pointer;accent-color:var(--gold)}a{text-decoration:none}button,select,input{background:transparent;padding:0;border:0;border-radius:6px}
+button:hover,select:hover,a:hover{color:var(--gold);background:#ffffff09}button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.line{display:inline-flex;align-items:center;gap:6px;justify-content:center;padding:7px 12px;border-radius:6px;border:1px solid var(--line);font-size:13px}
+svg{display:block;width:18px;height:18px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+#deck{display:grid;grid-template-columns:minmax(0,1fr) var(--bar);gap:18px}
+#screen,aside,#report{background:var(--panel);border-radius:12px;overflow:hidden;border:1px solid #2c3c3e}
+#picture{position:relative;aspect-ratio:16/9;background:#070f10;isolation:isolate}video{display:block;width:100%;height:100%;position:absolute;inset:0;cursor:pointer;object-fit:contain}
+#cover{position:absolute;top:50%;left:50%;padding:18px;transform:translate(-50%,-50%);border-radius:50%;background:#071416ba;backdrop-filter:blur(9px);border:1px solid #f9ffff75;color:white}
+#cover svg{width:27px;height:27px}#cover:hover{transform:translate(-50%,-50%) scale(1.06)}
+#miss{position:absolute;inset:0;display:grid;text-align:center;place-content:center;padding:20px;background:linear-gradient(150deg,#223639,#101a1b)}
+#miss p{color:var(--dim);max-width:400px;margin:6px auto 14px}#load{justify-self:center}
+#control{padding:5px 16px 12px}#timeline{height:30px;display:flex;align-items:center;position:relative}#rail{position:absolute;left:6px;right:6px;background:#46585a;height:5px;pointer-events:none;border-radius:3px}
+#band,#progress{height:100%;border-radius:3px;position:absolute}#band{background:#aa915e}#progress{background:var(--gold)}
+#ticks b{position:absolute;width:2px;height:7px;top:-1px;background:var(--panel)}
+#seek{-webkit-appearance:none;appearance:none;position:relative;width:100%;margin:0;height:22px}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px #13191944}#seek::-moz-range-thumb{background:var(--gold);border:0}
+.tools{gap:8px}.transport,.options,.buttons{gap:6px}
+.icon{width:34px;height:34px;flex:none;display:grid;place-items:center}#play{background:var(--gold);color:#152022;border-radius:50%;width:36px;height:36px;margin-right:3px}
+#stamp,#frame,#max,#fine{font:13px var(--mono);white-space:nowrap}#stamp{margin-left:6px}#max,#fine{color:var(--dim)}
+#frame{text-align:center;width:60px;height:30px;padding:4px;background:#101819;border:1px solid var(--line);cursor:text;-moz-appearance:textfield}
+input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+#speed{padding:3px;font-size:13px}#steps{display:flex;gap:6px;align-items:center;color:var(--dim)}
+aside{position:relative;min-width:0}.sidebar{position:absolute;inset:0;display:flex;flex-direction:column}#chapters{overflow:auto;overscroll-behavior:contain;padding:0 8px 9px;scrollbar-width:thin;scrollbar-color:#455658 transparent}
+.sidehead{padding:14px 17px 7px}#shotCount{font:12px var(--mono);color:var(--dim)}#chapters button{display:flex;align-items:center;width:100%;padding:9px 10px;gap:11px;text-align:left}
+#chapters button[aria-current=true]{background:#304341;color:#fff}#chapters button[aria-current=true] .time{color:var(--mint)}
+#chapters .time{font:12px var(--mono);color:var(--dim)}#chapters .focus .time{color:var(--gold)}
+#chapters strong{font-weight:500;line-height:1.4}#chapters small{display:block;line-height:1.3;font-size:10px;letter-spacing:.04em;margin-top:3px;overflow-wrap:anywhere}
+#mall{background:linear-gradient(105deg,#413829,#312f28);padding:16px 17px;color:var(--gold);border-bottom:1px solid #e4aa5540}#mall h2{font-size:17px}
+#mall .time{font:12px var(--mono)}#events{display:flex;gap:7px;margin-top:12px}#events button{padding:6px 4px;flex:1;line-height:1.4;background:#171b199e;border:1px solid #eec68740;font-size:13px}
+#events button:hover,#events button.active{background:var(--gold);color:#2a251b}#events span{display:block;font:11px var(--mono);opacity:.82;margin-top:4px}
+#mobile{display:none}
+#instruments{display:grid;grid-template-columns:1.8fr 1.15fr 1fr .95fr 1.25fr;align-items:center;margin:17px 0 19px;gap:0}
+.item{padding:2px clamp(10px,1.8vw,32px);min-width:0;border-left:1px solid var(--line)}.item:first-child{padding-left:3px;border:0}.item b{display:block;font:500 20px/1.5 var(--mono);white-space:nowrap}
+#shotName{font-family:inherit;font-size:17px;overflow-wrap:anywhere;white-space:normal}#wheels{font:500 16px/1.8 inherit;font-family:inherit;font-size:16px}
+.item small{display:block;font-size:12px}.att{display:flex;gap:10px;align-items:center}.att svg{height:49px;width:49px;color:var(--mint);flex:none}
+#report{padding:18px 22px}#report .row{flex-wrap:wrap;gap:8px}#ok{color:var(--mint);font-size:13px;font-weight:500}
+#report h2{font-size:18px}#analysis{display:grid;grid-template-columns:1fr minmax(255px,32%);gap:25px;align-items:center;margin:16px 0}
+#plot{width:100%;height:116px;display:block;cursor:crosshair;touch-action:pan-y}
+#facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}#facts b{display:block;font:17px/1.4 var(--mono)}#facts small{display:block;font-size:12px}
+#zone{min-width:0}#zone small{font:11px var(--mono)}.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap;text-align:right}
+th,td{font-weight:400;padding:6px 11px;border-top:1px solid var(--line)}td{font-family:var(--mono)}th{color:var(--dim)}th:first-child,td:first-child{text-align:left}
+tr.on{background:#ffd58a13;color:var(--gold)}tbody tr{cursor:pointer}tbody tr:hover{background:#ffffff09}
+details{color:var(--dim);margin-top:14px;font-size:13px;padding-top:12px;border-top:1px solid var(--line)}summary{cursor:pointer;color:var(--text)}details p{margin-top:8px}code{overflow-wrap:anywhere;color:var(--mint)}
+footer{padding:18px 0 27px;color:var(--dim);font-size:12px;flex-wrap:wrap}footer button{color:var(--mint)}
+@media(max-width:1120px){.att svg{width:37px;height:37px}.transport,.options{gap:3px}#fine{display:none}#control{padding:3px 10px 11px}.item b{font-size:17px}.item small{font-size:11px}#deck{gap:10px}}
+@media(max-width:960px){
+main{width:min(96vw,870px)}#deck{display:flex;flex-direction:column}.sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;align-items:center}#chapters,.sidehead{display:none}#mobile{display:block;padding:12px 16px;min-width:0}#pick{width:100%;max-width:100%;border:1px solid var(--line);padding:9px;font-size:14px;margin-top:5px}
+#mall{padding:12px;border:0}#events{margin-top:8px}#events span{display:none}.item{padding:0 11px}#instruments{grid-template-columns:1.6fr 1.1fr 1fr .8fr 1fr}.att svg{display:none}
+}
+@media(max-width:680px){
+main{width:100%}header{padding:14px 12px}.logo{width:33px;height:33px}.brand{gap:8px}h1{font-size:20px}h1 span{font-size:17px;display:block;margin:0}.kicker,#toQA,#max{display:none}
+#screen,#report,aside{border-radius:0;border-inline:0}#deck{gap:0}#cover{padding:13px}#cover svg{width:19px;height:19px}#control{padding:1px 10px 10px}
+.tools{gap:3px;flex-wrap:wrap}.transport,.options{gap:2px}.icon{width:30px;height:34px}#stamp{font-size:12px;margin-left:2px}#play{width:31px;height:31px}
+#frame{width:46px;font-size:14px}#steps{gap:3px;font-size:12px}#speed{font-size:12px;width:52px;padding:2px}
+.sidebar{display:flex;align-items:stretch}#mobile{display:flex;align-items:center;gap:10px;order:-1;padding:8px 12px}#mobile small{white-space:nowrap}#pick{flex:1;min-width:0;width:0;margin:0;font-size:14px;padding:7px}#mall{display:flex;gap:7px;justify-content:space-between;align-items:center}#mall h2{font-size:14px}#events{margin:0;gap:4px}#events button{padding:8px;font-size:13px;white-space:nowrap}#mall .time{display:none}
+#instruments{grid-template-columns:repeat(4,1fr);margin:12px 5px 14px}#current{display:none}.item:nth-child(2){border:none}.item{padding:0 6px;text-align:center}.item b,#wheels{font-size:14px}.att{justify-content:center}
+#report{padding:14px 12px}#analysis{display:block;margin:10px 0}#plot{height:96px}#facts{grid-template-columns:1fr 1fr 1fr 1fr;gap:3px;margin-top:12px}#facts b{font-size:14px}#facts small{font-size:10px}th,td{padding:7px 10px}footer{padding:14px 12px}.line{padding:6px 9px;font-size:12px}#report h2{font-size:16px}#ok{font-size:12px}
+}
+@media(max-width:390px){#stamp{display:none}#speed{width:46px}#report .row{gap:5px}.item b,#wheels{font-size:13px}.item small{font-size:10px}.item{padding-inline:3px}#facts small{font-size:10px}#mall .row{gap:0}#miss p{margin:4px auto 8px;font-size:12px}}
+@media(max-width:680px){th:nth-child(n+5),td:nth-child(n+5){display:none}th,td{padding-inline:6px}}
+@media(max-width:355px){table{font-size:12px}th,td{padding-inline:4px}#facts small{font-size:9px}}
+#flyMall{display:block;width:100%;padding:9px 2px;background:var(--gold);color:#251f17;font-weight:600;margin-top:10px;font-size:13px;line-height:1.4}#flyMall:hover{filter:brightness(1.1)}
+#credits a{color:#d9bb83;text-decoration:underline;text-underline-offset:.2em}
+#credits p{max-width:960px;line-height:1.85}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">
+<svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" stroke-dasharray="29 4.772"/><path d="M24 7q2.2 1.7 2 11l14 9v2l-14-4-.6 10 4.6 4v1l-6-1.4-6 1.4v-1l4.6-4-.6-10-14 4v-2l14-9q-.1-8.8 2-11Z" fill="currentColor" stroke="none" transform="rotate(24 24 24)"/></svg>
+<div><h1>飞越中大<span>Grand Tour</span></h1><div class="kicker">CUHK　/　CU-11　·　4K UHD　·　30 FPS</div></div></div>
+<div class="buttons"><a class="line" id="toQA" href="#report">逐帧报告 ↓</a><a class="line" id="openFilm" target="_blank" rel="noopener">打开原片 ↗</a></div>
+</header>
+<div id="deck">
+<div id="screen">
+<div id="picture">
+<video id="film" playsinline preload="auto" aria-label="香港中文大学飞越中大"></video>
+<button id="cover" aria-label="播放影片"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 3l15 9-15 9z"/></svg></button>
+<div id="miss" hidden><h2>选择本地影片</h2><p id="reason"></p><button class="line" id="load">选取 MP4 文件</button></div>
+</div>
+<div id="control">
+<div id="timeline"><div id="rail"><div id="band"></div><div id="progress"></div><div id="ticks"></div></div><input id="seek" type="range" min="0" step="1" value="0" aria-label="定位至指定帧"></div>
+<div class="tools">
+<div class="transport">
+<button id="play" class="icon" aria-label="播放"></button>
+<button class="icon" id="prev" aria-label="上一帧" title="上一帧 · ←"><svg viewBox="0 0 24 24"><path d="M5 5v14m14-13L9 12l10 6z"/></svg></button>
+<button class="icon" id="next" aria-label="下一帧" title="下一帧 · →"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 6l10 6-10 6z"/></svg></button>
+<span id="stamp"></span><span id="fine"></span>
+</div>
+<label id="steps">帧号<input id="frame" type="number" min="0" inputmode="numeric" value="0"><span id="max"></span></label>
+<div class="options">
+<select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+<button id="mute" class="icon" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+<button id="full" class="icon" aria-label="全屏播放"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+</div>
+</div></div></div>
+<aside><div class="sidebar">
+<div id="mall"><div class="row"><h2>百万大道 · 起降</h2><span class="time" id="interval"></span></div><div id="events"></div><button id="flyMall" type="button" title="从 1 分 14 秒播放">▶　从百万大道进场开始播放</button></div>
+<div class="sidehead row"><h2>分镜目录</h2><span id="shotCount"></span></div>
+<nav id="chapters" aria-label="逐镜选择"></nav><label id="mobile"><small>分镜目录</small><select id="pick"></select></label>
+</div></aside>
+</div>
+<div id="instruments">
+<div class="item" id="current"><small id="shotLabel"></small><b lang="zh-HK" id="shotName"></b></div>
+<div class="item att"><svg viewBox="-24 -24 48 48" aria-hidden="true"><circle r="22" stroke="#41595a"/><path d="M-21 0h5M16 0h5M0-21v4" stroke="#c4d2cb"/><g id="bankDial"><path d="M-16 0h11l5 3 5-3h11M0-2v-6" stroke-width="2.5"/></g></svg><div><small>机体坡度</small><b id="bank"></b></div></div>
+<div class="item"><small id="units">速度 · km/h</small><b id="velocity"></b></div>
+<div class="item"><small>俯仰角</small><b id="pitch"></b></div>
+<div class="item"><small>起落架</small><b id="wheels"></b></div>
+</div>
+<section id="report">
+<div class="row"><h2>逐帧报告</h2><span id="ok"></span><button class="line" id="save">导出 CSV ↓</button></div>
+<div id="analysis"><div id="zone"><div class="row"><small>边缘细节 · 拉普拉斯均方根</small><small id="plotTime"></small></div><canvas id="plot" role="img" aria-label="全片逐帧细节曲线，点击可定位"></canvas></div>
+<div id="facts"><div><small>拉普拉斯</small><b id="lap"></b></div><div><small>Sobel</small><b id="sobel"></b></div><div><small>边缘占比</small><b id="edges"></b></div><div><small>机体投影界限</small><b id="extent"></b></div></div></div>
+<div class="scroll"><table><thead><tr><th>帧号</th><th>时间 / 秒</th><th>坡度 / °</th><th>速度 / km/h</th><th>拉普拉斯</th><th>Sobel</th><th>边缘占比</th><th>平均亮度</th></tr></thead><tbody id="records"></tbody></table></div>
+<details><summary>检测范围、读数与文件校验</summary>
+<p id="note"></p><p>视频按原尺寸逐帧解码，核对分辨率、时间戳、亮度、边缘强度与相邻帧变化。亮度统计排除底部 150 行及卷积边缘。曲线随镜头内容、运动和压缩而变化。4K 指成片画幅，无法据此保证每面墙或每棵树都有 4K 的实测细节。</p>
+<p id="projection"></p><p>百万大道从进场到飞越图书馆使用同一段飞行模拟，四个镜头之间保持速度、轮胎转动和起落架状态。片头与片尾各 4 秒为预设摄影路径。百万大道两侧行道树和地面阴影针对本片的近距离拍摄做了补充，个别背景仍受航测遮挡和原片清晰度限制。</p><p id="digest"></p>
+</details>
+<details id="credits"><summary>配乐、地图与建筑实景来源</summary><p>原创配乐《Crosswind Eleven · Campus Tour》，包括合成发动机声、风噪和机轮摩擦声。</p><p>建筑与地形来自 CUHK Campus V11 游戏场景。影像仅供本地预览，部分原片未确认公开发布许可。</p><p>楼体坐标、主要外墙退进、层高范围与屋顶结构根据<a href="https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models" target="_blank" rel="noopener">香港地政总署三维测绘</a>剖面估算。用<a href="https://cuhk.edu.hk/chinese/images/campus/campus-map.pdf" target="_blank" rel="noopener">校方地图</a>和<a href="https://www.history.cuhk.edu.hk/internal/events/2009_NIH/Image/map_fung_king_hey.jpg" target="_blank" rel="noopener">历史系路线图</a>核对楼名和位置。以下四张原始 JPEG 直接用于三维投影。各面按相片可见范围分段校正透视，遮挡位置使用同楼窗格补齐。</p><p>**田家炳樓**　tower-tin.jpg，1740 × 2223。Citobun 摄于 2014 年 1 月 22 日，<a href="https://commons.wikimedia.org/wiki/File:Tin_Ka_Ping_Building.jpg" target="_blank" rel="noopener">Tin Ka Ping Building.jpg</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>。原图未改，田家炳楼的投影改编同样按 CC BY-SA 3.0 提供。以拍摄当时的西、南面代替测绘时的施工脚手架，校正顶层白墙、中部窗带和裙楼。棕榈树、旗杆遮挡范围以及东、北两面的窗列由其他可见楼层推算。楼顶机房和门篷为近似，未确认现时装修配色。</p><p>**馮景禧樓**　tower-fung.jpg，4000 × 1800。<a href="https://www.cuhk.edu.hk/ics/clrc/pgforum/info_venue.html" target="_blank" rel="noopener">中大中国语言学研究中心会场指引</a>内的<a href="https://www.cuhk.edu.hk/ics/clrc/pgforum/images/04.jpg" target="_blank" rel="noopener">北侧入口实拍</a>用于校正楼梯间、入口雨篷、空调架及两组窗带。南侧仅能从测绘判读外形，使用北侧办公室外墙推算，停车区遮挡的低层亦为近似。</p><p>**李兆基樓**　tower-lsk.jpg，1024 × 838。<a href="https://webapp1.law.cuhk.edu.hk/2017conference/1117/conf/venue.php" target="_blank" rel="noopener">中大法律学院会议页</a>的<a href="https://webapp1.law.cuhk.edu.hk/2017conference/1117/conf/images/LSK.jpg" target="_blank" rel="noopener">东南角实拍</a>用于楼名、转角玻璃、悬挑体和基座百叶。另用 tower-lsk-north.jpg，2048 × 1365，<a href="https://hkier.cuhk.edu.hk/en/cgc" target="_blank" rel="noopener">香港教育研究所</a>的<a href="https://hkier.cuhk.edu.hk/img/8dbb038f-6357-4c9d-83a1-ffee4323fcfe/DSC03720.jpg?crop=2048%2C1365%2C0%2C0&amp;fit=max&amp;fm=jpg&amp;q=80" target="_blank" rel="noopener">东北面实拍</a>校正北侧绿藤、东面横窗和幕墙。保留原连桥，树木遮挡处与连桥下方按相邻窗带估算。西面及相邻李達三樓沿用测绘。</p><p>mall-pao-west.jpg，2183 × 1465。<a href="https://commons.wikimedia.org/wiki/File:Sui_Loong_Pao_Building_2014-01.jpg" target="_blank" rel="noopener">Sui Loong Pao Building 2014-01</a>，Citobun，<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>。按西立面的三排窗、窗罩与凹槽构建几何，分开取样窗玻璃与墙身。东侧用航测轮廓和西侧对应开口推算。</p><p>mall-pao-south.jpg，3264 × 2448。<a href="https://commons.wikimedia.org/wiki/File:5._Student_Boycott_(15382119395" target="_blank" rel="noopener">5. Student Boycott</a>.jpg)，Michelle Lai Lai，<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>。只投影画面右上方无遮挡的兆龙楼玻璃窗，树冠、摄影器材和人群未映射到墙面。北侧和底层以同楼可见窗格为参照重复采样。另参考<a href="https://cu-uar.blogspot.com/2017/10/sui-loong-pao-building-then-and-now.html" target="_blank" rel="noopener">中大大学档案馆的正面照片</a>核对各层的窗格分组，该页照片未打包。</p><p>mall-pichiu.jpg，9248 × 6936。<a href="https://commons.wikimedia.org/wiki/File:2023年8月-碧秋樓A.jpg" target="_blank" rel="noopener">2023年8月-碧秋樓A</a>，建園春秋，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>。原图转角右侧的窗带以 896 × 2496 像素矩形读入 GPU，保持像素一一对应。楼层与开口按航测对位，楼梯间、两端与树后窗格依照同楼照片估算。对应窗帘、反光会重复。</p><p>mall-shaw.jpg，1990 × 1330。<a href="https://commons.wikimedia.org/wiki/File:Sir_Run_Run_Shaw_Hall.jpg" target="_blank" rel="noopener">Sir Run Run Shaw Hall</a>，Citobun，<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>。邵逸夫堂的悬挑面板、格栅和题字分别做透视映射，挑梁有独立进深。侧后方的舞台塔、装卸区与屋顶保留航测模型。另参照<a href="https://www.shawfoundationhk.org/uploads/project-cuhk-sir-run-run-shaw-hall.jpg" target="_blank" rel="noopener">邵氏基金会近照</a>，该页照片未打包。</p><p>science-main.jpg 由 Will629 拍攝，<a href="https://commons.wikimedia.org/wiki/File:CUHK_University_Mall_20221024.jpg" target="_blank" rel="noopener">CUHK University Mall 20221024</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>。採用維基共享資源提供的 3840 × 2880 JPEG，原攝影檔 4000 × 3000。分段校正校徽、弧形前緣、深窗、欄板、挑底及側翼的水平帶窗。立面以實景整理，略去臨時橫額。南北翼外牆重用同一相片中可辨認的側翼模組，並按航測分別定位圓柱。雙螺旋梯、承托、門廳及鋪地按比例重建。另查對 <a href="https://www.sosbrutalism.org/cms/18861501" target="_blank" rel="noopener">SOSBrutalism 的建築影像</a>，未將該網站相片打包。</p><p>science-medletters.jpg 與 science-medarch.jpg 由 Biomedicinal 拍攝，<a href="https://commons.wikimedia.org/wiki/File:Cuhk_medical_bldg_1.jpg" target="_blank" rel="noopener">Cuhk medical bldg 1</a> 及 <a href="https://commons.wikimedia.org/wiki/File:Cuhk_medical_bldg_2.JPG" target="_blank" rel="noopener">Cuhk medical bldg 2</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>。前者用在窗組和中英樓名，後者用在下層的拱廊。原始攝影只有 633 × 416 及 640 × 480。採用網站提供的 1280 像素寬預覽，預覽沒有增加原照細節。按航空測繪重排 18 跨窗屏、混凝土窗框及遮陽板。背面沿用同樓的窗扇、拱廊實景片段，未能核實各扇窗的實際開關和幕簾狀況。另查閱<a href="https://www.med.cuhk.edu.hk/facilities/choh-ming-li-basic-medical-sciences-building" target="_blank" rel="noopener">中大醫學院大樓資料</a>。</p><p>yia-court.jpg，2000 × 1606。<a href="https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/TITB-01.jpg" target="_blank" rel="noopener">校园发展处庭院原图</a>。用于康本国际学术园西侧开间与遮阳片的定位及纹理。东面按同楼可见开间推算。栏杆、部分反光和室内窗帘会重复。</p><p>yia-overview.jpg，960 × 720。<a href="https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/TITB.jpg" target="_blank" rel="noopener">校园发展处双楼远景</a>。从同一张实拍中分别读取两栋楼的对应区域，应用于康本国际学术园顶部、侧面及伍何曼原楼的东南面和侧翼。局部可用像素很少，新增网格、百叶和悬挑构件补充轮廓。校方图片版权归相关权利人。两图见<a href="https://www.cdo.cuhk.edu.hk/portfolio/yasumoto-international-academic-park-and-wu-ho-man-yuen-building/" target="_blank" rel="noopener">项目页</a>。</p><p>cyt-street.jpg，4000 × 3000。<a href="https://commons.wikimedia.org/wiki/File:HK_STD_%E6%B2%99%E7%94%B0_Sha_Tin_%E9%A6%AC%E6%96%99%E6%B0%B4_Ma_Liu_Shui_%E6%BE%A4%E7%A5%A5%E8%A1%97_Chak_Cheung_Street_CUHK_Cheng_Yu_Tung_Building_n_KMB_bus_stop_n_Hyatt_Regency_June_2025_R12S_01.jpg" target="_blank" rel="noopener">郑裕彤楼，2025 年 6 月</a>，Littootze 622 Miammoel，<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>。按塔楼北面十段弧线分面投影，平面玻璃、楼名与立柱分层处理，街灯等遮挡处重复使用同楼开间。背面未补拍。</p><p>eng-pair.jpg · <a href="https://commons.wikimedia.org/wiki/File:CUHK_engineering_buildings.JPG" target="_blank" rel="noopener">CUHK engineering buildings.JPG</a> · Citobun · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> · 2256 × 1496。兩座工程樓南立面，何善衡上部四組淺色板牆、狹窗與兩翼開窗，蒙民偉兩翼窗帶、中央連廊和綠色玻璃。</p><p>eng-shb.jpg · <a href="https://commons.wikimedia.org/wiki/File:CUHK_SHB.JPG" target="_blank" rel="noopener">CUHK SHB.JPG</a> · Tlrmq · <a href="https://creativecommons.org/licenses/by-sa/2.5/" target="_blank" rel="noopener">CC BY-SA 2.5</a> · 2736 × 3648。何善衡北面左翼及入口上方，西面幕牆亦取自此樓玻璃窗。</p><p>eng-bridge.jpg · <a href="https://commons.wikimedia.org/wiki/File:CUHK_SHB_Bridge.JPG" target="_blank" rel="noopener">CUHK SHB Bridge.JPG</a> · Tlrmq · <a href="https://creativecommons.org/licenses/by-sa/2.5/" target="_blank" rel="noopener">CC BY-SA 2.5</a> · 3648 × 2736。何善衡北面天橋所見上層板牆及低層入口。晚間門廳光照保留於照片內。</p><p><a href="https://www.cuhk.edu.hk/ugallery/images/milestones/1990s/1991-engineering.jpg" target="_blank" rel="noopener">香港中文大學校史館</a>及<a href="https://phdforum.se.cuhk.edu.hk/2016/images/cuhk_erb.jpg" target="_blank" rel="noopener">中大工程樓群</a>照片只作東側出挑框架、橫窗和背向核心筒位置參考，未打包。</p><p>北面用《南华早报》<a href="https://www.scmp.com/news/hong-kong/health-environment/article/3169054/coronavirus-hong-kong-500-sample-collection" target="_blank" rel="noopener">2022 年报道</a>的<a href="https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2022/03/03/816dfc0a-a577-494e-8d4f-bfa59a07377d_0c42f09f.jpg" target="_blank" rel="noopener">西北侧航拍</a>，文件 med-north.jpg，2000 × 1333。依照片校正伍宜孙伉俪楼、陈廷骅基金会大楼、赛马会医疗大楼及中央标志。</p><p>南面及西面用《南华早报》<a href="https://www.scmp.com/news/hong-kong/health-environment/article/3298775/university-hospital-hong-kong-seeks-more-time-repay-hk4-billion-loan" target="_blank" rel="noopener">2025 年报道</a>的<a href="https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2025/02/14/d3fa3b71-fdf7-4862-92a6-b065507e6737_dad77e72.jpg" target="_blank" rel="noopener">西南侧航拍</a>，文件 med-south.jpg，4095 × 2730。分段校正朝车站的楼名、外墙百叶、入口和南面玻璃幕墙。</p><p>东面用《香港商报》<a href="https://www.hkcd.com/userfiles/1608284670.jpg" target="_blank" rel="noopener">东南角航拍</a>，文件 med-east.jpg，2048 × 1150。校正朝公路的双翼窗带、侧墙楼名和露台。</p><p><a href="https://cuhk.edu.hk/chi/yue20/info_directions.html" target="_blank" rel="noopener">香港中文大學第二十屆國際粵方言研討會交通指引</a>刊载了从大学站 A、C 出口朝向利黄瑶璧楼的<a href="https://cuhk.edu.hk/chi/yue20/ELB.jpg" target="_blank" rel="noopener">原始实景照片</a>。存档为 est.jpg，原图 5312 × 2988 像素，EXIF 显示拍摄日期为 2015 年 11 月 11 日。主体白色窗带、中央红褐色竖带及两端楼梯可辨，底层部分被树遮挡，背面不可见。网页未列出摄影者或开放授权，版权归原权利人，未确认公开再分发许可。</p><p><a href="https://www.avsu.cuhk.edu.hk/cache/img/8b1dc13b46f33c45283382e1e0752200.jpg" target="_blank" rel="noopener">信和樓入口与庭院</a>存为 sino.jpg，780 × 519。可见两翼、弧形玻璃砖窗、中央凸窗及入口雨篷，低层被树和平台遮挡。</p><p><a href="https://www.avsu.cuhk.edu.hk/cache/img/3679e826133818fd08504b6ef85d0848.jpg" target="_blank" rel="noopener">王福元樓正面</a>存为 wong.jpg，780 × 519。可见入口题字、凸窗、红色水平遮阳板及两翼部分窗列，照片未覆盖顶层和背面。</p><p>未圓湖、拱橋、崇基禮拜堂、敬文書院、錢穆圖書館、胡忠圖書館及大學圖書館依航測網格和現場照片重建。參考照片未另作外牆投影。以上以拍攝主體為準，遠處入鏡建築另見場景影像說明。</p><p>全段三維實景採用<a href="https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models" target="_blank" rel="noopener">地政總署三維可視化地圖</a>。© The Government of the Hong Kong Special Administrative Region. All rights reserved. Source: Lands Department. 地名 © The Chinese University of Hong Kong。遠景採用 <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles</a>（USGS、NOAA）及 Sentinel-2。Contains modified Copernicus Sentinel data (2025). 天空取自 Poly Haven 的 <a href="https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky" target="_blank" rel="noopener">Kloofendal 48d Partly Cloudy Puresky</a>，CC0。</p></details>
+</section>
+<footer><span>香港中文大学校园 · CU-11　 /　 空格播放或暂停　← → 逐帧</span><button id="choose">重新选择本地影片</button><input type="file" id="file" accept="video/mp4,.mp4" hidden></footer>
+</main>
+<script>
+'use strict';
+const data=/*FLIGHT_DATA*/;
+const $=id=>document.getElementById(id),film=$('film'),{rows,fps,chapters:shots,focus}=data,N=rows.length;
+const clamp=i=>Math.max(0,Math.min(N-1,Math.round(Number(i)||0)));
+const pad=n=>String(n).padStart(2,'0'),clock=i=>pad(Math.floor(i/(60*fps)))+':'+pad(Math.floor(i/fps)%60);
+const at=i=>clock(i)+':'+pad(i%fps),format=x=>x==null?'—':x.toFixed(1);
+const text=(id,t)=>{const node=$(id);if(node.textContent!==t)node.textContent=t};
+const timeKey=(t,el,idx)=>{const sp=document.createElement('span');sp.className='time';sp.textContent=t;el.append(sp);el.dataset.frame=idx;el.onclick=()=>jump(idx)};
+let current=0,chapter=-1,source='',ready=false,initial=true,profile=null;
+const maxLap=Math.max(...rows.map(row=>row[12]));
+$('seek').max=$('frame').max=N-1;
+text('max','/ '+(N-1));text('fine','/ '+clock(N));
+text('ok',N.toLocaleString('en')+' 帧 · 3840 × 2160 · 检测通过');
+text('note','每秒 '+fps+' 帧，帧号从 0 到 '+(N-1)+'。片中仪表来自场景记录。坡度正值代表向右滚转，俯仰正值代表抬头。标注为估算的速度由同一镜头内相邻帧的水平位移计算。时码依次为分、秒、帧。');
+text('projection','机体投影界限取主网格顶点横纵坐标绝对值的最大值，画面中心为 0，边缘为 1。全片最大值 '+data.bound.toFixed(4)+'，低于 0.92。该项检查主网格是否在画框内，不判断局部遮挡，也不包含螺旋桨与起落架。');
+if(data.sha){const sha=document.createElement('code');sha.textContent=data.sha;$('digest').append('成片 SHA-256　',sha)}
+text('interval',clock(focus.begin)+' – '+clock(focus.end));
+$('band').style.left=100*focus.begin/N+'%';$('band').style.width=100*(focus.end-focus.begin)/N+'%';
+for(const [key,label] of [['begin','进场'],['landing','接地'],['lift','离地']]){
+ const idx=focus[key];if(idx==null)continue;
+ const b=document.createElement('button');b.id=key;b.textContent=label;timeKey(at(idx),b,idx);$('events').append(b)
+}
+const links=shots.map((c,i)=>{
+ const b=document.createElement('button');timeKey(clock(c.frame),b,c.frame);
+ const col=document.createElement('div'),cn=document.createElement('strong'),en=document.createElement('small');
+ cn.textContent=c.cn;cn.lang='zh-HK';en.textContent=c.en;col.append(cn,en);b.append(col);
+ if(c.frame>=focus.begin&&c.frame<focus.end)b.className='focus';
+ $('chapters').append(b);$('pick').add(new Option(clock(c.frame)+'　'+c.cn,i));
+ if(i){const mark=document.createElement('b');mark.style.left=c.frame*100/N+'%';$('ticks').append(mark)}
+ return b;
+});
+$('pick').onchange=e=>jump(shots[+e.target.value].frame);
+const plot=$('plot');
+function updateChart(){
+ const rect=plot.getBoundingClientRect(),scale=Math.min(2,window.devicePixelRatio||1);
+ const w=plot.width=Math.round(rect.width*scale),h=plot.height=Math.round(rect.height*scale);
+ if(!w||!h)return;
+ const x=i=>i*(w-10)/(N-1)+5,y=i=>h-6-rows[i][12]/maxLap*(h-16);
+ const base=document.createElement('canvas');base.width=w;base.height=h;
+ const c=base.getContext('2d');
+ c.fillStyle='#ceb37a19';c.fillRect(x(focus.begin),0,x(focus.end)-x(focus.begin),h);
+ c.strokeStyle='#304343';
+ for(let k=1;k<5;k++){c.beginPath();c.moveTo(0,h*k/5);c.lineTo(w,h*k/5);c.stroke()}
+ c.beginPath();for(let j=0;j<N;j++)c.lineTo(x(j),y(j));
+ c.strokeStyle='#8bcdb8';c.lineWidth=scale;c.stroke();
+ c.lineTo(x(N-1),h);c.lineTo(x(0),h);c.closePath();c.fillStyle='#8bcdb822';c.fill();
+ profile=()=>{
+  const ctx=plot.getContext('2d');ctx.clearRect(0,0,w,h);ctx.drawImage(base,0,0);
+  ctx.beginPath();ctx.moveTo(x(current),0);ctx.lineTo(x(current),h);ctx.lineWidth=scale;ctx.strokeStyle='#ffd58a';ctx.stroke();
+  ctx.fillStyle='#ffd58a';ctx.beginPath();ctx.arc(x(current),y(current),3*scale,0,Math.PI*2);ctx.fill();
+ };
+ profile();
+}
+function table(i){
+ const body=$('records'),from=Math.max(0,Math.min(i-2,N-5));
+ for(let k=0;k<5;k++){
+  const j=from+k,r=rows[j],tr=body.rows[k]||body.insertRow();
+  tr.className=i===j?'on':'';tr.dataset.n=j;
+  const cols=[j,r[11].toFixed(3),format(r[1]),(r[4]?'≈ ':'')+format(r[3]),r[12].toFixed(2),r[13].toFixed(2),(r[14]*100).toFixed(2)+'%',r[15].toFixed(2)];
+  cols.forEach((v,t)=>{(tr.cells[t]||tr.insertCell()).textContent=v})
+ }
+}
+$('records').onclick=e=>{const row=e.target.closest('tr');if(row)jump(row.dataset.n)};
+function display(n){
+ current=clamp(n);const i=current,r=rows[i],j=r[0];
+ if(chapter!==j){
+  if(chapter>=0)links[chapter].removeAttribute('aria-current');
+  chapter=j;links[j].setAttribute('aria-current','true');$('pick').value=j;
+  text('shotName',shots[j].cn);text('shotLabel','镜头 '+pad(j+1)+' / '+pad(shots.length));text('shotCount',pad(j+1)+' / '+pad(shots.length));
+  const box=$('chapters'),item=links[j],p=item.offsetTop-box.offsetTop;
+  if(p<box.scrollTop||p+item.offsetHeight>box.scrollTop+box.clientHeight)box.scrollTop=p-box.clientHeight*.34;
+ }
+ for(const b of $('events').children)b.classList.toggle('active',+b.dataset.frame===i);
+ $('seek').value=i;if(document.activeElement!==$('frame'))$('frame').value=i;
+ $('progress').style.width=i*100/(N-1)+'%';
+ text('stamp',at(i));text('plotTime','帧 '+i+'　·　'+r[11].toFixed(3)+' s');
+ text('bank',(Math.abs(r[1])<.05?'':r[1]>0?'右 ':'左 ')+format(Math.abs(r[1]))+'°');
+ $('bankDial').setAttribute('transform','rotate('+r[1]+')');
+ text('velocity',format(r[3]));text('units',(r[4]?'估算':'速度')+' · km/h');
+ text('pitch',(r[2]>0?'+':'')+format(r[2])+'°');
+ text('wheels',r[6]?'已接地':r[9]==null?'—':r[9]>.98?'已放下':r[9]>.02?'收放中':'已收起');
+ text('lap',r[12].toFixed(2));text('sobel',r[13].toFixed(2));text('edges',(100*r[14]).toFixed(2)+'%');text('extent',r[7].toFixed(4));
+ table(i);if(profile)profile()
+}
+function jump(i){
+ film.pause();initial=false;$('cover').hidden=true;
+ display(i);$('frame').value=current;
+ if(ready)film.currentTime=(current+.5)/fps
+}
+function state(){
+ const paused=film.paused||film.ended;
+ $('play').innerHTML=paused?$('cover').innerHTML:'<svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></svg>';
+ $('play').setAttribute('aria-label',paused?'播放':'暂停');
+ $('cover').hidden=!initial||!ready
+}
+function toggle(){
+ if(!ready)return;
+ if(!film.paused){film.pause();return}
+ initial=false;
+ if(current===N-1||film.ended){display(0);film.currentTime=0}
+ film.play().catch(e=>{if(e.name!=='AbortError')error('播放失败，请重选同名的 MP4 文件。')})
+}
+$('flyMall').onclick=()=>{
+ if(!ready){$('file').click();return}
+ jump(focus.begin);toggle();
+};
+function watch(t,m){
+ if(!film.paused&&!film.seeking&&ready)display(Math.round(m.mediaTime*fps));
+ film.requestVideoFrameCallback(watch)
+}
+if('requestVideoFrameCallback' in film)film.requestVideoFrameCallback(watch);
+else film.ontimeupdate=()=>{if(!film.paused&&!film.seeking)display(Math.floor(film.currentTime*fps))};
+film.onplay=film.onpause=state;film.onended=()=>{display(N-1);state()};
+film.onseeked=()=>{if(document.fullscreenElement===film&&film.paused)display(Math.floor(film.currentTime*fps))};
+film.onclick=$('play').onclick=$('cover').onclick=toggle;
+$('prev').onclick=()=>jump(current-1);$('next').onclick=()=>jump(current+1);
+$('frame').onfocus=()=>film.pause();
+$('frame').onchange=e=>jump(e.target.value);
+$('frame').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
+$('seek').oninput=e=>jump(e.target.value);
+$('speed').onchange=e=>film.playbackRate=Number(e.target.value);
+$('mute').onclick=()=>{film.muted=!film.muted};
+film.onvolumechange=()=>{$('mute').setAttribute('aria-label',film.muted?'取消静音':'静音');$('waves').setAttribute('d',film.muted?'M16 9l6 6m0-6l-6 6':'M16 8q4 4 0 8m3-11q7 7 0 14')};
+$('full').onclick=()=>{
+ if(!ready)return;
+ if(film.requestFullscreen)film.requestFullscreen().catch(()=>film.webkitEnterFullscreen?.());
+ else film.webkitEnterFullscreen?.()
+};
+document.onfullscreenchange=()=>{film.controls=document.fullscreenElement===film};
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.target.matches('input[type=number],select,summary'))return;
+ if(e.code==='ArrowLeft'||e.code==='ArrowRight'){e.preventDefault();jump(current+(e.code==='ArrowLeft'?-1:1))}
+ if(e.code==='Space'&&!e.repeat){e.preventDefault();toggle()}
+});
+plot.onclick=e=>jump((e.offsetX*plot.width/plot.clientWidth-5)/(plot.width-10)*(N-1));
+window.onresize=updateChart;
+function error(msg){
+ ready=false;film.pause();text('reason',msg);$('miss').hidden=false;$('cover').hidden=true;
+ $('openFilm').hidden=true;$('play').disabled=$('full').disabled=true
+}
+film.onerror=()=>error('请将报告与同名 MP4 放在一起，或手动选择《飞越中大》成片。仍可离线查阅每一帧的数据。');
+film.onloadedmetadata=()=>{
+ if(film.videoWidth!==3840||film.videoHeight!==2160||Math.abs(film.duration-N/fps)>.1){error('片长或画幅不符。请选取同一版的 4K 影片。');return}
+ ready=true;$('miss').hidden=true;$('play').disabled=$('full').disabled=false;
+ $('openFilm').hidden=false;film.playbackRate=Number($('speed').value);
+ if(current>0)film.currentTime=(current+.5)/fps;
+ state();
+};
+$('load').onclick=$('choose').onclick=()=>$('file').click();
+$('file').onchange=e=>{
+ const file=e.target.files[0];if(!file)return;
+ e.target.value='';
+ if(file.size!==data.bytes){error('文件大小与检测记录不符。请重新选择《飞越中大》成片。');return}
+ if(source)URL.revokeObjectURL(source);
+ source=URL.createObjectURL(file);ready=false;initial=true;
+ $('openFilm').href=film.src=source
+};
+$('save').onclick=()=>{
+ const esc=v=>{const s=String(v??'');return /["\r\n,]/.test(s)?'"'+s.replaceAll('"','""')+'"':s};
+ const titles=['帧号','时间_秒','镜头号','章节','宽度','高度','坡度_度','俯仰_度','速度_kmh','速度来源','升降率_m_s','机轮接地','主网格投影界限','模型高度_m','起落架展开','减震支柱压缩','拉普拉斯均方根','Sobel均方根','边缘占比','平均亮度','亮度标准差'];
+ const lines=rows.map((r,i)=>[i,r[11],r[0]+1,shots[r[0]].cn,3840,2160,r[1],r[2],r[3],r[4]?'位移估算':'飞行记录',r[5],+r[6],...r.slice(7,11),...r.slice(12)].map(esc).join(','));
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff'+[titles.join(','),...lines].join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ link.download=data.title+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)
+};
+state();display(0);updateChart();$('openFilm').href=film.src=data.title+'.mp4';
+</script>
+</body>
+</html>

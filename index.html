@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c181b">
+<title>飞越中大 · CUHK Campus Flight</title>
+<meta name="description" content="驾驶 CU-11 探索香港中文大学的三维校园。在线试玩、观看百万大道起降，或下载 4K 影片与离线游戏。">
+<meta property="og:title" content="飞越中大 · CUHK Campus Flight">
+<meta property="og:description" content="驾驶 CU-11 飞过九所书院，在百万大道降落与起飞。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://jingxizhou-png.github.io/cuhk-campus-flight/poster.jpg">
+<meta property="og:image:alt" content="CU-11 飞越香港中文大学校园">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%230c181b'/%3E%3Cpath d='M24 6Q27 9 26 18L42 28V30L26 26L25 35L30 39V40L24 39L18 40V39L23 35L22 26L6 30V28L22 18Q21 9 24 6' transform='rotate(24 24 24)' fill='%23ffd18b'/%3E%3C/svg%3E">
+<style>
+:root{--gold:#ffd18b;--ink:#0c181b;--line:#304145;--text:#f2f4ee;--soft:#c3d1d1;--dim:#9cafb1;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 68% 0%,#1a3236 0,transparent 64%),var(--ink);color:var(--text);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;min-height:100vh}
+main,header,footer{width:min(90%,1360px);margin-inline:auto}
+h1,h2,p,figure{margin:0}
+a,button{font:inherit;color:inherit;text-decoration:none;transition:color .16s,background-color .16s,border-color .16s}
+button{appearance:none;background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+[hidden]{display:none!important}
+svg{display:block;width:1.25em;height:1.25em;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+header,nav,.brand,header a,header button,.actions,.launch,.step,.shelf,.shelf a,.downloads a,footer{display:flex;align-items:center}
+header,footer,.shelf{justify-content:space-between}
+header{min-height:80px;border-bottom:1px solid var(--line)}
+.brand{gap:14px;font:600 14px var(--mono);letter-spacing:.12em}
+.brand svg{width:38px;height:38px;color:var(--gold)}
+.brand span{color:var(--dim);font:12px var(--mono);letter-spacing:.04em;padding-left:14px;border-left:1px solid var(--line)}
+nav{gap:26px;font-size:14px}
+header a,header button,.shelf a{gap:8px;min-height:40px}
+header a,.shelf a{color:var(--soft)}
+header button{border:1px solid #496065;padding:0 15px;border-radius:6px}
+header button:hover,header a:hover,.shelf a:hover,footer a:hover{color:var(--gold);border-color:var(--gold)}
+.hero{display:grid;grid-template-columns: minmax(300px, .45fr) minmax(0,1fr);grid-template-areas:"text film" "go film";gap:0 clamp(36px,4vw,76px);padding:clamp(36px,3.8vw,68px) 0;align-items:center}
+.intro{grid-area:text;align-self:end}
+.kicker{font:12px var(--mono);letter-spacing:.18em;color:var(--gold);display:flex;align-items:center;gap:14px}
+.kicker:before{content:'';width:32px;height:1px;background:currentColor}
+h1{font:700 clamp(56px,5.6vw,84px)/1.26 "Songti SC","Noto Serif CJK SC",STSong,SimSun,serif;margin:15px 0 18px;letter-spacing:.055em}
+.intro p{font-size:clamp(16px,1.16vw,18px);line-height:1.95;color:var(--soft);max-width:24em;text-wrap:balance}
+.begin{grid-area:go;align-self:start;margin-top:32px}
+.actions{gap:20px}
+.launch{background:var(--gold);font-size:17px;font-weight:650;letter-spacing:.03em;color:#172124;min-height:56px;justify-content:center;gap:20px;padding:0 26px;border-radius:7px;flex:1;max-width:226px}
+.launch:hover{background:#ffe0af}
+.actions .guide{color:var(--soft);font-size:14px;display:inline-flex;gap:4px;align-items:center;min-height:44px}
+.guide:hover{color:var(--gold)}
+.begin p{font-size:13px;margin-top:14px;color:var(--dim)}
+figure{grid-area:film}
+.frame{position:relative;isolation:isolate;aspect-ratio:16/9;background:#091214;border-radius:12px;box-shadow:0 20px 48px -26px #050a0d80}
+video{display:block;width:100%;height:100%;aspect-ratio:16/9;border-radius:inherit;object-fit:contain}
+#start{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:clamp(50px,5vw,72px);aspect-ratio:1;display:grid;place-items:center;border:1px solid #ffffffa6;background:#081314bf;color:white;border-radius:50%;backdrop-filter:blur(10px)}
+#start svg{width:42%;height:42%;margin-left:5%;fill:currentColor;stroke:none}
+#start:hover{color:var(--ink);background:var(--gold);border-color:transparent}
+#fail{position:absolute;inset:0;background:#091214df;display:grid;place-content:center;padding:16px;text-align:center;font-size:14px}
+#fail a{color:var(--gold);text-decoration:underline}
+figcaption{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soft);margin-top:18px}
+figcaption span{font:11px var(--mono);letter-spacing:.075em;color:var(--dim)}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr) 1.3fr 1fr;align-items:stretch;gap:8px;margin-top:12px}
+.step{flex-wrap:wrap;column-gap:9px;row-gap:3px;align-content:flex-start;position:relative;color:var(--soft);font-size:14px;text-align:left;border-top:2px solid #3c5456;line-height:1.55;min-height:48px;padding:10px 0 4px}
+.step time{font:12px var(--mono);color:var(--dim)}
+.step:hover,.step[aria-current=true]{color:var(--gold);border-color:var(--gold)}
+.step:hover time,.step[aria-current=true] time{color:inherit}
+.shelf{border-top:1px solid var(--line);padding:20px 0 14px}
+h2{font-size:20px;letter-spacing:.04em}
+.shelf a{font-size:14px}
+.downloads{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.downloads a{gap:16px;background:#ffffff04;border:1px solid var(--line);padding:22px;border-radius:8px}
+.downloads a:hover{background:#ffffff08;border-color:#739492}
+.downloads a>svg{width:30px;height:30px;color:var(--gold);stroke-width:1.35}
+.downloads strong{font-size:17px;font-weight:600;display:block}
+.downloads small{color:var(--dim);font:12px var(--mono);display:block;margin-top:4px}
+.downloads a>svg:last-child{width:20px;height:20px;color:var(--soft);margin-left:auto;stroke-width:1.7}
+.downloads a:hover svg:last-child{color:var(--gold)}
+.hint{font-size:13px;color:var(--dim);padding:16px 0 24px}
+.hint a,footer a{white-space:nowrap;color:var(--soft);text-decoration:underline;text-decoration-color:#536d70;text-underline-offset:4px}
+.hint a:hover{color:var(--gold)}
+footer{gap:16px;padding:22px 0 32px;border-top:1px solid var(--line);color:var(--dim);font-size:12px}
+footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
+@media(max-width:1150px){
+ .hero{gap:0 32px;grid-template-columns:290px minmax(0,1fr)}
+ .begin{margin-top:22px}
+ .intro p{line-height:1.8}
+ .step{flex-direction:column;align-items:flex-start}
+ .actions{gap:14px}
+ .begin p{font-size:12px}
+ .downloads a{gap:14px;padding:16px}
+ .downloads strong{font-size:16px}
+}
+@media(max-width:920px){
+ footer span{display:none}
+ .hero{grid-template-columns:1fr 1fr;grid-template-areas:"text go" "film film";gap:24px}
+ .intro,.begin{align-self:center}
+ .begin{justify-self:end;margin:0}
+ h1{font-size:48px;margin:10px 0}
+ .intro p{font-size:14px}
+ .launch{min-height:50px}
+ .step{flex-direction:row;align-items:center}
+ .downloads a{gap:12px;padding:14px}
+ .downloads a>svg{width:24px;height:24px}
+ .downloads small{font-size:11px}
+}
+@media(max-width:750px){
+ main,header,footer{width:91%}
+ header{min-height:64px}
+ .brand{gap:9px;font-size:12px;letter-spacing:.06em}
+ .brand svg{width:32px;height:32px}
+ .brand span{display:none}
+ nav{gap:15px;font-size:13px}
+ header button{padding:0 10px;min-height:36px;gap:5px}
+ .hero{grid-template-columns:1fr;grid-template-areas:"text" "film" "go";gap:20px;padding:28px 0}
+ .intro p{max-width:none;line-height:1.65;color:var(--soft)}
+ .kicker{font-size:11px}
+ h1{font-size:42px;margin:8px 0 5px}
+ .begin{justify-self:stretch}
+ .actions{gap:22px}
+ .launch{max-width:none;gap:14px;font-size:16px}
+ .begin p{margin-top:10px}
+ .step{font-size:13px;flex-direction:column;align-items:flex-start}
+ .downloads{grid-template-columns:1fr;gap:9px}
+ .downloads a{padding:15px;gap:14px}
+ .downloads small{font-size:12px}
+ .shelf{padding:14px 0 10px}
+ .shelf a{font-size:13px}
+ h2{font-size:18px}
+ footer{display:block;padding:18px 0}
+ footer span{display:block;margin-top:12px}
+ figcaption{margin-top:13px}
+ .chapters{gap:6px;grid-template-columns:.7fr 1fr 1fr 1.4fr 1fr}
+}
+@media(max-width:530px){
+ header a span{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ header a{width:30px;justify-content:center}
+ header a svg{width:20px;height:20px}
+ nav{gap:9px}
+ .step{font-size:12px}
+ .step time{font-size:11px}
+ .frame{border-radius:7px}
+}
+@media(max-width:380px){
+ header button{font-size:12px;padding:0 6px}
+ .brand{font-size:11px;gap:6px}
+ .brand svg{width:26px;height:26px}
+ .step{font-size:11px}
+ .chapters{gap:4px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="display:none">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+</svg>
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" stroke-dasharray="29 4.772"/><path d="M24 7q2.2 1.7 2 11l14 9v2l-14-4-.6 10 4.6 4v1l-6-1.4-6 1.4v-1l4.6-4-.6-10-14 4v-2l14-9q-.1-8.8 2-11Z" fill="currentColor" stroke="none" transform="rotate(24 24 24)"/></svg>
+  CUHK CAMPUS FLIGHT <span>V11</span>
+ </div>
+ <nav aria-label="项目与分享">
+  <a href="https://github.com/jingxizhou-png/cuhk-campus-flight" aria-label="在 GitHub 查看项目"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg><span>GitHub</span></a>
+  <button id="share" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12.5" height="13" rx="2"/><path d="M15 5V4q0-1-1-1H5Q3 3 3 5v9q0 1 1 1h1"/></svg><span aria-live="polite">复制链接</span></button>
+ </nav>
+</header>
+<main>
+ <div class="hero">
+  <div class="intro">
+   <div class="kicker" lang="en">CU-11 · GRAND TOUR</div>
+   <h1>飞越中大</h1>
+   <p>驾驶 CU-11 环游香港中文大学，<br>飞过九所书院，在百万大道练习起降。</p>
+  </div>
+  <figure aria-label="飞越中大演示影片">
+   <div class="frame">
+    <video id="tour" controls playsinline preload="none" poster="./poster.jpg" src="./preview.mp4" aria-label="飞越中大，1 分 48 秒飞行演示"></video>
+    <button id="start" hidden aria-label="播放飞行演示"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></svg></button>
+    <div id="fail" hidden role="status">预览暂时无法播放。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4">下载 4K 原片</a></div>
+   </div>
+   <figcaption>飞行演示<span>1080P &nbsp;/&nbsp; 01:48</span></figcaption>
+   <div class="chapters" role="group" aria-label="跳到指定片段" hidden>
+    <button class="step" data-at="0" aria-current="true"><time>00:00</time>启程</button>
+    <button class="step" data-at="32"><time>00:32</time>未圆湖</button>
+    <button class="step" data-at="56"><time>00:56</time>书院巡游</button>
+    <button class="step" data-at="74"><time>01:14</time>百万大道起降</button>
+    <button class="step" data-at="92"><time>01:32</time>俯冲拉起</button>
+   </div>
+  </figure>
+  <div class="begin">
+   <div class="actions">
+    <a class="launch" href="./v11/">在线驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="guide" href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/README.md">驾驶指南<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+   </div>
+   <p>首次加载约 470 MB，推荐桌面版 Chrome（WebGL 2）。</p>
+  </div>
+ </div>
+ <section aria-labelledby="files">
+  <div class="shelf">
+   <h2 id="files">下载与存档</h2>
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/ARCHIVE.md">全部版本<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+  <div class="downloads">
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12c2 0 2.5 2 3 5l1 6c.3 2.5-2.3 3.8-3.9 1.9L15 15H9l-3.1 3.9C4.3 20.8 1.7 19.5 2 17l1-6c.5-3 1-5 3-5Z"/><path d="M6 10.5h4M8 8.5v4M17.5 9h.1M15.5 12h.1" stroke-width="1.8"/></svg>
+    <div><strong>离线游戏</strong><small>HTML · 593 MiB</small></div>
+    <svg aria-hidden="true"><use href="#down"/></svg>
+   </a>
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>
+    <div><strong>4K 飞行原片</strong><small>MP4 · 863 MiB</small></div>
+    <svg aria-hidden="true"><use href="#down"/></svg>
+   </a>
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Source.zip">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10m4.5-12.5-9-5"/></svg>
+    <div><strong>完整游戏源码</strong><small>ZIP · 458 MiB</small></div>
+    <svg aria-hidden="true"><use href="#down"/></svg>
+   </a>
+  </div>
+  <p class="hint">离线版下载后用浏览器打开，选择「环校飞行」进入驾驶。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/tag/v11">查看分镜播放器与逐帧报告</a></p>
+ </section>
+</main>
+<footer>
+ <p>非官方校园模拟项目。部分校方影像的公开转载许可尚未确认。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/CREDITS.md">影像来源与许可</a> · <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/REFERENCES.md">地图数据</a></p>
+ <span>CUHK CAMPUS FLIGHT &nbsp;/&nbsp; V11</span>
+</footer>
+<script>
+const video=document.getElementById('tour'), start=document.getElementById('start');
+const steps=[...document.querySelectorAll('.step')];
+const share=document.getElementById('share'), label=share.querySelector('span');
+let timer;
+share.hidden=false;
+share.onclick=async()=>{
+ const page=new URL('.',document.baseURI).href;
+ try{
+  await navigator.clipboard.writeText(page);
+  clearTimeout(timer);label.textContent='已复制';
+  timer=setTimeout(()=>label.textContent='复制链接',2200);
+ }catch{window.prompt('请复制此链接',page)}
+};
+function mark(){
+ let playing=steps[0];
+ for(const step of steps)if(+step.dataset.at<=video.currentTime)playing=step;
+ for(const step of steps){
+  if(step===playing)step.setAttribute('aria-current','true');
+  else step.removeAttribute('aria-current');
+ }
+}
+function playAt(at){
+ if(at!=null)video.currentTime=at;
+ video.controls=true;
+ video.play().catch(()=>{if(!video.error && video.paused)start.hidden=false});
+}
+function failed(){
+ if(!video.error)return;
+ document.getElementById('fail').hidden=false;
+ document.querySelector('.chapters').hidden=true;
+ start.hidden=true;
+}
+video.controls=false;
+video.addEventListener('click',()=>{
+ if(!video.controls && !video.error)playAt(null)
+});
+video.style.cursor='pointer';
+start.hidden=false;
+start.onclick=()=>playAt(video.ended ? 0 : null);
+document.querySelector('.chapters').hidden=false;
+for(const step of steps)step.onclick=()=>playAt(+step.dataset.at);
+video.addEventListener('play',()=>{start.hidden=true;video.controls=true;video.style.cursor='auto'});
+video.addEventListener('ended',()=>start.hidden=false);
+video.addEventListener('error',failed);
+video.addEventListener('timeupdate',mark);
+failed();
+</script>
+</body>
+</html>

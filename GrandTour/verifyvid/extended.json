@@ -1,0 +1,167 @@
+{
+  "pass": true,
+  "source_name": "CUHK Campus v11 - Grand Tour.mp4",
+  "source_bytes": 905097909,
+  "measurements": "extended.csv",
+  "target": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 30,
+    "frames": 3240,
+    "end_fade_frames": 0
+  },
+  "decoded_track": {
+    "codec": "avc1",
+    "coded_size": [
+      3840,
+      2160
+    ],
+    "display_size": [
+      3840,
+      2160
+    ],
+    "transform": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nominal_fps": 30.0,
+    "duration_s": 108.0,
+    "decoded_frames": 3240,
+    "status": "completed"
+  },
+  "per_frame": {
+    "count_checked": 3240,
+    "size_histogram": {
+      "3840x2160": 3240
+    },
+    "first_pts_seconds": 0.0,
+    "last_pts_seconds": 107.96666666666667,
+    "max_abs_pts_error_us": 0.0,
+    "max_abs_step_error_us": 0.0,
+    "pixels_checked_per_frame": [
+      7706704
+    ],
+    "all_luma_pixels_checked": 24969720960
+  },
+  "metrics": {
+    "luma_mean": {
+      "min": 71.42366,
+      "min_frame": 1752,
+      "p05": 80.79456,
+      "median": 118.746415,
+      "p95": 137.1948,
+      "max": 144.86627,
+      "max_frame": 2715
+    },
+    "luma_sd": {
+      "min": 21.36397,
+      "min_frame": 117,
+      "p05": 30.13112,
+      "median": 39.200615,
+      "p95": 48.50363,
+      "max": 51.82944,
+      "max_frame": 1936
+    },
+    "lap_rms": {
+      "min": 11.9609,
+      "min_frame": 67,
+      "p05": 16.92672,
+      "median": 26.102220000000003,
+      "p95": 32.39309,
+      "max": 40.08903,
+      "max_frame": 1080
+    },
+    "sobel_rms": {
+      "min": 43.66296,
+      "min_frame": 116,
+      "p05": 57.45582,
+      "median": 81.107335,
+      "p95": 99.19849,
+      "max": 116.525,
+      "max_frame": 450
+    },
+    "edge_fraction": {
+      "min": 0.0516917,
+      "min_frame": 69,
+      "p05": 0.1160089,
+      "median": 0.23714055,
+      "p95": 0.3947778,
+      "max": 0.5097048,
+      "max_frame": 1319
+    },
+    "black_fraction": {
+      "min": 0.0,
+      "min_frame": 3150,
+      "p05": 2.2e-06,
+      "median": 7.145e-05,
+      "p95": 0.0016133,
+      "max": 0.0061982,
+      "max_frame": 2400
+    },
+    "white_fraction": {
+      "min": 1e-07,
+      "min_frame": 112,
+      "p05": 0.0006776,
+      "median": 0.0021996999999999997,
+      "p95": 0.0067539,
+      "max": 0.0086172,
+      "max_frame": 65
+    },
+    "u_mean": {
+      "min": 118.79881,
+      "min_frame": 1319,
+      "p05": 122.00136,
+      "median": 126.273255,
+      "p95": 132.34869,
+      "max": 135.57008,
+      "max_frame": 1679
+    },
+    "v_mean": {
+      "min": 119.83297,
+      "min_frame": 63,
+      "p05": 121.07839,
+      "median": 124.441655,
+      "p95": 128.12784,
+      "max": 128.95731,
+      "max_frame": 2311
+    },
+    "extreme_chroma": {
+      "min": 0.0,
+      "min_frame": 83,
+      "p05": 5.2e-07,
+      "median": 7.26e-06,
+      "p95": 7.359e-05,
+      "max": 0.00041926,
+      "max_frame": 305
+    },
+    "textured_tiles": {
+      "min": 23,
+      "min_frame": 1679,
+      "p05": 31,
+      "median": 39.0,
+      "p95": 40,
+      "max": 40,
+      "max_frame": 3088
+    }
+  },
+  "track_errors": [],
+  "frame_errors": {},
+  "review_candidates": {},
+  "declared_end_fade_findings": {},
+  "possible_scene_cuts": [
+    1680,
+    2520
+  ],
+  "method": {
+    "input": "AVFoundation native decode to NV12 video-range, with no resize or composition. All timestamps and frame indices are zero based.",
+    "mask": "Exclude the lowest 150 rows and one additional pixel around the active rectangle for 3x3 support. Colour reads the entire active UV plane.",
+    "native_units": "8-bit video-range Y. Lap RMS uses the four-neighbour second derivative. Sobel RMS uses the Euclidean gradient of the unnormalized 3x3 Sobel filter. Edge fraction counts abs(Gx)+abs(Gy) >= 64. Black <= 21 and white >= 230.",
+    "grid": "8 columns x 5 rows in row-major order, 00 to 39. L = Laplacian RMS, G = Sobel RMS, E = edge fraction, M = mean luma, S = luma standard deviation, D = absolute luma difference from previous frame. Textured tiles require L >= 2 and E >= 0.005.",
+    "temporal": "Ratios compare each value to the lower median of up to nine preceding and nine following frames. A local detail dip requires a Laplacian ratio below 0.59 and either Sobel below 0.80 or edge fraction below 0.64. A cut candidate alone is informational.",
+    "scope": "These thresholds screen for potentially damaged frames. Natural variation, compression, motion and scene edits can influence metrics. They do not prove optical detail, source resolution, physical accuracy or an absence of all artifacts."
+  }
+}

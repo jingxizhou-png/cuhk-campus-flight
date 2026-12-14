@@ -1,0 +1,61 @@
+log physics 81 236 1.2938891908261063 19.434615201746553
+log slalom 22.7 -48 48
+log climb 18.7 -51 48
+log orbit 90.7 -26 35
+log pull-up 9 -39 39
+log crest 15.8 -50 45
+log lake 9.2 -8 12
+log chapel 9.7 -5 15
+log engineering 34 -11 4
+log science 3.9 0 18
+log cwchu 19.4 -13 0
+log newasia 3 -13 5
+log united 9.4 -11 7
+log mall 1.1 -39 0
+log Mall 120 296 390 13.6 11.6526804357806
+log bounds 0 0.7126211714222902
+log sequence 0 飛越中大 120
+log bounds 1 0.6434693527628442
+log sequence 1 吐露港公路 240
+log bounds 2 0.8526354186067279
+log sequence 2 接地滑跑 360
+log bounds 3 0.6205645245642141
+log sequence 3 抬輪離地 480
+log bounds 4 0.7365598152438592
+log sequence 4 連續反向轉彎 660
+log bounds 5 0.7051139601180269
+log sequence 5 盤旋爬升 840
+log bounds 6 1.0050398753508272
+log sequence 6 雙座輕型機 960
+log bounds 7 0.4615566469650774
+log sequence 7 未圓湖 1140
+log bounds 8 0.6094803747593712
+log sequence 8 崇基禮拜堂 1320
+log bounds 9 0.3928349273797369
+log sequence 9 工程學大樓 1500
+log bounds 10 0.6942644304228418
+log sequence 10 科學館 1680
+log bounds 11 0.5170240079516849
+log sequence 11 敬文書院 1860
+log bounds 12 0.4645261967885883
+log sequence 12 新亞書院 2040
+log bounds 13 0.4270895436322143
+log sequence 13 聯合書院 2220
+log bounds 14 0.654849160917103
+log sequence 14 百萬大道 · 進場降落 2400
+log bounds 15 0.8287992079139883
+log sequence 15 百萬大道 · 接地滑行 2520
+log bounds 16 0.7097155630818487
+log sequence 16 百萬大道 · 加速起飛 2640
+log bounds 17 0.6379121505654032
+log sequence 17 飛越大學圖書館 2760
+log bounds 18 0.5243302337859318
+log sequence 18 俯衝進場 2880
+log bounds 19 0.6338310314469544
+log sequence 19 低空拉起 3000
+log bounds 20 0.5772060968680712
+log sequence 20 越過山脊 3120
+log bounds 21 0.667513517450994
+log sequence 21 香港中文大學 3240
+log aircraft visible 3240
+DONE { count: 3240, encoded: 3240, loaded: 3, failed: 0 } []
