@@ -6,9 +6,10 @@ export const woodlandUniforms = {
 };
 
 function unpack(data) {
-  const bytes = Uint8Array.fromBase64
-    ? Uint8Array.fromBase64(data)
-    : Uint8Array.from(atob(data), (x) => x.charCodeAt(0));
+  if(Uint8Array.fromBase64)return new Uint16Array(Uint8Array.fromBase64(data).buffer);
+  const decoded=atob(data);
+  const bytes=new Uint8Array(decoded.length);
+  for(let i=0;i<bytes.length;i++)bytes[i]=decoded.charCodeAt(i);
   return new Uint16Array(bytes.buffer, bytes.byteOffset, bytes.length >> 1);
 }
 

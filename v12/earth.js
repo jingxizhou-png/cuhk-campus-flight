@@ -1,3 +1,5 @@
+import {streaming} from './hd-files.js';
+import {streamEarth} from './hd-earth.js';
 import {survey} from './stream.js';
 import {woodlandGLSL, woodlandUniforms} from './woodland12.js';
 import {harborClip12} from './harbor12.js';
@@ -34,45 +36,8 @@ function imageSize(data, start, length) {
   return [1024, 1024];
 }
 
-// The local coordinate system is east/up/south, in metres with the
-// University's map pin for the University Library as the horizontal origin.
-// Each texture is the original image stored in the LandsD b3dm, including
-// the UV mapping and baked colours of the aerial survey.
-async function binary(progress) {
-  const packs = document.querySelectorAll('script.tilepack');
-  if (!packs.length) return survey(progress);
-  const last = tiles.at(-1),
-    data = new Uint8Array(last[1] + last[2] + last[3]);
-  let n = 0;
-  for (const e of packs) {
-    const p = e.textContent;
-    if (Uint8Array.fromBase64) {
-      const a = Uint8Array.fromBase64(p);
-      data.set(a, n);
-      n += a.length;
-    } else {
-      const a = atob(p);
-      for (let i = 0; i < a.length; i++) data[n++] = a.charCodeAt(i);
-    }
-    e.remove();
-  }
-  return data;
-}
-export async function loadEarth(scene, notify, redraw) {
-  const [raw] = await Promise.all([binary(notify), loadSurfaces(), photosReady()]);
-  const tour = { value: false };
-  const cast = roadShadow10;
-  const records = [];
-  let progress = 0;
-  const group = new T.Group();
-  group.userData.surveyBase = true;
-  scene.add(group);
-  async function mesh(r) {
-    const [name, off, sz, bytes, count, indices, wide, X, Y, Z, sx, sy, szv] = r;
-    const stream = new Blob([raw.subarray(off, off + sz)])
-      .stream()
-      .pipeThrough(new DecompressionStream('deflate'));
-    const data = await new Response(stream).arrayBuffer();
+function tileGeometry(data, r) {
+    const [,,,,count,indices,wide,X,Y,Z,sx,sy,szv]=r;
     const point = new Uint16Array(data, 0, count * 3);
     const pos = new Float32Array(point.length);
     for (let i = 0; i < point.length; i += 3) {
@@ -93,9 +58,15 @@ export async function loadEarth(scene, notify, redraw) {
     g.setIndex(new T.BufferAttribute(idx, 1));
     g.computeBoundingSphere();
     g.computeBoundingBox();
+    return g;
+}
+
+function tileMaterial(tour, cast, distant = false) {
     const mat = new T.MeshBasicMaterial({ side: T.DoubleSide, toneMapped: false });
+    mat.vertexColors = !!distant;
     mat.onBeforeCompile = (shader) => {
       Object.assign(shader.uniforms, stoneMaps, woodlandUniforms);
+      if (distant) shader.uniforms.hdOverview = { value: distant };
       shader.uniforms.scenic = tour;
       shader.uniforms.flyShadow = cast;
       shader.vertexShader =
@@ -106,6 +77,7 @@ export async function loadEarth(scene, notify, redraw) {
         );
 
       shader.fragmentShader =
+        (distant ? 'uniform sampler2D hdOverview;\n' : '') +
         woodlandGLSL + detail9 +
         'varying vec3 surveyPosition; uniform bool scenic; uniform vec4 flyShadow;\n' +
         shader.fragmentShader.replace(
@@ -132,7 +104,18 @@ export async function loadEarth(scene, notify, redraw) {
     if(p.y>5.64 && p.y<11.65 && distance(p.xz,vec2(453.96,381.55))<3.68) discard;
     if(abs(p.x - (450.76 + .207 * (p.z-361.14))) < 1.16 && abs(p.z - 361.14) < 5.15 && p.y<5.2) discard;
     if(abs(p.x-47.67)<1.78 && abs(p.z-1.23)<3.78 && p.y>100.83 && p.y<105.5) discard;
-    #ifdef USE_MAP
+    #ifdef USE_COLOR
+      // Preserve fine roof and canopy detail between distant vertices.
+      vec3 albedo=sRGBTransferEOTF(vec4(vColor,1.)).rgb;
+      vec2 siteUV=(p.xz+vec2(800.,1024.))/2048.;
+      vec3 overhead=texture2D(hdOverview,siteUV).rgb;
+      vec3 normalLOD=normalize(cross(dFdx(p),dFdy(p)));
+      float roof=smoothstep(.23,.83,abs(normalLOD.y));
+      float same=1.-smoothstep(.18,.73,length(albedo-overhead));
+      if (dot(overhead,overhead)>.0002)
+        albedo=mix(albedo,overhead,(.24+.59*roof)*(.48+.52*same));
+      diffuseColor.rgb=albedo;
+    #elif defined(USE_MAP)
       // Keep perspective foreshortening and anisotropy. A modest sub-mip bias
       // retains mortar and cornices without pushing foliage to mip zero.
       vec2 gx = dFdx(vMapUv), gy = dFdy(vMapUv);
@@ -176,7 +159,55 @@ export async function loadEarth(scene, notify, redraw) {
     if (!scenic) diffuseColor.rgb=clamp(c*1.046-vec3(.012,.014,.017),0.,1.);
    `,
         );
+      if (distant) shader.fragmentShader = shader.fragmentShader.replace('#include <color_fragment>', '');
     };
+    return mat;
+}
+
+// The local coordinate system is east/up/south, in metres with the
+// University's map pin for the University Library as the horizontal origin.
+// Each texture is the original image stored in the LandsD b3dm, including
+// the UV mapping and baked colours of the aerial survey.
+async function binary(progress) {
+  const packs = document.querySelectorAll('script.tilepack');
+  if (!packs.length) return survey(progress);
+  const last = tiles.at(-1),
+    data = new Uint8Array(last[1] + last[2] + last[3]);
+  let n = 0;
+  for (const e of packs) {
+    const p = e.textContent;
+    if (Uint8Array.fromBase64) {
+      const a = Uint8Array.fromBase64(p);
+      data.set(a, n);
+      n += a.length;
+    } else {
+      const a = atob(p);
+      for (let i = 0; i < a.length; i++) data[n++] = a.charCodeAt(i);
+    }
+    e.remove();
+  }
+  return data;
+}
+export async function loadEarth(scene, notify, redraw) {
+  if (streaming) return streamEarth(scene, notify, redraw, {
+    tileGeometry, tileMaterial, imageSize, loadSurfaces, photosReady, cast: roadShadow10,
+  });
+  const [raw] = await Promise.all([binary(notify), loadSurfaces(), photosReady()]);
+  const tour = { value: false };
+  const cast = roadShadow10;
+  const records = [];
+  let progress = 0;
+  const group = new T.Group();
+  group.userData.surveyBase = true;
+  scene.add(group);
+  async function mesh(r) {
+    const [name, off, sz, bytes, count, indices, wide, X, Y, Z, sx, sy, szv] = r;
+    const stream = new Blob([raw.subarray(off, off + sz)])
+      .stream()
+      .pipeThrough(new DecompressionStream('deflate'));
+    const data = await new Response(stream).arrayBuffer();
+    const g = tileGeometry(data, r);
+    const mat = tileMaterial(tour, cast);
     const obj = new T.Mesh(g, mat);
     obj.visible = false;
     obj.name = name;
@@ -256,6 +287,10 @@ export async function loadEarth(scene, notify, redraw) {
       tex.colorSpace = T.SRGBColorSpace;
       tex.wrapS = tex.wrapT = T.RepeatWrapping;
       tex.anisotropy = lv >= 512 ? 16 : 6;
+      tex.onUpdate = texture => {
+        texture.image.close?.();
+        texture.onUpdate = null;
+      };
       tex.needsUpdate = true;
       const m = t.obj.material;
       if (m.map) {

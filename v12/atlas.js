@@ -81,6 +81,11 @@ const style = `
 #atlas .tag.major{font-size:14px;background:#fcfbedf5;color:#0f2228;font-weight:650;letter-spacing:.06em}
 #atlas .tag.major:hover,#atlas .tag.major.selected{background:var(--hot)}
 #atlas #waitMap{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#10232b;z-index:6;font-size:15px;letter-spacing:.14em;transition:opacity .32s;pointer-events:none}
+#atlas #waitMap.fault{pointer-events:auto;z-index:12;padding:20px}
+#atlas #waitMap.fault div{display:none}
+#atlas #waitMap.fault span{max-width:34em;line-height:1.8;letter-spacing:.04em;font-size:14px;overflow-wrap:anywhere}
+#atlas #waitMap a{pointer-events:auto;color:var(--hot);padding:15px 8px;margin:12px auto 0;font-size:14px}
+#atlas #waitMap button{margin:20px auto 0;padding:0 20px;background:var(--hot);color:#10232b;font-weight:600}
 #waitMap span{display:block;margin-top:13px;font:11px var(--mono);letter-spacing:.16em;color:#ced7da}
 #waitMap div{height:3px;width:210px;background:#fff2;margin-top:19px}
 #waitMap i{display:block;height:100%;width:0;background:#ffcb6a;transition:width .15s}
@@ -161,7 +166,7 @@ function clean(t) {
     .join('')
     .replace(/[\s.’'·-]/g, '');
 }
-export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
+export function setupAtlas(onExit, initial = null, initialTour = false, sound, boot = null) {
   const el = document.createElement('section');
   el.id = 'atlas';
   el.setAttribute('aria-label', '中大校园实景地图');
@@ -183,7 +188,22 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
  <p>地面漫游和对战使用独立的程序化场景，蓝点表示估算位置。可从百万大道、图书馆、科学馆、联合书院或新亚书院开始漫游。对战范围为图书馆前广场和大道西段。</p><button id="mobileMenu">进入游戏菜单</button></section>
  <footer id="foot"><span id="mapScale"><i id="scaleLeg"></i><span id="scaletext"></span></span><span id="readout"></span><span>© 香港特别行政区政府地政总署 · <a href="https://portal.csdi.gov.hk/" target="_blank" rel="noopener">CSDI</a>　地标 © <a href="https://www.cuhk.edu.hk/english/campus/cuhk-campus-map.html" target="_blank" rel="noopener">CUHK</a></span></footer>
  <div id="stream" hidden></div>
- <div id="waitMap">香港中文大学 · 三维实景<span id="loadMsg">LOADING CAMPUS</span><div><i id="loadBar"></i></div></div>`;
+ <div id="waitMap">香港中文大学 · 三维实景<span id="loadMsg" role="status">LOADING CAMPUS</span><div><i id="loadBar"></i></div>
+ <button id="retryMap" hidden>以流畅模式重新加载</button>
+ ${!globalThis.campusAssets && location.protocol !== 'file:' ? '<a href="../v11/fly.html">返回轻量驾驶</a>' : ''}</div>`;
+  let hdStream;
+  if (boot) {
+    const canvas = boot.canvas;
+    canvas.id = 'survey';
+    canvas.tabIndex = 0;
+    canvas.setAttribute('aria-label','实景三维地图');
+    el.querySelector('#survey').replaceWith(canvas);
+    hdStream = document.createElement('button');
+    hdStream.id = 'hdStream';
+    hdStream.hidden = true;
+    hdStream.onclick = () => earth?.retry();
+    el.append(hdStream);
+  }
   document.body.appendChild(el);
   const setMapFocus = (on) => {
     for (const child of document.body.children)
@@ -224,12 +244,31 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
   addMei12(scene);
   addSports12(scene);
 
+
   let fromFlight = false,
-    ultra = !matchMedia('(pointer: coarse)').matches;
+    ultra = boot ? $('start4k').checked : !matchMedia('(pointer: coarse)').matches;
   const camera = new T.PerspectiveCamera(40, 1, 0.25, 3800),
     flat = new T.OrthographicCamera(-1, 1, 1, -1, 0.2, 3900);
   const origin = new V(),
     temp = new V();
+  let failure;
+  function fail(message) {
+    failure = message;
+    const panel = $('waitMap');
+    panel.hidden = false;
+    panel.classList.add('fault');
+    $('loadMsg').textContent = message;
+    earth?.suspend();
+    $('retryMap').hidden = false;
+    if (visible) $('retryMap').focus();
+  }
+  $('retryMap').onclick = () => {
+    location.hash = 'smooth';
+    location.reload();
+  };
+  canvas.addEventListener('webglcontextlost', () => {
+    fail('图形资源不足或显卡连接中断。关闭其他占用显存的页面后重试。');
+  });
   let dirty = true,
     visible = false,
     earth,
@@ -466,7 +505,7 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
       : Math.min(Math.max(1.1, devicePixelRatio), 2, Math.sqrt(3100000 / (w * h)), edge / long);
     const px = Math.round(w * scale),
       py = Math.round(h * scale);
-    renderer.setDrawingBufferSize(px, py, 1);
+    if (canvas.width !== px || canvas.height !== py) renderer.setDrawingBufferSize(px, py, 1);
     const dims = px + ' × ' + py;
     for (const id of ['tcQuality', 'cvQuality']) {
       const button = $(id);
@@ -676,6 +715,10 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
     'keydown',
     (e) => {
       if (!visible || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (failure) {
+        if (e.code === 'Escape') action('return');
+        return;
+      }
       e.stopImmediatePropagation();
       if (tour.active) {
         tour.key(e);
@@ -808,8 +851,26 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
       '° E';
   }
   function frame(now) {
-    if (!visible) return;
+    if (!visible || failure) return;
     requestAnimationFrame(frame);
+    try {
+      drawFrame(now);
+      if (boot && earth && !first && !failure) {
+        const {refining,visible,failed} = earth.stats();
+        const failedIdle = failed && !refining;
+        hdStream.hidden = !refining && !failed;
+        hdStream.classList.toggle('fault',!!failedIdle);
+        hdStream.disabled = !failedIdle;
+        hdStream.style.width = failedIdle ? 'auto' : 100 * visible / Math.max(1,visible+refining) + '%';
+        const message = failedIdle ? '部分高清图块未载入 · 点此重试' : '';
+        if (hdStream.textContent !== message) hdStream.textContent = message;
+      }
+    } catch (error) {
+      console.error(error);
+      fail('三维场景未能绘制。请确认浏览器支持 WebGL 2 并已启用图形加速。');
+    }
+  }
+  function drawFrame(now) {
     const dt = clamp((now - lastTime) / 1000, 0.001, 0.07);
     lastTime = now;
     if (!earth) return;
@@ -821,12 +882,14 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
         const { active, pending } = earth.stats(),
           n = active + pending;
         waiting = Math.max(n, waiting);
-        const loaded = Math.floor(30 + 70 * (1 - n / Math.max(1, waiting)));
+        const base = boot ? 80 : 30;
+        const loaded = Math.floor(base + (100 - base) * (1 - n / Math.max(1, waiting)));
         $('loadBar').style.width = loaded + '%';
         $('loadMsg').textContent = '正在加载校园实景　' + loaded + '%';
       } else if (first) {
         first = false;
         $('waitMap').hidden = true;
+        boot?.launched();
       }
       return;
     }
@@ -882,7 +945,7 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
     active.lookAt(origin);
     active.updateMatrixWorld();
     if ((moving && now - lastTileTime > 80) || (!moving && refresh)) {
-      earth.high(!matchMedia('(pointer:coarse)').matches,canvas.height);
+      earth.high(ultra,canvas.height);
       earth.focus(active, origin, pose.d);
       refresh = moving;
       lastTileTime = now;
@@ -930,13 +993,14 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
     $('resumeMap').lastChild.textContent = '返回';
     $('resumeMap').hidden = !position;
     $('enterMatch').hidden = !!position;
-    $('walkNow').hidden = !!position;
+    $('walkNow').hidden = !!position || !!boot;
     $('mobileMenu').hidden = !!position;
     $('stream').hidden = true;
     first = true;
     waiting = 0;
     lastTileTime = 0;
     $('waitMap').hidden = false;
+    if (failure) return fail(failure);
     $('loadBar').style.width = earth ? '30%' : '0%';
     $('loadMsg').textContent = flight ? '正在准备环校飞行' : '正在加载航拍实景';
     place(position);
@@ -954,7 +1018,8 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
   loadEarth(
     scene,
     (t, label) => {
-      $('loadBar').style.width = 30 * t + '%';
+      if (failure) return;
+      $('loadBar').style.width = (boot ? 80 : 30) * t + '%';
       if (label) $('loadMsg').textContent = label;
     },
     () => {
@@ -969,8 +1034,14 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
     })
     .catch((e) => {
       console.error(e);
-      $('loadMsg').textContent = '地图加载中断，请刷新页面重试或下载离线版';
-      setTimeout(() => action('return'), 2200);
+      if (failure) return;
+      if (typeof DecompressionStream === 'undefined' || typeof createImageBitmap === 'undefined') {
+        fail('浏览器缺少解压地图或解码图片的功能。请用新版桌面 Chrome 打开。');
+      } else if (globalThis.campusAssets) {
+        fail('离线数据无法载入。请检查下载是否完整，解压整个文件夹后重试。' + e.message);
+      } else {
+        fail('地图加载中断，请检查网络或本地服务器后重试。' + e.message);
+      }
     });
   return {
     open,

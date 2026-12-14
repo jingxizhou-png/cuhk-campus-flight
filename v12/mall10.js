@@ -152,15 +152,7 @@ export function addMall10(scene){
  finish('兆龍樓');
  // The source is a 9248 x 6936 JPG. Upload only the 896 x 2496 unobscured
  // swath of the corner at full native resolution, without resampling.
- const raw=sitePhoto('mall-pichiu.jpg'),pi=raw.clone();
- const crop=document.createElement('canvas');crop.width=896;crop.height=2496;
- pi.source=new T.Source(crop);pi.userData.originalSize=new T.Vector2(crop.width,crop.height);
- function extract(){
-  crop.getContext('2d',{alpha:false}).drawImage(raw.image,4544,2736,896,2496,0,0,896,2496);
-  pi.needsUpdate=true;
- }
- if(raw.image.complete&&raw.image.naturalWidth)extract();
- else raw.image.addEventListener('load',extract,{once:true});
+ const pi=sitePhoto('mall-pichiu.jpg',[4544,2736,896,2496]);
  const samples=[
    [[149,966],[222,968],[222,1186],[148,1186]], // ground-floor blinds
    [[151,697],[222,707],[222,855],[151,851]],
