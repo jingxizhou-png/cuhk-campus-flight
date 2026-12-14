@@ -1,0 +1,214 @@
+{
+  "pass": true,
+  "source_name": "sides.mp4",
+  "source_bytes": 1097709998,
+  "measurements": "sides.csv",
+  "target": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 30,
+    "frames": 3960,
+    "end_fade_frames": 0
+  },
+  "decoded_track": {
+    "codec": "avc1",
+    "coded_size": [
+      3840,
+      2160
+    ],
+    "display_size": [
+      3840,
+      2160
+    ],
+    "transform": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nominal_fps": 30.0,
+    "duration_s": 132.0,
+    "decoded_frames": 3960,
+    "status": "completed"
+  },
+  "per_frame": {
+    "count_checked": 3960,
+    "size_histogram": {
+      "3840x2160": 3960
+    },
+    "first_pts_seconds": 0.0,
+    "last_pts_seconds": 131.96666666666667,
+    "max_abs_pts_error_us": 0.0,
+    "max_abs_step_error_us": 0.0,
+    "pixels_checked_per_frame": [
+      7706704
+    ],
+    "all_luma_pixels_checked": 30518547840
+  },
+  "metrics": {
+    "luma_mean": {
+      "min": 72.30718,
+      "min_frame": 1607,
+      "p05": 89.27194,
+      "median": 124.923805,
+      "p95": 158.57589,
+      "max": 173.78108,
+      "max_frame": 854
+    },
+    "luma_sd": {
+      "min": 29.1283,
+      "min_frame": 2083,
+      "p05": 32.98249,
+      "median": 45.472145,
+      "p95": 55.51666,
+      "max": 61.81889,
+      "max_frame": 3054
+    },
+    "lap_rms": {
+      "min": 12.40158,
+      "min_frame": 3914,
+      "p05": 17.3948,
+      "median": 25.288815,
+      "p95": 34.13162,
+      "max": 42.65108,
+      "max_frame": 900
+    },
+    "sobel_rms": {
+      "min": 47.11655,
+      "min_frame": 1529,
+      "p05": 61.67232,
+      "median": 81.311255,
+      "p95": 111.17001,
+      "max": 132.77197,
+      "max_frame": 1126
+    },
+    "edge_fraction": {
+      "min": 0.0869866,
+      "min_frame": 2969,
+      "p05": 0.1038461,
+      "median": 0.2242384,
+      "p95": 0.3625498,
+      "max": 0.5014234,
+      "max_frame": 2025
+    },
+    "black_fraction": {
+      "min": 0.0,
+      "min_frame": 1379,
+      "p05": 2.6e-06,
+      "median": 0.00015865,
+      "p95": 0.0158304,
+      "max": 0.0298993,
+      "max_frame": 2520
+    },
+    "white_fraction": {
+      "min": 0.0,
+      "min_frame": 0,
+      "p05": 0.0,
+      "median": 2.62e-05,
+      "p95": 0.0025134,
+      "max": 0.0344757,
+      "max_frame": 225
+    },
+    "u_mean": {
+      "min": 117.66023,
+      "min_frame": 1395,
+      "p05": 122.41024,
+      "median": 127.590475,
+      "p95": 132.77073,
+      "max": 134.98809,
+      "max_frame": 2834
+    },
+    "v_mean": {
+      "min": 119.88577,
+      "min_frame": 2112,
+      "p05": 120.76632,
+      "median": 124.75638000000001,
+      "p95": 130.17169,
+      "max": 132.76841,
+      "max_frame": 1394
+    },
+    "extreme_chroma": {
+      "min": 0.0,
+      "min_frame": 0,
+      "p05": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "max_frame": 3959
+    },
+    "textured_tiles": {
+      "min": 22,
+      "min_frame": 1789,
+      "p05": 33,
+      "median": 39.0,
+      "p95": 40,
+      "max": 40,
+      "max_frame": 3959
+    }
+  },
+  "track_errors": [],
+  "frame_errors": {},
+  "review_candidates": {},
+  "declared_end_fade_findings": {},
+  "possible_scene_cuts": [
+    135,
+    225,
+    270,
+    315,
+    450,
+    675,
+    720,
+    810,
+    900,
+    1035,
+    1260,
+    1350,
+    1395,
+    1440,
+    1485,
+    1620,
+    2160,
+    2250,
+    2295,
+    2340,
+    2385,
+    2430,
+    2475,
+    2520,
+    2565,
+    2610,
+    2655,
+    2700,
+    2745,
+    2790,
+    2835,
+    2880,
+    2925,
+    2970,
+    3015,
+    3060,
+    3105,
+    3150,
+    3195,
+    3285,
+    3330,
+    3600,
+    3645,
+    3690,
+    3735,
+    3780,
+    3825,
+    3870,
+    3915
+  ],
+  "method": {
+    "input": "AVFoundation native decode to NV12 video-range, with no resize or composition. All timestamps and frame indices are zero based.",
+    "mask": "Exclude the lowest 150 rows and one additional pixel around the active rectangle for 3x3 support. Colour reads the entire active UV plane.",
+    "native_units": "8-bit video-range Y. Lap RMS uses the four-neighbour second derivative. Sobel RMS uses the Euclidean gradient of the unnormalized 3x3 Sobel filter. Edge fraction counts abs(Gx)+abs(Gy) >= 64. Black <= 21 and white >= 230.",
+    "grid": "8 columns x 5 rows in row-major order, 00 to 39. L = Laplacian RMS, G = Sobel RMS, E = edge fraction, M = mean luma, S = luma standard deviation, D = absolute luma difference from previous frame. Textured tiles require L >= 2 and E >= 0.005.",
+    "temporal": "Ratios compare each value to the lower median of up to nine preceding and nine following frames. A local detail dip requires a Laplacian ratio below 0.59 and either Sobel below 0.80 or edge fraction below 0.64. A cut candidate alone is informational.",
+    "scope": "These thresholds screen for potentially damaged frames. Natural variation, compression, motion and scene edits can influence metrics. They do not prove optical detail, source resolution, physical accuracy or an absence of all artifacts."
+  }
+}

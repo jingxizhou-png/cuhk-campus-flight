@@ -1,0 +1,2274 @@
+[
+ {
+  "cn": "崇基禮拜堂 · 西門",
+  "en": "Chung Chi Chapel / West entrance",
+  "pose": [
+   181,
+   36.5,
+   386,
+   196,
+   36,
+   386,
+   49
+  ],
+  "photos": [
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "东南角与外梯",
+    "https://www.christianweekly.net/2022/cwgraphics/3005_p51.jpg"
+   ],
+   [
+    "山墙与石材",
+    "https://www.ccc.cuhk.edu.hk/attachment/banner/1695018312HPSAA.jpg"
+   ]
+  ],
+  "desc": "按航测西立面恢复四扇上窗、门廊、檐口和入口台阶，清理穿入庭院的树冠。"
+ },
+ {
+  "cn": "崇基禮拜堂 · 南廊",
+  "en": "Chung Chi Chapel / South gallery",
+  "pose": [
+   235,
+   37.2,
+   419,
+   224,
+   33.2,
+   393,
+   41
+  ],
+  "photos": [
+   [
+    "东南角与外梯",
+    "https://www.christianweekly.net/2022/cwgraphics/3005_p51.jpg"
+   ],
+   [
+    "南侧回折梯",
+    "https://bucket-image.inkmaginecms.com/version/hd/1/image/2024/07/ab878635-fa52-48f3-b5d3-53427ba86718.jpg"
+   ],
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "参照照片还原阁楼窗下的设备、南廊与下层外梯，增加金属扶手和石砌挡墙。"
+ },
+ {
+  "cn": "錢穆圖書館 · 北翼",
+  "en": "Ch’ien Mu Library / North elevation",
+  "pose": [
+   392,
+   162,
+   -254,
+   379,
+   152,
+   -231,
+   48
+  ],
+  "photos": [
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "校方建筑侧照",
+    "https://cloud.itsc.cuhk.edu.hk/enewsasp/Photo/18108/Home%20image%2011.jpg"
+   ],
+   [
+    "西南角挑檐",
+    "https://commons.wikimedia.org/wiki/File:Ch%27ien_Mu_Library.JPG"
+   ]
+  ],
+  "desc": "按测绘重建北面窗带、成对百叶窗、竖向肋与楼顶圆顶，保留西侧连接桥。"
+ },
+ {
+  "cn": "錢穆圖書館 · 東翼",
+  "en": "Ch’ien Mu Library / East elevation",
+  "pose": [
+   416,
+   157,
+   -222,
+   390,
+   151,
+   -217,
+   42
+  ],
+  "photos": [
+   [
+    "西南角挑檐",
+    "https://commons.wikimedia.org/wiki/File:Ch%27ien_Mu_Library.JPG"
+   ],
+   [
+    "校方图书馆影集",
+    "https://www.lib.cuhk.edu.hk/en/libraries/nal/nal50/gallery-2020s/"
+   ],
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "重建东面中央凸出的整幅窗下墙、分格线和挑出的窗台。"
+ },
+ {
+  "cn": "胡忠圖書館 · 東翼",
+  "en": "Wu Chung Library / East elevation",
+  "pose": [
+   22,
+   150,
+   -175,
+   -3,
+   148,
+   -154,
+   48
+  ],
+  "photos": [
+   [
+    "东立面与双塔楼",
+    "https://commons.wikimedia.org/wiki/File:Wu_Chung_Multimedia_Library.jpg"
+   ],
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "西立面参照",
+    "https://cloud.itsc.cuhk.edu.hk/enewsasp/Photo/16980/United%20College%20Wu%20Chung%20Library.jpg"
+   ]
+  ],
+  "desc": "依东侧实景恢复高出屋面的两座圆弧楼梯间的竖格栅、裙房横窗与花槽。"
+ },
+ {
+  "cn": "胡忠圖書館 · 南側",
+  "en": "Wu Chung Library / South elevation",
+  "pose": [
+   -33,
+   151,
+   -124,
+   -10,
+   148,
+   -151,
+   47
+  ],
+  "photos": [
+   [
+    "东立面与双塔楼",
+    "https://commons.wikimedia.org/wiki/File:Wu_Chung_Multimedia_Library.jpg"
+   ],
+   [
+    "柱廊与悬挑",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2023/11/Building-Exterior-3.jpg"
+   ],
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "沿南侧柱廊延伸裙楼的低窗和片墙，补足转角收边与地面台阶。"
+ },
+ {
+  "cn": "逸夫大講堂 · 東牆",
+  "en": "Shaw College Lecture Theatre / East wall",
+  "pose": [
+   -312,
+   91,
+   -336,
+   -329,
+   88.4,
+   -323,
+   43
+  ],
+  "photos": [
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "逸夫大讲堂实景",
+    "https://www.shaw.cuhk.edu.hk/sites/default/files/share/images/facilities_hostels/Lecture_Theatre-2.jpg"
+   ],
+   [
+    "书院设施介绍",
+    "https://www.shaw.cuhk.edu.hk/zh/content/buildings_facilities"
+   ]
+  ],
+  "desc": "按航测东向立面重建斜角竖井、分层百叶、外灯及地面侧门。"
+ },
+ {
+  "cn": "逸夫大講堂 · 西翼",
+  "en": "Shaw College Lecture Theatre / West wing",
+  "pose": [
+   -379,
+   91,
+   -332,
+   -357,
+   85,
+   -322,
+   39
+  ],
+  "photos": [
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "书院旧航照",
+    "https://www.cuhk.edu.hk/shaw/ShawNet/0504/photolarge/campus_revised.jpg"
+   ],
+   [
+    "逸夫大讲堂实景",
+    "https://www.shaw.cuhk.edu.hk/sites/default/files/share/images/facilities_hostels/Lecture_Theatre-2.jpg"
+   ]
+  ],
+  "desc": "依据西翼实测转角复原退台、悬挑体量、玻璃窗、护栏和低层屋面光伏板。"
+ },
+ {
+  "cn": "晨興書院 · 格林伯格樓東端",
+  "en": "Morningside College / Greenberg east end",
+  "pose": [
+   614.5,
+   74.1,
+   26.1,
+   595.7,
+   71.5,
+   33.15,
+   53
+  ],
+  "photos": [
+   [
+    "建筑师侧立面照片",
+    "https://fcdn.goodq.top/caches/1d044e8c1e148f1b23d5dd35c1ed4fee/aHR0cHM6Ly93d3cuZ3Jhdml0eXBhcnRuZXJzaGlwLmNvbS9xZnktY29udGVudC91cGxvYWRzLzIwMjIvMDEvODVkMDBlYTE1N2E0OWZiMmEyYTg5NWMzNjE2OWRmYjMtMTIwMHg4MDAuanBn.jpg"
+   ],
+   [
+    "楼板与百叶细部",
+    "https://fcdn.goodq.top/caches/1d044e8c1e148f1b23d5dd35c1ed4fee/aHR0cHM6Ly93d3cuZ3Jhdml0eXBhcnRuZXJzaGlwLmNvbS9xZnktY29udGVudC91cGxvYWRzLzIwMjIvMDEvMDI4OTNhY2RjOWJiYjI2MGU3YTA4ZDIzNjYyMTkwZTktMTIwMHg4MDAuanBn.jpg"
+   ],
+   [
+    "书院庭院全景",
+    "https://www.morningside.cuhk.edu.hk/f/page/591/1434/800p0/_DSC8967.jpg"
+   ]
+  ],
+  "desc": "按实测拆分临山弧面、两端楼梯间与转角玻璃，补回陶色百叶、楼板挑边及方窗凹槽。"
+ },
+ {
+  "cn": "晨興書院 · 高座西立面",
+  "en": "Morningside College / High Block west",
+  "pose": [
+   525,
+   80,
+   59,
+   555,
+   82,
+   71,
+   60
+  ],
+  "photos": [
+   [
+    "高座与低座西侧合照",
+    "https://fcdn.goodq.top/caches/1d044e8c1e148f1b23d5dd35c1ed4fee/aHR0cHM6Ly93d3cuZ3Jhdml0eXBhcnRuZXJzaGlwLmNvbS9xZnktY29udGVudC91cGxvYWRzLzIwMjIvMDEvNGU5NDRiNThhYzFmNDBiZmE4ODFlMzM5MjJjMTMzYTYtMTIwMHg4MDAuanBn.jpg"
+   ],
+   [
+    "建筑师项目相册",
+    "https://www.gravitypartnership.com/?page_id=13835"
+   ],
+   [
+    "书院阶梯与高座侧面",
+    "https://www.morningside.cuhk.edu.hk/f/page/591/1434/285p0/_DSC8985.jpg"
+   ]
+  ],
+  "desc": "依建筑师斜摄照片重排西侧窄窗、赤陶饰板与混凝土腰带，补回北侧楼梯遮阳格栅。"
+ },
+ {
+  "cn": "善衡書院 · 何添堂北面",
+  "en": "S.H. Ho College / Ho Tim Hall north",
+  "pose": [
+   508,
+   90,
+   82,
+   536,
+   86,
+   102,
+   65
+  ],
+  "photos": [
+   [
+    "路旁仰视窗间墙",
+    "https://commons.wikimedia.org/wiki/File:S.H._Ho_College_bus_stop_flag_05-05-2015.jpg"
+   ],
+   [
+    "书院双楼近景",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-1692.jpg"
+   ],
+   [
+    "测绘数据",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "依据测绘侧视图重建五列宿舍窗、通风槽、转角突出玻璃间及侧面楼梯窗。"
+ },
+ {
+  "cn": "善衡書院 · 利國偉堂西南角",
+  "en": "S.H. Ho College / Lee Quo Wei Hall southwest",
+  "pose": [
+   469,
+   90,
+   150,
+   499,
+   79,
+   136,
+   56
+  ],
+  "photos": [
+   [
+    "山下远摄与端墙",
+    "https://commons.wikimedia.org/wiki/File:SH_Ho_College.JPG"
+   ],
+   [
+    "书院窗套近照",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-1705.jpg"
+   ],
+   [
+    "书院校园相册",
+    "https://www.shho.cuhk.edu.hk/photos/campus/"
+   ]
+  ],
+  "desc": "还原背向草坪的两组四列窗、错层陶色侧翼、楼层折边及南端凸出的竖井。"
+ },
+ {
+  "cn": "和聲書院 · 臨山背牆",
+  "en": "Lee Woo Sing College / Hillside elevation",
+  "pose": [
+   -98.6626,
+   138,
+   -239.3547,
+   -78.2312,
+   119,
+   -293.1929,
+   51
+  ],
+  "photos": [
+   [
+    "斜看宿舍窗格",
+    "https://s3.amazonaws.com/gs-geo-images/aa5b0235-c70e-4e53-a9e3-83a016eec714.jpg"
+   ],
+   [
+    "正门上方的遮阳板与窗框",
+    "https://www.cuhk.edu.hk/english/images/college/LeeWooSing_scene1.jpg"
+   ],
+   [
+    "宿舍庭院实景",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Green-Courtyard-1.jpg"
+   ]
+  ],
+  "desc": "按测绘的外缘重建高低两段背墙。横向遮阳板、铝制通风格栅、分片玻璃及窗台分别建模。背墙的开窗根据可见部分与同座外墙估算。"
+ },
+ {
+  "cn": "和聲書院 · 北座山坡側",
+  "en": "Lee Woo Sing College / North block and hillside podium",
+  "pose": [
+   -109.6142,
+   128,
+   -370.4465,
+   -56.8559,
+   111,
+   -340.0234,
+   44
+  ],
+  "photos": [
+   [
+    "南北两座与临坡平台",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2013/07/LWSCollege.jpg"
+   ],
+   [
+    "学院设施图",
+    "https://www.ws.cuhk.edu.hk/wp-content/uploads/2020/10/Campus-Facilities-.png"
+   ],
+   [
+    "校园发展构想图",
+    "https://www.oia.cuhk.edu.hk/f/news/738/880p768/3%20Lee%20Woo%20Sing%20College.jpg"
+   ]
+  ],
+  "desc": "补上北座端墙、狭长楼梯窗、下层窗带、露台栏杆及大堂下方的斜撑。支架轮廓结合航测和外观照片推算。"
+ },
+ {
+  "cn": "伍宜孫書院 · 西翼轉角",
+  "en": "Wu Yee Sun College / West wing corner",
+  "pose": [
+   -306.9592,
+   137,
+   -253.4535,
+   -253.3919,
+   124,
+   -286.4919,
+   49
+  ],
+  "photos": [
+   [
+    "校园发展处西侧远景",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/WYSCollege2-1.jpg"
+   ],
+   [
+    "教学楼和宿舍剖面图",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/WYSCollege2-2.jpg"
+   ],
+   [
+    "宿舍双翼全景",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/WYSCollege-1.jpg"
+   ]
+  ],
+  "desc": "沿西翼七组折面窗补足棕色外墙、窗台和角部玻璃幕墙。楼梯间的墙面从两侧向内退进。"
+ },
+ {
+  "cn": "伍宜孫書院 · 東翼外牆",
+  "en": "Wu Yee Sun College / East wing elevation",
+  "pose": [
+   -143.5581,
+   134,
+   -309.9342,
+   -211.2672,
+   120,
+   -300.5814,
+   49
+  ],
+  "photos": [
+   [
+    "校园发展处东翼远景",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/WYSCollege-1.jpg"
+   ],
+   [
+    "中庭可见的折面窗",
+    "https://wys.cuhk.edu.hk/cms/wp-content/uploads/2016/03/CUHK-WYS-College-F_014_R.jpg"
+   ],
+   [
+    "内庭斜视与转角",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/WYSCollege2-3.jpg"
+   ]
+  ],
+  "desc": "沿东翼十一组折面窗增加折角、窗楣、窗台和金属框。根据实景与测绘修正底层窗带、平台、栏杆及深色墙面。"
+ },
+ {
+  "cn": "敬文書院 · 臨山背牆",
+  "en": "CW Chu College / Hillside",
+  "pose": [
+   162,
+   37,
+   -609,
+   156,
+   33,
+   -619,
+   49
+  ],
+  "photos": [
+   [
+    "校方院舍资料",
+    "https://cwchu.cuhk.edu.hk/about-cw-chu-college/college-premises/"
+   ],
+   [
+    "院舍全景",
+    "https://commons.wikimedia.org/wiki/File:CW_Chu_College_overview.jpg"
+   ]
+  ],
+  "desc": "近看向山的宿舍外墙，按楼层校正退台、通风百叶与深色饰板。"
+ },
+ {
+  "cn": "敬文書院 · 西翼轉角",
+  "en": "CW Chu College / West wing",
+  "pose": [
+   121,
+   46,
+   -679,
+   140,
+   31,
+   -657,
+   44
+  ],
+  "photos": [
+   [
+    "校园发展处",
+    "https://www.cdo.cuhk.edu.hk/portfolio/c-w-chu-college/"
+   ],
+   [
+    "宿舍实景",
+    "https://cwchu.cuhk.edu.hk/wp-content/uploads/Hostel_2018.jpg"
+   ]
+  ],
+  "desc": "从校园环路方向观察西翼端墙、悬挑与纵深窗套，增加混凝土表面和饰板的纹理。"
+ },
+ {
+  "cn": "大學圖書館 · 南立面",
+  "en": "University Library / South elevation",
+  "pose": [
+   10,
+   116,
+   54,
+   5,
+   111,
+   20,
+   40
+  ],
+  "photos": [
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "《中大通讯》旧馆转角",
+    "https://www.iso.cuhk.edu.hk/images/publication/archive/newsletter/404/original/U_Library_2012.jpg"
+   ],
+   [
+    "Aedas 扩建实景",
+    "https://www.aedas.com/en/project/the-chinese-university-of-hong-kong-library-extension-2/"
+   ],
+   [
+    "建筑师现场照片",
+    "https://aedas-wps-hk-prd.oss-cn-hongkong.aliyuncs.com/media/2025/06/CUHK-Library-Ext016-Cary.jpg"
+   ]
+  ],
+  "desc": "按测绘剖面重建南侧折板，补齐两层凹窗、挑梁和下层窄窗。窗框进深及局部开口位置为估算。"
+ },
+ {
+  "cn": "大學圖書館 · 東南折角",
+  "en": "University Library / Southeast corner",
+  "pose": [
+   33,
+   117,
+   38,
+   19,
+   113,
+   20,
+   44
+  ],
+  "photos": [
+   [
+    "地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "《中大通讯》旧馆转角",
+    "https://www.iso.cuhk.edu.hk/images/publication/archive/newsletter/404/original/U_Library_2012.jpg"
+   ],
+   [
+    "Aedas 扩建实景",
+    "https://www.aedas.com/en/project/the-chinese-university-of-hong-kong-library-extension-2/"
+   ],
+   [
+    "建筑师现场照片",
+    "https://aedas-wps-hk-prd.oss-cn-hongkong.aliyuncs.com/media/2025/06/CUHK-Library-Ext002_R-Cary.jpg"
+   ]
+  ],
+  "desc": "从东南角检查两侧折板转角、斜面窗洞与板底支撑。保留西侧原测绘施工围挡。"
+ },
+ {
+  "cn": "崇基學院 · 崇基禮拜堂",
+  "en": "Chung Chi College / Chapel",
+  "pose": [
+   259,
+   41,
+   403,
+   232,
+   34,
+   391,
+   47
+  ],
+  "photos": [
+   [
+    "礼拜堂正面",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_The-College-Chapel-1.jpg"
+   ],
+   [
+    "石墙与花砖",
+    "https://www.ccc.cuhk.edu.hk/attachment/upload/files/publication/newsletter/2024/20241120/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202024-11-20%20154029.jpg"
+   ],
+   [
+    "校方建筑介绍",
+    "https://www.ccc.cuhk.edu.hk/en/publication_detail.php?cid=13&id=331"
+   ]
+  ],
+  "desc": "重建斜屋顶、花岗岩山墙、十字架、竖向玻璃窗及下层门廊。"
+ },
+ {
+  "cn": "新亞書院 · 錢穆圖書館",
+  "en": "New Asia College / Ch’ien Mu Library",
+  "pose": [
+   323,
+   150,
+   -221,
+   357,
+   149,
+   -217,
+   43
+  ],
+  "photos": [
+   [
+    "图书馆正面",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2023/05/2020s_image-1.jpg"
+   ],
+   [
+    "外墙转角",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2023/05/2020s_image-2.jpg"
+   ]
+  ],
+  "desc": "恢复正门偏置的布局、两扇方窗的斜面窗套、玻璃入口和连续窗带。"
+ },
+ {
+  "cn": "聯合書院 · 胡忠圖書館",
+  "en": "United College  /  Wu Chung Library",
+  "pose": [
+   -63,
+   147,
+   -153,
+   -16,
+   149,
+   -153,
+   40
+  ],
+  "photos": [
+   [
+    "图书馆西立面",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2023/11/8.2.jpg"
+   ],
+   [
+    "草坪全景",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2022/08/UC1_0.jpg"
+   ],
+   [
+    "原有混凝土斜挑檐",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2023/11/Building-Exterior-3.jpg"
+   ],
+   [
+    "正面柱廊",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2023/11/Building-Exterior-2.jpg"
+   ]
+  ],
+  "desc": "三道混凝土挑檐环绕楼体，窗带位于斜挑檐下。正面五个字从右向左读。"
+ },
+ {
+  "cn": "逸夫書院 · 大講堂",
+  "en": "Shaw College  /  Lecture Theatre",
+  "pose": [
+   -345,
+   89,
+   -369,
+   -344,
+   86,
+   -327,
+   39
+  ],
+  "photos": [
+   [
+    "大讲堂正面",
+    "https://www.cpr.cuhk.edu.hk/wp-content/uploads/resource/videoandphoto/2_Lecture-Theatre.jpg"
+   ],
+   [
+    "大讲堂与入口",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Lecture-Theatre-1.jpg"
+   ],
+   [
+    "书院广场",
+    "https://www.cpr.cuhk.edu.hk/wp-content/uploads/resource/videoandphoto/1_College-Sign-and-Mural.jpg"
+   ]
+  ],
+  "desc": "大讲堂门厅与主楼朝向不同。低空斜看时，可以透过白色门架看到玻璃楼梯厅、台阶和花坛。"
+ },
+ {
+  "cn": "晨興書院 · 宿舍與庭院",
+  "en": "Morningside College / Courtyard",
+  "pose": [
+   596,
+   72,
+   78,
+   572,
+   69,
+   47,
+   56
+  ],
+  "photos": [
+   [
+    "大楼外观",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Maurice-R-Greenberg-Bldg-1.jpg"
+   ],
+   [
+    "塔楼与宿舍",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/Morningside.jpg"
+   ],
+   [
+    "外墙近景",
+    "https://www.morningside.cuhk.edu.hk/f/page/591/1434/390p0/064_2.jpg"
+   ]
+  ],
+  "desc": "按航测分段复原弧形宿舍、外廊柱、红砖窗间墙和塔楼底层门廊。"
+ },
+ {
+  "cn": "善衡書院 · 宿舍",
+  "en": "S.H. Ho College / Residence halls",
+  "pose": [
+   567,
+   92,
+   174,
+   521,
+   79,
+   128,
+   47
+  ],
+  "photos": [
+   [
+    "遮阳板近照",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-1705.jpg"
+   ],
+   [
+    "窗格",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-1714.jpg"
+   ],
+   [
+    "平台百叶",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-2131.jpg"
+   ],
+   [
+    "学生宿舍",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_College-Hostels-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "和聲書院 · 綠庭",
+  "en": "Lee Woo Sing College / Green Courtyard",
+  "pose": [
+   -100.8545,
+   118,
+   -340.3754,
+   -65.1036,
+   109,
+   -309.0884,
+   51
+  ],
+  "photos": [
+   [
+    "绿庭实景",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Green-Courtyard-1.jpg"
+   ],
+   [
+    "南北座与平台",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2013/07/LWSCollege.jpg"
+   ]
+  ],
+  "desc": "将两座宿舍的阶梯形屋顶、窗台、遮阳板和楼梯间与航测墙面对齐，在庭院补上绿伞、桌椅及临坡护栏。"
+ },
+ {
+  "cn": "伍宜孫書院 · 雙翼院舍",
+  "en": "Wu Yee Sun College / Twin blocks",
+  "pose": [
+   -214.8817,
+   135,
+   -402.8748,
+   -230.6818,
+   119,
+   -300.8534,
+   42
+  ],
+  "photos": [
+   [
+    "从山下看院舍",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_Full-View-1.jpg"
+   ],
+   [
+    "双翼全景",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/WYSCollege-1.jpg"
+   ],
+   [
+    "内庭与折面窗",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Close-View-1.jpg"
+   ]
+  ],
+  "desc": "两翼宿舍的开间和进深不同。北侧为错层的绿墙与外廊，顶部保留航测的屋面轮廓。"
+ },
+ {
+  "cn": "崇基學院 · 禮拜堂花磚",
+  "en": "Chung Chi College / Chapel screens",
+  "pose": [
+   251,
+   44,
+   414,
+   222,
+   33,
+   391,
+   49
+  ],
+  "photos": [
+   [
+    "花砖与窗带",
+    "https://www.ccc.cuhk.edu.hk/attachment/upload/files/publication/newsletter/2024/20241120/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202024-11-20%20154029.jpg"
+   ],
+   [
+    "正面石墙",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_The-College-Chapel-1.jpg"
+   ]
+  ],
+  "desc": "按实景区分上下两层混凝土通花墙，补回侧面的紫色墙板和高窗。"
+ },
+ {
+  "cn": "新亞書院 · 圓形廣場",
+  "en": "New Asia College / Amphitheatre",
+  "pose": [
+   346,
+   144,
+   -174,
+   362,
+   143,
+   -187,
+   49
+  ],
+  "photos": [
+   [
+    "广场与水塔",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_The-Amphitheatre-and-Water-Tower-1.jpg"
+   ],
+   [
+    "看台校名",
+    "https://www.na.cuhk.edu.hk/wp-content/uploads/2022/08/%E5%9C%9610-5.jpg"
+   ],
+   [
+    "书院游踪",
+    "https://www.na.cuhk.edu.hk/social_media_columns/%E3%80%90campus-tour-new-asia-amphitheatre%E3%80%91/"
+   ]
+  ],
+  "desc": "按照航测半径与高差重建弧形看台、两侧梯级及上缘校名。"
+ },
+ {
+  "cn": "晨興書院 · 弧形立面",
+  "en": "Morningside College / Greenberg Building",
+  "pose": [
+   572,
+   69,
+   66,
+   574,
+   70,
+   51,
+   56
+  ],
+  "photos": [
+   [
+    "格林伯格大楼",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Maurice-R-Greenberg-Bldg-1.jpg"
+   ],
+   [
+    "晨兴相册",
+    "https://www.morningside.cuhk.edu.hk/news-and-events/photo-gallery/college-campus-photo"
+   ]
+  ],
+  "desc": "侧向观察窗套、通风格栅、砖墙和底层柱廊。"
+ },
+ {
+  "cn": "善衡書院 · 草坪",
+  "en": "S.H. Ho College / Lawn",
+  "pose": [
+   546.2,
+   65,
+   134,
+   536,
+   63.51,
+   119,
+   68
+  ],
+  "photos": [
+   [
+    "宿舍草坪",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-1692.jpg"
+   ],
+   [
+    "花园与雕塑",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-1808-1.jpg"
+   ],
+   [
+    "何添堂",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-1714.jpg"
+   ]
+  ],
+  "desc": "补回草地、绿篱、长椅与雕塑基座，雕塑轮廓按照片估计。"
+ },
+ {
+  "cn": "和聲書院 · 正門",
+  "en": "Lee Woo Sing College / Entrance",
+  "pose": [
+   -33.0727,
+   109,
+   -312.8323,
+   -54.088,
+   105,
+   -311.0004,
+   51
+  ],
+  "photos": [
+   [
+    "正门雨棚与楼体",
+    "https://www.ws.cuhk.edu.hk/wp-content/uploads/2025/01/College-Main-Entrance-2023-Scaled.jpg"
+   ],
+   [
+    "入口与双语招牌",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_College-Entrance-1-1-1.jpg"
+   ]
+  ],
+  "desc": "环形车道旁的大堂入口改用独立雨棚、门框、玻璃幕墙、石牌和双语书院名。"
+ },
+ {
+  "cn": "伍宜孫書院 · 露天廣場",
+  "en": "Wu Yee Sun College / Amphitheatre",
+  "pose": [
+   -231.3592,
+   110,
+   -329.7072,
+   -226.0498,
+   111,
+   -289.5598,
+   52
+  ],
+  "photos": [
+   [
+    "广场台阶与连廊",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2013/07/WYSCollege3-1.jpg"
+   ],
+   [
+    "庭院夜景",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/WYSCollege.jpg"
+   ],
+   [
+    "平台与陶瓦屋顶",
+    "https://wys.cuhk.edu.hk/cms/wp-content/uploads/2016/11/DSC_2298.jpg"
+   ]
+  ],
+  "desc": "连接两翼的绿色长廊按两侧不同的开窗排列建模。台阶、看台和连廊下方的门窗采用分层构件。"
+ },
+ {
+  "cn": "敬文書院",
+  "en": "CW Chu College",
+  "pose": [
+   170,
+   56,
+   -729,
+   161,
+   33,
+   -639,
+   45
+  ],
+  "photos": [
+   [
+    "空中全景",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/CWCCollege-1.jpg"
+   ],
+   [
+    "从路边仰望",
+    "https://cwchu.cuhk.edu.hk/wp-content/uploads/College_Campus_daytime_small_size.jpg"
+   ],
+   [
+    "正面庭院",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_College-Full-View-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "敬文書院 · 入口廣場",
+  "en": "CW Chu College  /  Piazza",
+  "pose": [
+   166,
+   26,
+   -690,
+   163,
+   21.8,
+   -645,
+   43
+  ],
+  "photos": [
+   [
+    "正门石牌",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_College-Entrance-3-1.jpg"
+   ],
+   [
+    "车道和台阶",
+    "https://cwchu.cuhk.edu.hk/wp-content/uploads/College_Campus_daytime_small_size.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "新亞書院 · 院名牆",
+  "en": "New Asia College / Memorial wall",
+  "pose": [
+   355,
+   150,
+   -188,
+   346,
+   142,
+   -172,
+   53
+  ],
+  "photos": [
+   [
+    "新亚圆形广场相关参考 · 广场与水塔",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_The-Amphitheatre-and-Water-Tower-1.jpg"
+   ],
+   [
+    "新亚圆形广场相关参考 · 看台校名",
+    "https://www.na.cuhk.edu.hk/wp-content/uploads/2022/08/%E5%9C%9610-5.jpg"
+   ],
+   [
+    "新亚圆形广场相关参考 · 书院游踪",
+    "https://www.na.cuhk.edu.hk/social_media_columns/%E3%80%90campus-tour-new-asia-amphitheatre%E3%80%91/"
+   ]
+  ],
+  "desc": "沿用新亚书院圆形广场的实景参考和航测，院名墙为模型复原。"
+ },
+ {
+  "cn": "聯合書院",
+  "en": "United College",
+  "pose": [
+   -16,
+   165,
+   -46,
+   -38,
+   149,
+   -105,
+   41
+  ],
+  "photos": [
+   [
+    "雕塑园",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_Sculpture-Garden-1.jpg"
+   ],
+   [
+    "水塔",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Water-Tower-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "聯合書院 · 淑女塔",
+  "en": "United College  /  Lady Tower",
+  "pose": [
+   60,
+   165,
+   -114,
+   36.02,
+   168,
+   -147.43,
+   56
+  ],
+  "photos": [
+   [
+    "水塔近照",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Water-Tower-1.jpg"
+   ],
+   [
+    "雕塑园",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_Sculpture-Garden-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "新亞書院 · 君子塔",
+  "en": "New Asia College  /  Gentleman Tower",
+  "pose": [
+   414,
+   164,
+   -104,
+   384.69,
+   168,
+   -134.26,
+   55
+  ],
+  "photos": [
+   [
+    "君子塔",
+    "https://www.na.cuhk.edu.hk/wp-content/uploads/2022/07/%E5%90%9B%E5%AD%90%E5%A1%94-2.jpg"
+   ],
+   [
+    "圆形广场与水塔",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_The-Amphitheatre-and-Water-Tower-1.jpg"
+   ],
+   [
+    "圆形广场",
+    "https://www.na.cuhk.edu.hk/wp-content/uploads/2022/07/%E5%9C%93%E5%BD%A2%E5%BB%A3%E5%A0%B4-1-scaled.jpg"
+   ],
+   [
+    "合一亭",
+    "https://www.na.cuhk.edu.hk/wp-content/uploads/2022/07/%E5%90%88%E4%B8%80%E4%BA%AD-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "逸夫書院",
+  "en": "Shaw College",
+  "pose": [
+   -337,
+   102,
+   -388,
+   -382,
+   80,
+   -438,
+   48
+  ],
+  "photos": [
+   [
+    "书院广场",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_College-Sign-and-Mural-1.jpg"
+   ],
+   [
+    "大讲堂",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Lecture-Theatre-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "和聲書院",
+  "en": "Lee Woo Sing College",
+  "pose": [
+   -109,
+   151,
+   -249,
+   -78,
+   124,
+   -291,
+   50
+  ],
+  "photos": [
+   [
+    "正门与宿舍",
+    "https://www.ws.cuhk.edu.hk/wp-content/uploads/2025/01/College-Main-Entrance-2023-Scaled.jpg"
+   ],
+   [
+    "绿色庭院",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Green-Courtyard-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "伍宜孫書院",
+  "en": "Wu Yee Sun College",
+  "pose": [
+   -160,
+   143,
+   -249,
+   -205,
+   121,
+   -294,
+   50
+  ],
+  "photos": [
+   [
+    "院舍全景",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_Full-View-1.jpg"
+   ],
+   [
+    "院舍近照",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Close-View-1.jpg"
+   ],
+   [
+    "平台与庭院",
+    "https://wys.cuhk.edu.hk/cms/wp-content/uploads/2016/11/DSC_2298.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "晨興書院",
+  "en": "Morningside College",
+  "pose": [
+   613,
+   99,
+   33,
+   567,
+   82,
+   66,
+   51
+  ],
+  "photos": [
+   [
+    "大楼外观",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_Maurice-R-Greenberg-Bldg-1.jpg"
+   ],
+   [
+    "外墙",
+    "https://www.morningside.cuhk.edu.hk/f/page/591/1434/390p0/064_2.jpg"
+   ],
+   [
+    "书院名牌",
+    "https://www.morningside.cuhk.edu.hk/f/page/591/1434/280p0/Nam_0236.JPG"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "善衡書院",
+  "en": "S.H. Ho College",
+  "pose": [
+   567,
+   88,
+   195,
+   513,
+   74,
+   132,
+   47
+  ],
+  "photos": [
+   [
+    "院舍全景",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-2104.jpg"
+   ],
+   [
+    "庭院",
+    "https://www.shho.cuhk.edu.hk/wp-content/uploads/Tim-1692.jpg"
+   ],
+   [
+    "宿舍与雕塑",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_College-Sign-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "崇基學院 · 牟路思怡圖書館",
+  "en": "Chung Chi College  /  Elisabeth Luce Moore Library",
+  "pose": [
+   436,
+   33,
+   383,
+   391,
+   22,
+   341,
+   38
+  ],
+  "photos": [
+   [
+    "图书馆外观",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2022/08/2021_library0.jpg"
+   ],
+   [
+    "图书馆入口",
+    "https://www.lib.cuhk.edu.hk/wp-content/uploads/2022/08/2021_main-door.jpg"
+   ],
+   [
+    "崇基礼拜堂",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/2_The-College-Chapel-1.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "崇基學院 · 未圓湖",
+  "en": "Chung Chi College  /  Lake Ad Excellentiam",
+  "pose": [
+   500,
+   23,
+   392,
+   455,
+   8,
+   376,
+   42
+  ],
+  "photos": [
+   [
+    "湖畔与凉亭",
+    "https://ccco.cuhk.edu.hk/wp-content/uploads/2024/07/1_Wei-Yuan-Lake-1.jpg"
+   ],
+   [
+    "湖面全景",
+    "https://www.conferencecentre.cuhk.edu.hk/wp-content/uploads/background/Lake-Ad-Excellentiam.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "大學圖書館",
+  "en": "University Library",
+  "pose": [
+   80,
+   119,
+   8,
+   23,
+   111,
+   0,
+   37
+  ],
+  "photos": [
+   [
+    "百万大道",
+    "https://www.conferencecentre.cuhk.edu.hk/wp-content/uploads/background/The-University-Mall.jpg"
+   ]
+  ],
+  "desc": ""
+ },
+ {
+  "cn": "田家炳樓 · 西南角",
+  "en": "Tin Ka Ping / Southwest",
+  "pose": [
+   -76,
+   123,
+   65,
+   -40,
+   120,
+   2,
+   52
+  ],
+  "photos": [
+   [
+    "Citobun 拍摄的田家炳楼西南角",
+    "https://commons.wikimedia.org/wiki/File:Tin_Ka_Ping_Building.jpg"
+   ],
+   [
+    "地政总署测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "用装修前的两面实拍替换测绘中的脚手架。白色顶层、凹窗带和灰色办公层分别校正透视。"
+ },
+ {
+  "cn": "田家炳樓 · 高層窗帶",
+  "en": "Tin Ka Ping / Upper floors",
+  "pose": [
+   -73,
+   138,
+   41,
+   -39,
+   129,
+   0,
+   46
+  ],
+  "photos": [
+   [
+    "Citobun 拍摄的田家炳楼西南角",
+    "https://commons.wikimedia.org/wiki/File:Tin_Ka_Ping_Building.jpg"
+   ],
+   [
+    "地政总署测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "近看西面和南面窗带。棕榈树、旗杆遮挡处按同楼清晰窗格补齐，东、北两面属于推算。"
+ },
+ {
+  "cn": "馮景禧樓 · 北面入口",
+  "en": "Fung King Hey / North entrance",
+  "pose": [
+   -174,
+   131,
+   -41,
+   -177,
+   124,
+   -6,
+   48
+  ],
+  "photos": [
+   [
+    "中大中国语言学研究中心 · 馮景禧樓",
+    "https://www.cuhk.edu.hk/ics/clrc/pgforum/images/04.jpg"
+   ],
+   [
+    "会场与校巴路线",
+    "https://www.cuhk.edu.hk/ics/clrc/pgforum/info_venue.html"
+   ],
+   [
+    "地政总署测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "分区投影校方 4000 像素宽的入口照片。按测绘定位楼梯间、门篷和层间分隔，车位遮挡处用邻近开间补齐。"
+ },
+ {
+  "cn": "馮景禧樓 · 南面",
+  "en": "Fung King Hey / South elevation",
+  "pose": [
+   -182,
+   138,
+   43,
+   -177,
+   127,
+   1,
+   42
+  ],
+  "photos": [
+   [
+    "中大中国语言学研究中心 · 馮景禧樓",
+    "https://www.cuhk.edu.hk/ics/clrc/pgforum/images/04.jpg"
+   ],
+   [
+    "会场与校巴路线",
+    "https://www.cuhk.edu.hk/ics/clrc/pgforum/info_venue.html"
+   ],
+   [
+    "地政总署测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "南侧按测绘保留退进和屋顶机房。未取得无遮挡的南面近照，窗格取自同楼北侧。"
+ },
+ {
+  "cn": "李兆基樓 · 東南角",
+  "en": "Lee Shau Kee / Southeast",
+  "pose": [
+   -55,
+   137,
+   38,
+   -91,
+   128,
+   -4,
+   51
+  ],
+  "photos": [
+   [
+    "中大法律学院 · 李兆基樓东南角",
+    "https://webapp1.law.cuhk.edu.hk/2017conference/1117/conf/images/LSK.jpg"
+   ],
+   [
+    "香港教育研究所 · 李兆基樓东北角",
+    "https://hkier.cuhk.edu.hk/img/8dbb038f-6357-4c9d-83a1-ffee4323fcfe/DSC03720.jpg?crop=2048%2C1365%2C0%2C0&fit=max&fm=jpg&q=80"
+   ],
+   [
+    "地政总署测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "对准校方从两侧拍摄的楼名、转角玻璃、遮阳板和长窗。树枝遮挡的窗带以同楼单元补齐。"
+ },
+ {
+  "cn": "李兆基樓 · 北側連橋",
+  "en": "Lee Shau Kee / North bridge",
+  "pose": [
+   -63,
+   135,
+   -56,
+   -99,
+   126,
+   -14,
+   47
+  ],
+  "photos": [
+   [
+    "香港教育研究所 · 李兆基樓东北角",
+    "https://hkier.cuhk.edu.hk/img/8dbb038f-6357-4c9d-83a1-ffee4323fcfe/DSC03720.jpg?crop=2048%2C1365%2C0%2C0&fit=max&fm=jpg&q=80"
+   ],
+   [
+    "中大法律学院 · 李兆基樓东南角",
+    "https://webapp1.law.cuhk.edu.hk/2017conference/1117/conf/images/LSK.jpg"
+   ],
+   [
+    "地政总署测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "按实拍重建常春藤覆盖的北侧转角。保留连桥，下部玻璃的分格为估算。"
+ },
+ {
+  "cn": "兆龍樓 · 西側斜窗簷",
+  "en": "Sui Loong Pao / West window hoods",
+  "pose": [
+   46,
+   115,
+   -10,
+   80,
+   110,
+   -25,
+   30
+  ],
+  "photos": [
+   [
+    "兆龍樓西立面 · Citobun",
+    "https://commons.wikimedia.org/wiki/File:Sui_Loong_Pao_Building_2014-01.jpg"
+   ],
+   [
+    "兆龍樓向大道窗格 · Michelle Lai Lai",
+    "https://commons.wikimedia.org/wiki/File:5._Student_Boycott_(15382119395).jpg"
+   ]
+  ],
+  "desc": "西牆的三排窗有不同開口。窗框與斜簷獨立建模，窗玻璃和洗石牆面取自西面實景。"
+ },
+ {
+  "cn": "兆龍樓 · 東北轉角",
+  "en": "Sui Loong Pao / Northeast corner",
+  "pose": [
+   122,
+   116,
+   -48,
+   98,
+   110,
+   -28,
+   33
+  ],
+  "photos": [
+   [
+    "兆龍樓西立面 · Citobun",
+    "https://commons.wikimedia.org/wiki/File:Sui_Loong_Pao_Building_2014-01.jpg"
+   ],
+   [
+    "兆龍樓向大道窗格 · Michelle Lai Lai",
+    "https://commons.wikimedia.org/wiki/File:5._Student_Boycott_(15382119395).jpg"
+   ]
+  ],
+  "desc": "東側窄窗與北面橫窗帶分開建模。背面被遮擋的部分按航測位置和同樓的西、南面窗格推算。"
+ },
+ {
+  "cn": "碧秋樓 · 道路側背牆",
+  "en": "Pi Ch’iu / Roadside elevation",
+  "pose": [
+   123,
+   118,
+   -54,
+   154,
+   109,
+   -32,
+   40
+  ],
+  "photos": [
+   [
+    "碧秋樓轉角 · 建園春秋",
+    "https://commons.wikimedia.org/wiki/File:2023年8月-碧秋樓A.jpg"
+   ]
+  ],
+  "desc": "沿道路看樓梯間、氣窗及不同高度的窗帶。從九千多像素寬的實景照片截取清晰窗格，分段投影。"
+ },
+ {
+  "cn": "碧秋樓 · 北側近窗",
+  "en": "Pi Ch’iu / North window detail",
+  "pose": [
+   166,
+   112,
+   -46,
+   145,
+   109,
+   -33,
+   50
+  ],
+  "photos": [
+   [
+    "碧秋樓轉角 · 建園春秋",
+    "https://commons.wikimedia.org/wiki/File:2023年8月-碧秋樓A.jpg"
+   ]
+  ],
+  "desc": "窗框、橫檔與窗台有獨立進深。被樹遮擋的窗格沿用同一棟樓的可見開口，玻璃與窗簾會重複。"
+ },
+ {
+  "cn": "邵逸夫堂 · 懸挑外牆",
+  "en": "Sir Run Run Shaw Hall / Cantilever",
+  "pose": [
+   225,
+   109.5,
+   -20,
+   235,
+   108,
+   -49,
+   40
+  ],
+  "photos": [
+   [
+    "邵逸夫堂外牆 · Citobun",
+    "https://commons.wikimedia.org/wiki/File:Sir_Run_Run_Shaw_Hall.jpg"
+   ]
+  ],
+  "desc": "白色挑檐、格柵和下層題字分別投影。四條挑梁在懸挑外牆之下伸出。遠側舞台塔保留航測外觀。"
+ },
+ {
+  "cn": "康本國際學術園 · 庭院",
+  "en": "Yasumoto International Academic Park / West",
+  "pose": [
+   582,
+   56,
+   357,
+   628,
+   50,
+   359,
+   45
+  ],
+  "photos": [
+   [
+    "香港中文大学校园发展处",
+    "https://www.cdo.cuhk.edu.hk/portfolio/yasumoto-international-academic-park-and-wu-ho-man-yuen-building/"
+   ],
+   [
+    "庭院实拍",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/TITB-01.jpg"
+   ]
+  ],
+  "desc": "以校方庭院实拍截取不同窗格，校正为竖直投影，分层搭建铝合金遮阳片和双扇窗。"
+ },
+ {
+  "cn": "康本國際學術園 · 東面",
+  "en": "Yasumoto International Academic Park / East",
+  "pose": [
+   671,
+   57,
+   326,
+   644,
+   55,
+   346,
+   54
+  ],
+  "photos": [
+   [
+    "香港中文大学校园发展处",
+    "https://www.cdo.cuhk.edu.hk/portfolio/yasumoto-international-academic-park-and-wu-ho-man-yuen-building/"
+   ],
+   [
+    "庭院实拍",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/TITB-01.jpg"
+   ]
+  ],
+  "desc": "按测绘窄立面确定朝向和开间数。后排窗使用同楼庭院实拍补配，室内与窗帘位置属推算。"
+ },
+ {
+  "cn": "伍何曼原樓 · 東南面",
+  "en": "Wu Ho Man Yuen Building / Southeast",
+  "pose": [
+   706,
+   46,
+   368,
+   701,
+   45,
+   320,
+   48
+  ],
+  "photos": [
+   [
+    "香港中文大学校园发展处",
+    "https://www.cdo.cuhk.edu.hk/portfolio/yasumoto-international-academic-park-and-wu-ho-man-yuen-building/"
+   ],
+   [
+    "庭院实拍",
+    "https://www.cdo.cuhk.edu.hk/wp-content/uploads/2021/07/TITB-01.jpg"
+   ]
+  ],
+  "desc": "依校方双楼远景还原开口、外框和侧翼，以同一栋楼的图像投影并补建窗框。远景原图分辨率偏低。"
+ },
+ {
+  "cn": "鄭裕彤樓 · 弧形外牆",
+  "en": "Cheng Yu Tung Building / Arc",
+  "pose": [
+   628,
+   45,
+   774,
+   598,
+   51,
+   790,
+   48
+  ],
+  "photos": [
+   [
+    "Littootze 622 Miammoel · CC0",
+    "https://commons.wikimedia.org/wiki/File:HK_STD_%E6%B2%99%E7%94%B0_Sha_Tin_%E9%A6%AC%E6%96%99%E6%B0%B4_Ma_Liu_Shui_%E6%BE%A4%E7%A5%A5%E8%A1%97_Chak_Cheung_Street_CUHK_Cheng_Yu_Tung_Building_n_KMB_bus_stop_n_Hyatt_Regency_June_2025_R12S_01.jpg"
+   ]
+  ],
+  "desc": "以澤祥街方向的 4000 × 3000 实拍分段校正弧面，逐段设定竖鳍、立柱和横梁，遮挡处沿用同楼开间。"
+ },
+ {
+  "cn": "鄭裕彤樓 · 樓名與轉角",
+  "en": "Cheng Yu Tung Building / North corner",
+  "pose": [
+   588,
+   55,
+   730,
+   585,
+   44,
+   781,
+   48
+  ],
+  "photos": [
+   [
+    "Littootze 622 Miammoel · CC0",
+    "https://commons.wikimedia.org/wiki/File:HK_STD_%E6%B2%99%E7%94%B0_Sha_Tin_%E9%A6%AC%E6%96%99%E6%B0%B4_Ma_Liu_Shui_%E6%BE%A4%E7%A5%A5%E8%A1%97_Chak_Cheung_Street_CUHK_Cheng_Yu_Tung_Building_n_KMB_bus_stop_n_Hyatt_Regency_June_2025_R12S_01.jpg"
+   ]
+  ],
+  "desc": "分别投射楼名、直面玻璃和弧形窗带。照片范围外的背面保留航测。"
+ },
+ {
+  "cn": "科學館 · 百萬大道東端",
+  "en": "University Science Centre / West fan",
+  "pose": [
+   271.1,
+   104.1,
+   1.1,
+   298,
+   107.87,
+   1.1,
+   38
+  ],
+  "photos": [
+   [
+    "科學館西入口及兩翼 · Will629 · CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:CUHK_University_Mall_20221024.jpg"
+   ],
+   [
+    "科學館建築影像 · SOSBrutalism",
+    "https://www.sosbrutalism.org/cms/18861501"
+   ]
+  ],
+  "desc": "由百萬大道望向扇形講堂。校徽、弧面欄板與挑底按西面實拍分段投影，兩側螺旋梯依照片重建。"
+ },
+ {
+  "cn": "科學館 · 南翼帶窗",
+  "en": "Science Centre / South gallery",
+  "pose": [
+   291.3,
+   109,
+   48.5,
+   302,
+   109,
+   35,
+   40
+  ],
+  "photos": [
+   [
+    "科學館西入口及兩翼 · Will629 · CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:CUHK_University_Mall_20221024.jpg"
+   ],
+   [
+    "地政總署三維測繪",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "按南翼測繪定位圓柱和連續窗帶。玻璃和灰白牆面取自同座內院，外牆重複使用相同窗組。"
+ },
+ {
+  "cn": "李卓敏基本醫學大樓 · 北面拱廊",
+  "en": "Basic Medical Sciences / North arcade",
+  "pose": [
+   389.5,
+   108.9,
+   -28.5,
+   397.2,
+   111.35,
+   -9.1,
+   52
+  ],
+  "photos": [
+   [
+    "樓名與窗框 · Biomedicinal · CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Cuhk_medical_bldg_1.jpg"
+   ],
+   [
+    "拱廊及遮陽板 · Biomedicinal · CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Cuhk_medical_bldg_2.JPG"
+   ]
+  ],
+  "desc": "將近拍的窗扇、通風窗與樓名分別對位。下層採用北面街景中的拱窗，上層遮陽板另加厚度。"
+ },
+ {
+  "cn": "李卓敏基本醫學大樓 · 南牆",
+  "en": "Basic Medical Sciences / South elevation",
+  "pose": [
+   430,
+   119,
+   34,
+   424,
+   115,
+   12,
+   37
+  ],
+  "photos": [
+   [
+    "樓名與窗框 · Biomedicinal · CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Cuhk_medical_bldg_1.jpg"
+   ],
+   [
+    "拱廊及遮陽板 · Biomedicinal · CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Cuhk_medical_bldg_2.JPG"
+   ],
+   [
+    "地政總署三維測繪",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "南面窗列沿航測外牆排列，按實測的凹凸分層。玻璃、窗簾與氣窗沿用北面實拍，背光和窗簾會有重複。"
+ },
+ {
+  "cn": "何善衡工程學大樓 · 北面天橋入口",
+  "en": "Ho Sin-Hang / North entrance",
+  "pose": [
+   255,
+   106,
+   97,
+   251,
+   100,
+   143,
+   40
+  ],
+  "photos": [
+   [
+    "天橋入口 · Tlrmq",
+    "https://commons.wikimedia.org/wiki/File:CUHK_SHB_Bridge.JPG"
+   ],
+   [
+    "何善衡北牆 · Tlrmq",
+    "https://commons.wikimedia.org/wiki/File:CUHK_SHB.JPG"
+   ]
+  ],
+  "desc": "入口上方的窄窗、條板及翼樓窗帶分別取自兩張北面照片。窗邊與橫縫另加實體收口，門廳燈光沿用照片。",
+  "pin": 29
+ },
+ {
+  "cn": "何善衡工程學大樓 · 南面退台",
+  "en": "Ho Sin-Hang / South recess",
+  "pose": [
+   233,
+   116,
+   240,
+   244,
+   96,
+   194,
+   50
+  ],
+  "photos": [
+   [
+    "工程樓南面 · Citobun",
+    "https://commons.wikimedia.org/wiki/File:CUHK_engineering_buildings.JPG"
+   ]
+  ],
+  "desc": "實景照片覆蓋上層外牆。中段依據測繪剖面後退約 2.4 米，保留橫樑和兩翼，局部遮擋以同樓影像補足。",
+  "pin": 29
+ },
+ {
+  "cn": "何善衡工程學大樓 · 東面出挑框架",
+  "en": "Ho Sin-Hang / East frames",
+  "pose": [
+   295,
+   102,
+   213,
+   254,
+   98,
+   170,
+   43
+  ],
+  "photos": [
+   [
+    "中大校史館 · 工程樓東側",
+    "https://www.cuhk.edu.hk/ugallery/images/milestones/1990s/1991-engineering.jpg"
+   ],
+   [
+    "工程樓南面 · Citobun",
+    "https://commons.wikimedia.org/wiki/File:CUHK_engineering_buildings.JPG"
+   ]
+  ],
+  "desc": "依據測繪剖面重建三排間距不同的東面橫樑。兩座樓梯間獨立凸出，窗帶用同樓南面窗格補配。",
+  "pin": 29
+ },
+ {
+  "cn": "蒙民偉工程學大樓 · 南面連廊",
+  "en": "William M.W. Mong / South link",
+  "pose": [
+   311,
+   97,
+   223,
+   310,
+   81,
+   174,
+   42
+  ],
+  "photos": [
+   [
+    "工程樓南面 · Citobun",
+    "https://commons.wikimedia.org/wiki/File:CUHK_engineering_buildings.JPG"
+   ]
+  ],
+  "desc": "上層橫跨兩翼，中間的玻璃牆後退約 6 米。南面照片分區投影，實體窗框前置於玻璃。",
+  "pin": 30
+ },
+ {
+  "cn": "蒙民偉工程學大樓 · 東南轉角",
+  "en": "William M.W. Mong / Southeast corner",
+  "pose": [
+   363,
+   98,
+   193,
+   316,
+   83,
+   166,
+   41
+  ],
+  "photos": [
+   [
+    "工程樓南面 · Citobun",
+    "https://commons.wikimedia.org/wiki/File:CUHK_engineering_buildings.JPG"
+   ],
+   [
+    "工程綜合大樓方向 · 中大",
+    "https://phdforum.se.cuhk.edu.hk/2016/images/cuhk_erb.jpg"
+   ]
+  ],
+  "desc": "東側窗帶設有凸出的兩層遮陽板。窗框、板緣與支架獨立建模，玻璃使用同樓南面的片段。",
+  "pin": 30
+ },
+ {
+  "cn": "蒙民偉工程學大樓 · 東北側樓梯間",
+  "en": "William M.W. Mong / Northeast core",
+  "pose": [
+   345,
+   100,
+   113,
+   316,
+   87,
+   147,
+   46
+  ],
+  "photos": [
+   [
+    "工程綜合大樓方向 · 中大",
+    "https://phdforum.se.cuhk.edu.hk/2016/images/cuhk_erb.jpg"
+   ],
+   [
+    "工程樓南面 · Citobun",
+    "https://commons.wikimedia.org/wiki/File:CUHK_engineering_buildings.JPG"
+   ]
+  ],
+  "desc": "北面樓梯間沿測繪邊界凸出，百葉和窄窗以實體構件補建。北側窗格按同樓實景推算。",
+  "pin": 30
+ },
+ {
+  "cn": "香港中文大學醫院 · 起飛方向",
+  "en": "CUHK Medical Centre / Takeoff",
+  "pose": [
+   878,
+   25,
+   376,
+   774,
+   27,
+   548,
+   36
+  ],
+  "photos": [
+   [
+    "南华早报 · 医院西北面",
+    "https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2022/03/03/816dfc0a-a577-494e-8d4f-bfa59a07377d_0c42f09f.jpg"
+   ],
+   [
+    "香港商报 · 医院东面",
+    "https://www.hkcd.com/userfiles/1608284670.jpg"
+   ],
+   [
+    "香港地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "由吐露港公路南望。林间小楼按测绘补了轮廓、外墙接缝和屋面，未确认用途和门窗细节。",
+  "pin": 31
+ },
+ {
+  "cn": "香港中文大學醫院 · 東北角",
+  "en": "CUHK Medical Centre / Northeast",
+  "pose": [
+   790,
+   54,
+   559,
+   663,
+   43,
+   657,
+   41
+  ],
+  "photos": [
+   [
+    "南华早报 · 医院西北面",
+    "https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2022/03/03/816dfc0a-a577-494e-8d4f-bfa59a07377d_0c42f09f.jpg"
+   ],
+   [
+    "香港商报 · 医院东面",
+    "https://www.hkcd.com/userfiles/1608284670.jpg"
+   ],
+   [
+    "香港地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "北面的伍宜孙伉俪楼和赛马会医疗大楼、东面的楼名及两翼分别按航拍相片投影。两处退进保留实测深度。",
+  "pin": 31
+ },
+ {
+  "cn": "香港中文大學醫院 · 北立面",
+  "en": "CUHK Medical Centre / North",
+  "pose": [
+   697,
+   47,
+   529,
+   665,
+   48,
+   660,
+   46
+  ],
+  "photos": [
+   [
+    "南华早报 · 医院西北面",
+    "https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2022/03/03/816dfc0a-a577-494e-8d4f-bfa59a07377d_0c42f09f.jpg"
+   ],
+   [
+    "香港地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "近看北面楼名、镂空通风百叶与中央凹槽。下层受平台遮挡的玻璃用同楼相邻部分补齐。",
+  "pin": 31
+ },
+ {
+  "cn": "香港中文大學醫院 · 南入口",
+  "en": "CUHK Medical Centre / South entrance",
+  "pose": [
+   725,
+   54,
+   808,
+   659,
+   44,
+   672,
+   42
+  ],
+  "photos": [
+   [
+    "南华早报 · 医院西南面",
+    "https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2025/02/14/d3fa3b71-fdf7-4862-92a6-b065507e6737_dad77e72.jpg"
+   ],
+   [
+    "香港商报 · 医院东面",
+    "https://www.hkcd.com/userfiles/1608284670.jpg"
+   ],
+   [
+    "香港地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "南面柱廊和玻璃雨篷连接东侧病房。南入口的玻璃与百叶取自西南角实拍，局部遮挡处按相邻开间推算。",
+  "pin": 31
+ },
+ {
+  "cn": "香港中文大學醫院 · 西端",
+  "en": "CUHK Medical Centre / Station side",
+  "pose": [
+   512,
+   51,
+   624,
+   665,
+   42,
+   667,
+   42
+  ],
+  "photos": [
+   [
+    "南华早报 · 医院西南面",
+    "https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2025/02/14/d3fa3b71-fdf7-4862-92a6-b065507e6737_dad77e72.jpg"
+   ],
+   [
+    "香港地政总署三维测绘",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "面向车站的西立面以两翼和中间内凹的玻璃窗带分段校正。基座车道沿用测绘。",
+  "pin": 31
+ },
+ {
+  "cn": "利黃瑤璧樓 · 東北面",
+  "en": "Esther Lee / Northeast",
+  "pose": [
+   392.674,
+   69.426,
+   584.444,
+   372.457,
+   55.079,
+   607.882,
+   49
+  ],
+  "pin": 33,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "香港中文大學 · 大樓實拍",
+    "https://cuhk.edu.hk/chi/yue20/ELB.jpg"
+   ]
+  ],
+  "desc": "正面採用 5312 × 2988 的正面實拍，分翼校正透視。樹後窗格以同樓可見開間推算，基座仍是較模糊的測繪。"
+ },
+ {
+  "cn": "利黃瑤璧樓 · 西北翼",
+  "en": "Esther Lee / West wing",
+  "pose": [
+   325.471,
+   72.683,
+   638.053,
+   350.669,
+   55.028,
+   608.78,
+   49
+  ],
+  "pin": 33,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "建築西翼米色外牆的窗列依該處測繪三角網的明暗和尺度推算，保留原有外牆影像。窗框深度、部分分格及反光為估算，缺少可用影像的部位仍較模糊。"
+ },
+ {
+  "cn": "利黃瑤璧樓 · 西南側",
+  "en": "Esther Lee / Southwest",
+  "pose": [
+   335.435,
+   77.62,
+   664.281,
+   364.288,
+   57.56,
+   630.797,
+   49
+  ],
+  "pin": 33,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "側翼樓梯旁的窗帶和立面退台依該處測繪三角網的明暗和尺度推算，保留原有外牆影像。窗框深度、部分分格及反光為估算，缺少可用影像的部位仍較模糊。"
+ },
+ {
+  "cn": "信和樓 · 內角",
+  "en": "Sino Building / Corner",
+  "pose": [
+   262.435,
+   54.593,
+   446.407,
+   245.073,
+   45.411,
+   432.267,
+   49
+  ],
+  "pin": 34,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "香港中文大學 · 大樓實拍",
+    "https://www.avsu.cuhk.edu.hk/zh-hant/classroom_service/lower_level/"
+   ]
+  ],
+  "desc": "從校方 780 × 519 的入口照取樣，配合實測的窗帶位置延伸至側翼。凸窗、遮陽板和部分開間重複，照片未覆蓋的細節屬估算。"
+ },
+ {
+  "cn": "信和樓 · 西面",
+  "en": "Sino Building / West elevation",
+  "pose": [
+   204.701,
+   62.954,
+   461.859,
+   221.511,
+   50.449,
+   441.142,
+   49
+  ],
+  "pin": 34,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "西翼連橋一側的外窗依該處測繪三角網的明暗和尺度推算，保留原有外牆影像。窗框深度、部分分格及反光為估算，缺少可用影像的部位仍較模糊。"
+ },
+ {
+  "cn": "信和樓 · 東面",
+  "en": "Sino Building / East elevation",
+  "pose": [
+   267.044,
+   64.087,
+   421.707,
+   245.029,
+   48.076,
+   448.674,
+   49
+  ],
+  "pin": 34,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "香港中文大學 · 大樓實拍",
+    "https://www.avsu.cuhk.edu.hk/zh-hant/classroom_service/lower_level/"
+   ]
+  ],
+  "desc": "從校方 780 × 519 的入口照取樣，配合實測的窗帶位置延伸至側翼。凸窗、遮陽板和部分開間重複，照片未覆蓋的細節屬估算。"
+ },
+ {
+  "cn": "信和樓 · 側翼",
+  "en": "Sino Building / Side wing",
+  "pose": [
+   210.157,
+   66.297,
+   481.637,
+   229.652,
+   52.0,
+   457.745,
+   49
+  ],
+  "pin": 34,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ]
+  ],
+  "desc": "側翼窗框和背面窗帶依該處測繪三角網的明暗和尺度推算，保留原有外牆影像。窗框深度、部分分格及反光為估算，缺少可用影像的部位仍較模糊。"
+ },
+ {
+  "cn": "王福元樓 · 內庭",
+  "en": "Wong Foo Yuan / Courtyard",
+  "pose": [
+   286.386,
+   54.607,
+   472.461,
+   270.15,
+   42.557,
+   492.286,
+   49
+  ],
+  "pin": 35,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "香港中文大學 · 大樓實拍",
+    "https://www.avsu.cuhk.edu.hk/zh-hant/classroom_service/lower_level/"
+   ]
+  ],
+  "desc": "從校方 780 × 519 的入口照取樣，配合實測的窗帶位置延伸至側翼。凸窗、遮陽板和部分開間重複，照片未覆蓋的細節屬估算。"
+ },
+ {
+  "cn": "王福元樓 · 東北角",
+  "en": "Wong Foo Yuan / Northeast",
+  "pose": [
+   307.756,
+   55.726,
+   469.356,
+   289.778,
+   42.484,
+   491.329,
+   49
+  ],
+  "pin": 35,
+  "photos": [
+   [
+    "地政總署 · 三維實景地圖",
+    "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models"
+   ],
+   [
+    "香港中文大學 · 大樓實拍",
+    "https://www.avsu.cuhk.edu.hk/zh-hant/classroom_service/lower_level/"
+   ]
+  ],
+  "desc": "從校方 780 × 519 的入口照取樣，配合實測的窗帶位置延伸至側翼。凸窗、遮陽板和部分開間重複，照片未覆蓋的細節屬估算。"
+ }
+]

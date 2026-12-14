@@ -1,0 +1,216 @@
+[
+  {
+    "file": "sky0.jpg",
+    "source": "CUHK Campus V9",
+    "type": "Reflection",
+    "license": "© Lands Department, HKSAR / CUHK Campus",
+    "width": 4096,
+    "height": 4096,
+    "url": "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models",
+    "sha256": "eb45b03eec2c3c0ca36bd8409450a0495cea699b9292d98ecf23013ee5217f43"
+  },
+  {
+    "file": "sky1.jpg",
+    "source": "CUHK Campus V9",
+    "type": "Reflection",
+    "license": "© Lands Department, HKSAR / CUHK Campus",
+    "width": 4096,
+    "height": 4096,
+    "url": "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models",
+    "sha256": "19c6236e625bbe7ec5a6021b263e1df8b30cd61fd5725631dd4eeb3e75f1c019"
+  },
+  {
+    "file": "sky2.jpg",
+    "source": "CUHK Campus V9",
+    "type": "Reflection",
+    "license": "© Lands Department, HKSAR / CUHK Campus",
+    "width": 4096,
+    "height": 4096,
+    "url": "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models",
+    "sha256": "61a250f5472cd4bc64fe0f5c4b8c66b9efe836afb269ce4d5aa69fc98052a73e"
+  },
+  {
+    "file": "cyt-street.jpg",
+    "source": "photos/cyt-street.jpg",
+    "type": "Photo",
+    "width": 4000,
+    "height": 3000,
+    "sha256": "1746b2db5e86effd9a9e83d073cf5e580a73e216c11598cb789b0ea1a41db51e"
+  },
+  {
+    "file": "eng-bridge.jpg",
+    "source": "photos/eng-bridge.jpg",
+    "type": "Photo",
+    "width": 3648,
+    "height": 2736,
+    "sha256": "229aaed0b6bd5213acc05d42d67269bec651bfb817c75103992c033a6ccb95e4"
+  },
+  {
+    "file": "eng-pair.jpg",
+    "source": "photos/eng-pair.jpg",
+    "type": "Photo",
+    "width": 2256,
+    "height": 1496,
+    "sha256": "ce25b48553a9006777cbf5cbcd467ff42a5a1bded309052a5f929a6fc455b434"
+  },
+  {
+    "file": "eng-shb.jpg",
+    "source": "photos/eng-shb.jpg",
+    "type": "Photo",
+    "width": 2736,
+    "height": 3648,
+    "sha256": "149ffce18f7d09bb82e25660c23fd33eb73e760d1a3ef5ed5da6d9b20976de9d"
+  },
+  {
+    "file": "est.jpg",
+    "source": "photos/est.jpg",
+    "type": "Photo",
+    "width": 5312,
+    "height": 2988,
+    "sha256": "1573cbd84834f3f2a006ab407bbc4a084efa54915937225115922a62e895988e"
+  },
+  {
+    "file": "mall-pao-south.jpg",
+    "source": "photos/mall-pao-south.jpg",
+    "type": "Photo",
+    "width": 3264,
+    "height": 2448,
+    "sha256": "5d438ba7a341204a4317bd241f01a49e37d997a3a7b12061fe1f78e2466022ec"
+  },
+  {
+    "file": "mall-pao-west.jpg",
+    "source": "photos/mall-pao-west.jpg",
+    "type": "Photo",
+    "width": 2183,
+    "height": 1465,
+    "sha256": "b287d25295175f532041c2b4637c2ae31e976645c65c45ebcfb07a2c8b03e6d2"
+  },
+  {
+    "file": "mall-pichiu.jpg",
+    "source": "photos/mall-pichiu.jpg",
+    "type": "Photo",
+    "width": 9248,
+    "height": 6936,
+    "sha256": "72d6d4c6ec42f341643203e25f5ec11e182d6ba9cc460aac9bd2e4de342f640e"
+  },
+  {
+    "file": "mall-shaw.jpg",
+    "source": "photos/mall-shaw.jpg",
+    "type": "Photo",
+    "width": 1990,
+    "height": 1330,
+    "sha256": "8b4372c609fe5b5b84200fa12dc7d211fe38ce749101f5f0bdac7d1601c7e1c4"
+  },
+  {
+    "file": "med-east.jpg",
+    "source": "photos/med-east.jpg",
+    "type": "Photo",
+    "width": 2048,
+    "height": 1150,
+    "sha256": "b8babe2f94f2b4c30b88b4c48602f677a24be282662272c81dc1c7c0cef14e27"
+  },
+  {
+    "file": "med-north.jpg",
+    "source": "photos/med-north.jpg",
+    "type": "Photo",
+    "width": 2000,
+    "height": 1333,
+    "sha256": "9d516d686be5d79c67db916db61bd126e41c7d23eca8fcb9b3a852f3e5bee198"
+  },
+  {
+    "file": "med-south.jpg",
+    "source": "photos/med-south.jpg",
+    "type": "Photo",
+    "width": 4095,
+    "height": 2730,
+    "sha256": "7019249e2139b7b5d870dbdfb71c0131885d3d182e7ecd7f3d93043bc3167dc6"
+  },
+  {
+    "file": "science-main.jpg",
+    "source": "photos/science-main.jpg",
+    "type": "Photo",
+    "width": 3840,
+    "height": 2880,
+    "sha256": "5190eb3bae6ba006e3acdbd2293e24f8fc953e77f13e108ac05aee41aaac236d"
+  },
+  {
+    "file": "science-medarch.jpg",
+    "source": "photos/science-medarch.jpg",
+    "type": "Photo",
+    "width": 1280,
+    "height": 960,
+    "sha256": "58f86487f930fc96c979ddce0542b6784613c9da065d6e99365dcd381a882ea2"
+  },
+  {
+    "file": "science-medletters.jpg",
+    "source": "photos/science-medletters.jpg",
+    "type": "Photo",
+    "width": 1280,
+    "height": 841,
+    "sha256": "69fe2a69bcf56cdb25ad16101431e339272093d4c3688a713b6dcae592b2711e"
+  },
+  {
+    "file": "sino.jpg",
+    "source": "photos/sino.jpg",
+    "type": "Photo",
+    "width": 780,
+    "height": 519,
+    "sha256": "bf7a80bbf51415b1590425f1c3b9b5d6c925a47bcbb2e279c33e307576c2408d"
+  },
+  {
+    "file": "tower-fung.jpg",
+    "source": "photos/tower-fung.jpg",
+    "type": "Photo",
+    "width": 4000,
+    "height": 1800,
+    "sha256": "1942a6314f07ba323fdd3400c153eb9a841817013dc82a3debf089216903f483"
+  },
+  {
+    "file": "tower-lsk-north.jpg",
+    "source": "photos/tower-lsk-north.jpg",
+    "type": "Photo",
+    "width": 2048,
+    "height": 1365,
+    "sha256": "539b027d2967455fc020a24b70cb791c6bfd49f77cdd97faf35b898cc5c877ea"
+  },
+  {
+    "file": "tower-lsk.jpg",
+    "source": "photos/tower-lsk.jpg",
+    "type": "Photo",
+    "width": 1024,
+    "height": 838,
+    "sha256": "71afe29fe40243123a83ffaa52af56efde68e31e514ff52d1f37c20fe3ba3186"
+  },
+  {
+    "file": "tower-tin.jpg",
+    "source": "photos/tower-tin.jpg",
+    "type": "Photo",
+    "width": 1740,
+    "height": 2223,
+    "sha256": "420a1a55804208757cc243eda39fcb1159de7d7a6693463f3bf186f8c9b3288f"
+  },
+  {
+    "file": "wong.jpg",
+    "source": "photos/wong.jpg",
+    "type": "Photo",
+    "width": 780,
+    "height": 519,
+    "sha256": "034fc134edb238099fb81ebe0c302d9b7d3c8491d5dd6ac2e64a29b0f2a028f2"
+  },
+  {
+    "file": "yia-court.jpg",
+    "source": "photos/yia-court.jpg",
+    "type": "Photo",
+    "width": 2000,
+    "height": 1606,
+    "sha256": "c8a1c37cd44f298d016442540248647b5e302de12dabaf7a3684e31d3bd6c0c8"
+  },
+  {
+    "file": "yia-overview.jpg",
+    "source": "photos/yia-overview.jpg",
+    "type": "Photo",
+    "width": 960,
+    "height": 720,
+    "sha256": "dae8c6a007c3a7121fdc91acf216e551789e0b2c2a20f57db2ce234d8393e035"
+  }
+]

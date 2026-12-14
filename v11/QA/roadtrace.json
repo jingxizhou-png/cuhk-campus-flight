@@ -1,0 +1,3242 @@
+[
+ {
+  "i": 0,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 9.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 1,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 9.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 2,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 9.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 3,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 9.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 4,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 9.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 5,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 9.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 6,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 9.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 7,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 8.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 8,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 8.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 9,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 8.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 10,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 8.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 11,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 8.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 12,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 8.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 13,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 7.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 14,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 7.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 15,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 7.5,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 16,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 7.5,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 17,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 7.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 18,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 7.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 19,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 6.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 20,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 6.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 21,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 6.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 22,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 6.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 23,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 6.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 24,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 6.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 25,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 5.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 26,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 5.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 27,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 5.5,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 28,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 5.5,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 29,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 5.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 30,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 5.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 31,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 4.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 32,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 4.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 33,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 4.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 34,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 4.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 35,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 4.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 36,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 4.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 37,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 4.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 38,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 4.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 39,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 40,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 41,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 42,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 43,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 44,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 45,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 46,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 47,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 48,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 3,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 49,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 50,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 51,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 52,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 53,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 54,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 55,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 56,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 57,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 58,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 59,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 60,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 61,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.7,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 62,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.7,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 63,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 64,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 65,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 66,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 67,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.3,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 68,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.3,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 69,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 70,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 71,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 72,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 73,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 74,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.9,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 75,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 76,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.8,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 77,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.7,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 78,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.7,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 79,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 80,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.6,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 81,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.5,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 82,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.5,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 83,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 84,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.4,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 85,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.3,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 86,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.3,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 87,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 88,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.2,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 89,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 90,
+  "phase": "final",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.1,
+  "kmh": 43,
+  "hint": "按住 ↓ 至接地　·　松开方向键辅助对正"
+ },
+ {
+  "i": 91,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 43,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 92,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 43,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 93,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 42,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 94,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 42,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 95,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 41,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 96,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 41,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 97,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 39,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 98,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 39,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 99,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 38,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 100,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 38,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 101,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 37,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 102,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 37,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 103,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 35,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 104,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 35,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 105,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 34,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 106,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 34,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 107,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 33,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 108,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 33,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 109,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 32,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 110,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 32,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 111,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 30,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 112,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 30,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 113,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 29,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 114,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 29,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 115,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 28,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 116,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 28,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 117,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 27,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 118,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 27,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 119,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 120,
+  "phase": "brake",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 121,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 122,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 123,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 124,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 125,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 126,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 127,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 128,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 129,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 130,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 131,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 132,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 133,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 134,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 135,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 136,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 137,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 138,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 139,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 140,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 141,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 142,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 143,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 144,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 145,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 146,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 147,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 148,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 149,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 150,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 151,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 152,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 153,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 154,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 155,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 156,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 157,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 158,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 159,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 160,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 161,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 162,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 163,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 164,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 23,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 165,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 22,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 166,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 22,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 167,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 22,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 168,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 22,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 169,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 22,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 170,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 22,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 171,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 172,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 24,
+  "hint": "按住 W ＋ ↑ 滑跑起飞　·　S 刹车"
+ },
+ {
+  "i": 173,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 174,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 25,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 175,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 27,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 176,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 27,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 177,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 29,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 178,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 29,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 179,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 30,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 180,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 30,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 181,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 32,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 182,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 32,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 183,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 34,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 184,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 34,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 185,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 35,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 186,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 35,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 187,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 37,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 188,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 37,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 189,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 39,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 190,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 39,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 191,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 40,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 192,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 40,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 193,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 42,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 194,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 42,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 195,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 44,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 196,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 44,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 197,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 45,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 198,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 45,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 199,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 47,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 200,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 47,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 201,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 48,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 202,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 48,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 203,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 50,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 204,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 50,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 205,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 52,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 206,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 52,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 207,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 53,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 208,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 53,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 209,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 55,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 210,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 55,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 211,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 56,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 212,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 56,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 213,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 58,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 214,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 58,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 215,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 59,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 216,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 59,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 217,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 61,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 218,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 61,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 219,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 62,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 220,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 62,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 221,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 64,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 222,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 64,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 223,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 65,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 224,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 65,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 225,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 67,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 226,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 67,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 227,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 68,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 228,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 68,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 229,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 70,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 230,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 70,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 231,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 71,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 232,
+  "phase": "roll",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 71,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 233,
+  "phase": "rotate",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 73,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 234,
+  "phase": "rotate",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 73,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 235,
+  "phase": "rotate",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 74,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 236,
+  "phase": "rotate",
+  "contact": "yes",
+  "gear": "1.00",
+  "agl": 0,
+  "kmh": 74,
+  "hint": "持续按住 W ＋ ↑ 拉起　·　42 km/h 离地"
+ },
+ {
+  "i": 237,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.1,
+  "kmh": 75,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 238,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.1,
+  "kmh": 75,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 239,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.2,
+  "kmh": 76,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 240,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.2,
+  "kmh": 76,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 241,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.4,
+  "kmh": 77,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 242,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.4,
+  "kmh": 77,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 243,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.7,
+  "kmh": 79,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 244,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.7,
+  "kmh": 79,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 245,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.9,
+  "kmh": 82,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 246,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 0.9,
+  "kmh": 82,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 247,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.2,
+  "kmh": 85,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 248,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.2,
+  "kmh": 85,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 249,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.5,
+  "kmh": 88,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 250,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.5,
+  "kmh": 88,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 251,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.9,
+  "kmh": 91,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 252,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 1.9,
+  "kmh": 91,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 253,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.2,
+  "kmh": 94,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 254,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.2,
+  "kmh": 94,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 255,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.6,
+  "kmh": 98,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 256,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "1.00",
+  "agl": 2.6,
+  "kmh": 98,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 257,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.94",
+  "agl": 3,
+  "kmh": 102,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 258,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.94",
+  "agl": 3,
+  "kmh": 102,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 259,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.83",
+  "agl": 3.5,
+  "kmh": 106,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 260,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.83",
+  "agl": 3.5,
+  "kmh": 106,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 261,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.72",
+  "agl": 4,
+  "kmh": 110,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 262,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.72",
+  "agl": 4,
+  "kmh": 110,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 263,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.60",
+  "agl": 4.5,
+  "kmh": 114,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 264,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.60",
+  "agl": 4.5,
+  "kmh": 114,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 265,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.49",
+  "agl": 5,
+  "kmh": 118,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 266,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.49",
+  "agl": 5,
+  "kmh": 118,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 267,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.38",
+  "agl": 5.5,
+  "kmh": 122,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 268,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.38",
+  "agl": 5.5,
+  "kmh": 122,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 269,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.26",
+  "agl": 6.1,
+  "kmh": 126,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 270,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.26",
+  "agl": 6.1,
+  "kmh": 126,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 271,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.15",
+  "agl": 6.7,
+  "kmh": 130,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 272,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.15",
+  "agl": 6.7,
+  "kmh": 130,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 273,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.04",
+  "agl": 7.4,
+  "kmh": 134,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 274,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.04",
+  "agl": 7.4,
+  "kmh": 134,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 275,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 8,
+  "kmh": 139,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 276,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 8,
+  "kmh": 139,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 277,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 8.7,
+  "kmh": 143,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 278,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 8.7,
+  "kmh": 143,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 279,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 9.4,
+  "kmh": 147,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 280,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 9.4,
+  "kmh": 147,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 281,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 10.3,
+  "kmh": 150,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 282,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 10.3,
+  "kmh": 150,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 283,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 11.4,
+  "kmh": 153,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 284,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 11.4,
+  "kmh": 153,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 285,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 12.6,
+  "kmh": 156,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 286,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 12.6,
+  "kmh": 156,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 287,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 13.8,
+  "kmh": 157,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 288,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 13.8,
+  "kmh": 157,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 289,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 15.1,
+  "kmh": 159,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 290,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 15.1,
+  "kmh": 159,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 291,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 16.5,
+  "kmh": 160,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 292,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 16.5,
+  "kmh": 160,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 293,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 17.8,
+  "kmh": 161,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 294,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 17.8,
+  "kmh": 161,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 295,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 19.2,
+  "kmh": 162,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 296,
+  "phase": "lift",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 19.2,
+  "kmh": 162,
+  "hint": "已离地 · 收起起落架"
+ },
+ {
+  "i": 297,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 20.6,
+  "kmh": 163,
+  "hint": ""
+ },
+ {
+  "i": 298,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 20.6,
+  "kmh": 163,
+  "hint": ""
+ },
+ {
+  "i": 299,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 21.9,
+  "kmh": 163,
+  "hint": ""
+ },
+ {
+  "i": 300,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 21.9,
+  "kmh": 163,
+  "hint": ""
+ },
+ {
+  "i": 301,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 23.3,
+  "kmh": 164,
+  "hint": ""
+ },
+ {
+  "i": 302,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 23.3,
+  "kmh": 164,
+  "hint": ""
+ },
+ {
+  "i": 303,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 25,
+  "kmh": 164,
+  "hint": ""
+ },
+ {
+  "i": 304,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 25,
+  "kmh": 164,
+  "hint": ""
+ },
+ {
+  "i": 305,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 26,
+  "kmh": 164,
+  "hint": ""
+ },
+ {
+  "i": 306,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 26,
+  "kmh": 164,
+  "hint": ""
+ },
+ {
+  "i": 307,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 27,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 308,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 27,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 309,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 29,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 310,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 29,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 311,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 30,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 312,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 30,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 313,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 32,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 314,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 32,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 315,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 33,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 316,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 33,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 317,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 33,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 318,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 33,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 319,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 320,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 321,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 322,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 323,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 324,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 325,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 326,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 327,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 328,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 329,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 330,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 165,
+  "hint": ""
+ },
+ {
+  "i": 331,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 332,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 333,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 334,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 335,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 336,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 337,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 338,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 339,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 340,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 341,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 342,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 343,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 344,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 345,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 346,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 347,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 348,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 349,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 350,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 351,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 352,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 353,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 354,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 355,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 356,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 357,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 358,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ },
+ {
+  "i": 359,
+  "phase": "air",
+  "contact": "no",
+  "gear": "0.00",
+  "agl": 34,
+  "kmh": 166,
+  "hint": ""
+ }
+]

@@ -1,0 +1,164 @@
+{
+  "pass": true,
+  "source_name": "flightqa.mp4",
+  "source_bytes": 61441526,
+  "measurements": "flightqa.csv",
+  "target": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 30,
+    "frames": 270,
+    "end_fade_frames": 0
+  },
+  "decoded_track": {
+    "codec": "avc1",
+    "coded_size": [
+      3840,
+      2160
+    ],
+    "display_size": [
+      3840,
+      2160
+    ],
+    "transform": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nominal_fps": 30.0,
+    "duration_s": 9.0,
+    "decoded_frames": 270,
+    "status": "completed"
+  },
+  "per_frame": {
+    "count_checked": 270,
+    "size_histogram": {
+      "3840x2160": 270
+    },
+    "first_pts_seconds": 0.0,
+    "last_pts_seconds": 8.966666666666667,
+    "max_abs_pts_error_us": 0.0,
+    "max_abs_step_error_us": 0.0,
+    "pixels_checked_per_frame": [
+      7706704
+    ],
+    "all_luma_pixels_checked": 2080810080
+  },
+  "metrics": {
+    "luma_mean": {
+      "min": 129.25449,
+      "min_frame": 0,
+      "p05": 129.40438,
+      "median": 132.386555,
+      "p95": 133.49248,
+      "max": 134.64027,
+      "max_frame": 133
+    },
+    "luma_sd": {
+      "min": 37.99455,
+      "min_frame": 134,
+      "p05": 38.27207,
+      "median": 38.6359,
+      "p95": 39.944,
+      "max": 39.97127,
+      "max_frame": 42
+    },
+    "lap_rms": {
+      "min": 17.93779,
+      "min_frame": 132,
+      "p05": 22.52613,
+      "median": 27.099815,
+      "p95": 31.1444,
+      "max": 31.90477,
+      "max_frame": 117
+    },
+    "sobel_rms": {
+      "min": 80.98944,
+      "min_frame": 133,
+      "p05": 86.14853,
+      "median": 90.083035,
+      "p95": 93.40943,
+      "max": 94.38653,
+      "max_frame": 1
+    },
+    "edge_fraction": {
+      "min": 0.3009556,
+      "min_frame": 135,
+      "p05": 0.3179995,
+      "median": 0.33593715,
+      "p95": 0.3609361,
+      "max": 0.3659143,
+      "max_frame": 0
+    },
+    "black_fraction": {
+      "min": 1.9e-06,
+      "min_frame": 0,
+      "p05": 5.6e-06,
+      "median": 1.49e-05,
+      "p95": 2.79e-05,
+      "max": 3.89e-05,
+      "max_frame": 69
+    },
+    "white_fraction": {
+      "min": 1.7e-06,
+      "min_frame": 118,
+      "p05": 5.1e-06,
+      "median": 3.31e-05,
+      "p95": 0.0001029,
+      "max": 0.0001968,
+      "max_frame": 134
+    },
+    "u_mean": {
+      "min": 127.98955,
+      "min_frame": 110,
+      "p05": 128.1149,
+      "median": 128.551745,
+      "p95": 129.50808,
+      "max": 129.55489,
+      "max_frame": 26
+    },
+    "v_mean": {
+      "min": 123.04872,
+      "min_frame": 0,
+      "p05": 123.25127,
+      "median": 123.53619,
+      "p95": 123.92068,
+      "max": 124.11111,
+      "max_frame": 269
+    },
+    "extreme_chroma": {
+      "min": 5.18e-06,
+      "min_frame": 65,
+      "p05": 1.036e-05,
+      "median": 1.451e-05,
+      "p95": 1.866e-05,
+      "max": 2.488e-05,
+      "max_frame": 137
+    },
+    "textured_tiles": {
+      "min": 35,
+      "min_frame": 132,
+      "p05": 38,
+      "median": 38.0,
+      "p95": 40,
+      "max": 40,
+      "max_frame": 63
+    }
+  },
+  "track_errors": [],
+  "frame_errors": {},
+  "review_candidates": {},
+  "declared_end_fade_findings": {},
+  "possible_scene_cuts": [],
+  "method": {
+    "input": "AVFoundation native decode to NV12 video-range, with no resize or composition. All timestamps and frame indices are zero based.",
+    "mask": "Exclude the lowest 150 rows and one additional pixel around the active rectangle for 3x3 support. Colour reads the entire active UV plane.",
+    "native_units": "8-bit video-range Y. Lap RMS uses the four-neighbour second derivative. Sobel RMS uses the Euclidean gradient of the unnormalized 3x3 Sobel filter. Edge fraction counts abs(Gx)+abs(Gy) >= 64. Black <= 21 and white >= 230.",
+    "grid": "8 columns x 5 rows in row-major order, 00 to 39. L = Laplacian RMS, G = Sobel RMS, E = edge fraction, M = mean luma, S = luma standard deviation, D = absolute luma difference from previous frame. Textured tiles require L >= 2 and E >= 0.005.",
+    "temporal": "Ratios compare each value to the lower median of up to nine preceding and nine following frames. A local detail dip requires a Laplacian ratio below 0.59 and either Sobel below 0.80 or edge fraction below 0.64. A cut candidate alone is informational.",
+    "scope": "These thresholds screen for potentially damaged frames. Natural variation, compression, motion and scene edits can influence metrics. They do not prove optical detail, source resolution, physical accuracy or an absence of all artifacts."
+  }
+}
