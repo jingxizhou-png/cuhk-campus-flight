@@ -1,4 +1,5 @@
 import * as T from 'three';
+import { streaming } from './hd-files.js';
 import {roadTrees10} from './roads10.js';
 import { eastTree9 } from './east8.js';
 import { northTree8 } from './north8.js';
@@ -10,7 +11,7 @@ import { cells, seeds } from './tree-data.js';
 function sprays() {
   const canvas = document.createElement('canvas'),
     s = 640,
-    tile = 1024;
+    tile = streaming ? 512 : 1024;
   canvas.width = tile * 4;
   canvas.height = tile * 4;
   const ctx = canvas.getContext('2d');
@@ -272,9 +273,15 @@ export function addTrees(scene) {
   // Batches follow the survey's spatial cells. Each instance uses XYZ,
   // a two-component octahedral surface normal, and sampled sRGB in RGB565.
   // The high bit on Y marks smaller managed plantings around the lake.
-  const bytes = Uint8Array.fromBase64
-    ? Uint8Array.fromBase64(seeds)
-    : Uint8Array.from(atob(seeds), (x) => x.charCodeAt(0));
+  // Avoid the multi-million-element intermediate array produced by
+  // Uint8Array.from(string) on engines without fromBase64.
+  let bytes;
+  if (Uint8Array.fromBase64) bytes=Uint8Array.fromBase64(seeds);
+  else {
+    const decoded=atob(seeds);
+    bytes=new Uint8Array(decoded.length);
+    for(let i=0;i<bytes.length;i++) bytes[i]=decoded.charCodeAt(i);
+  }
   const words = new Uint16Array(bytes.buffer, bytes.byteOffset, bytes.length >> 1);
   const pos = [],
     idx = [];
@@ -358,7 +365,7 @@ export function addTrees(scene) {
       (radius + 180) ** 2,
       (radius + 288) ** 2,
       (radius + 78) ** 2,
-      (radius + 34) ** 2,
+      (radius + (streaming ? 16 : 34)) ** 2,
     ]);
   }
   gardenTrees(root, material.uniforms.branches.value);

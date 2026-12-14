@@ -58,7 +58,7 @@ export function flightDeck(scene, sound) {
   function init(e) {
     earth = e;
     if (!terrain) {
-      terrain = surface(e.group);
+      terrain = e.ground || surface(e.group);
       sim = makePilot(terrain);
     }
   }

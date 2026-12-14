@@ -161,7 +161,7 @@ function clean(t) {
     .join('')
     .replace(/[\s.’'·-]/g, '');
 }
-export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
+export function setupAtlas(onExit, initial = null, initialTour = false, sound, boot = null) {
   const el = document.createElement('section');
   el.id = 'atlas';
   el.setAttribute('aria-label', '中大校园实景地图');
@@ -186,6 +186,19 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
  <div id="waitMap">香港中文大学 · 三维实景<span id="loadMsg" role="status">LOADING CAMPUS</span><div><i id="loadBar"></i></div>
  <button id="retryMap" hidden>以流畅模式重新加载</button>
  ${!globalThis.campusAssets && location.protocol !== 'file:' ? '<a href="./fly.html">返回轻量驾驶</a>' : ''}</div>`;
+  let hdStream;
+  if (boot) {
+    const canvas = boot.canvas;
+    canvas.id = 'survey';
+    canvas.tabIndex = 0;
+    canvas.setAttribute('aria-label','实景三维地图');
+    el.querySelector('#survey').replaceWith(canvas);
+    hdStream = document.createElement('button');
+    hdStream.id = 'hdStream';
+    hdStream.hidden = true;
+    hdStream.onclick = () => earth?.retry();
+    el.append(hdStream);
+  }
   document.body.appendChild(el);
   const setMapFocus = (on) => {
     for (const child of document.body.children)
@@ -221,7 +234,7 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
   addFacades(scene);
   addTrees(scene);
   let fromFlight = false,
-    ultra = false;
+    ultra = !!boot && $('start4k').checked;
   const camera = new T.PerspectiveCamera(40, 1, 0.25, 3800),
     flat = new T.OrthographicCamera(-1, 1, 1, -1, 0.2, 3900);
   const origin = new V(),
@@ -233,6 +246,7 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
     panel.hidden = false;
     panel.classList.add('fault');
     $('loadMsg').textContent = message;
+    earth?.suspend();
     $('retryMap').hidden = false;
     if (visible) $('retryMap').focus();
   }
@@ -479,7 +493,7 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
       : Math.min(Math.max(1.1, devicePixelRatio), 2, Math.sqrt(3100000 / (w * h)), edge / long);
     const px = Math.round(w * scale),
       py = Math.round(h * scale);
-    renderer.setDrawingBufferSize(px, py, 1);
+    if (canvas.width !== px || canvas.height !== py) renderer.setDrawingBufferSize(px, py, 1);
     const dims = px + ' × ' + py;
     for (const id of ['tcQuality', 'cvQuality']) {
       const button = $(id);
@@ -829,6 +843,16 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
     requestAnimationFrame(frame);
     try {
       drawFrame(now);
+      if (boot && earth && !first && !failure) {
+        const {refining,visible,failed} = earth.stats();
+        const failedIdle = failed && !refining;
+        hdStream.hidden = !refining && !failed;
+        hdStream.classList.toggle('fault',!!failedIdle);
+        hdStream.disabled = !failedIdle;
+        hdStream.style.width = failedIdle ? 'auto' : 100 * visible / Math.max(1,visible+refining) + '%';
+        const message = failedIdle ? '部分高清图块未载入 · 点此重试' : '';
+        if (hdStream.textContent !== message) hdStream.textContent = message;
+      }
     } catch (error) {
       console.error(error);
       fail('三维场景未能绘制。请确认浏览器支持 WebGL 2 并已启用图形加速。');
@@ -846,12 +870,14 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
         const { active, pending } = earth.stats(),
           n = active + pending;
         waiting = Math.max(n, waiting);
-        const loaded = Math.floor(30 + 70 * (1 - n / Math.max(1, waiting)));
+        const base = boot ? 80 : 30;
+        const loaded = Math.floor(base + (100 - base) * (1 - n / Math.max(1, waiting)));
         $('loadBar').style.width = loaded + '%';
         $('loadMsg').textContent = '正在加载校园实景　' + loaded + '%';
       } else if (first) {
         first = false;
         $('waitMap').hidden = true;
+        boot?.launched();
       }
       return;
     }
@@ -954,7 +980,7 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
     $('resumeMap').lastChild.textContent = '返回';
     $('resumeMap').hidden = !position;
     $('enterMatch').hidden = !!position;
-    $('walkNow').hidden = !!position;
+    $('walkNow').hidden = !!position || !!boot;
     $('mobileMenu').hidden = !!position;
     $('stream').hidden = true;
     first = true;
@@ -980,7 +1006,7 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
     scene,
     (t, label) => {
       if (failure) return;
-      $('loadBar').style.width = 30 * t + '%';
+      $('loadBar').style.width = (boot ? 80 : 30) * t + '%';
       if (label) $('loadMsg').textContent = label;
     },
     () => {
