@@ -1,7 +1,7 @@
 // Fetch the original survey in bounded parallel batches. Keep file order and
 // exact tile offsets, even if a part needs to be fetched again.
 export async function survey(progress) {
-  const response = await fetch('./map/manifest.json');
+  const response = await fetch('../v12/map/manifest.json');
   if (!response.ok) throw Error('Missing map manifest');
   const parts = await response.json();
   let size = 0, next = 0;
@@ -31,7 +31,7 @@ export async function survey(progress) {
     const part = buffer.subarray(p.start, p.start + p.size);
     arm();
     try {
-      const res = await fetch('./map/' + p.name, {
+      const res = await fetch('../v12/map/' + p.name, {
         cache: attempt ? 'reload' : 'default',
         headers: used ? { Range: 'bytes=' + used + '-' } : {},
         signal: controller.signal

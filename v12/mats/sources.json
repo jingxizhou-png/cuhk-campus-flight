@@ -1,0 +1,32 @@
+[
+  {
+    "file": "sky0.jpg",
+    "source": "CUHK Campus V9",
+    "type": "Reflection",
+    "license": "© Lands Department, HKSAR / CUHK Campus",
+    "width": 4096,
+    "height": 4096,
+    "url": "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models",
+    "sha256": "eb45b03eec2c3c0ca36bd8409450a0495cea699b9292d98ecf23013ee5217f43"
+  },
+  {
+    "file": "sky1.jpg",
+    "source": "CUHK Campus V9",
+    "type": "Reflection",
+    "license": "© Lands Department, HKSAR / CUHK Campus",
+    "width": 4096,
+    "height": 4096,
+    "url": "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models",
+    "sha256": "19c6236e625bbe7ec5a6021b263e1df8b30cd61fd5725631dd4eeb3e75f1c019"
+  },
+  {
+    "file": "sky2.jpg",
+    "source": "CUHK Campus V9",
+    "type": "Reflection",
+    "license": "© Lands Department, HKSAR / CUHK Campus",
+    "width": 4096,
+    "height": 4096,
+    "url": "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-tile-based-models",
+    "sha256": "61a250f5472cd4bc64fe0f5c4b8c66b9efe836afb269ce4d5aa69fc98052a73e"
+  }
+]

@@ -4,7 +4,9 @@
 
 初次驾驶可按 **L** 练习公路起降，按 **C** 切换镜头。想先看建筑，可以从菜单直接进入「校园近景」，从第 **69** 号机位开始浏览 V11 新增的 20 个角度。
 
-仓库版使用 `map/manifest.json` 和 24 个分块保存原始 `atlas.bin`，按字节拼接后与发布的源码包一致。在线运行时会显示地图加载量。下载完整 [V11 源码包](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Source.zip) 即可使用单一数据文件的原始工程。
+仓库版使用 `../v12/map/manifest.json` 和 24 个分块保存原始 `atlas.bin`，按字节拼接后与发布的源码包一致。在线运行时会显示地图加载量。下载完整 [V11 源码包](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Source.zip) 即可使用单一数据文件的原始工程。
+
+目前请从[新版入口](../v12/)浏览本轮更新。
 
 ## 第一次练习起降
 

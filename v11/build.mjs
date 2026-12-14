@@ -16,7 +16,7 @@ const code = run(
 )
   .toString()
   .replace(/<\/script/gi, '<\\/script');
-const html = read('index.html', 'utf8').replace(
+const html = read('original.html', 'utf8').replace(
   /url\(["']?cover\.jpg["']?\)/,
   'url("data:image/jpeg;base64,' + read('cover.jpg').toString('base64') + '")',
 );
@@ -39,7 +39,7 @@ for (const m of JSON.parse(read('mats/sources.json', 'utf8'))) {
 for(const name of readdirSync('photos').filter(x=>x.endsWith('.jpg')).sort()){
   append(out, '<script type="application/octet-stream" id="photo-'+name+'">'+read('photos/'+name).toString('base64')+'</script>\n');
 }
-const bytes = Buffer.concat(JSON.parse(read('map/manifest.json', 'utf8')).map(p => read('map/' + p.name)));
+const bytes = Buffer.concat(JSON.parse(read('../v12/map/manifest.json', 'utf8')).map(p => read('../v12/map/' + p.name)));
 for (let off = 0; off < bytes.length; off += 1048576)
   append(
     out,

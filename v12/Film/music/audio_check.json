@@ -1,0 +1,223 @@
+{
+  "title": "Crosswind Eleven",
+  "bpm": 120,
+  "bars": 24,
+  "sha256": "0b915bee99d0c2d144f2aaa46c9660bc27cf30f1764a3a01a1e209d23dfc14b7",
+  "channels": 2,
+  "sample_rate": 48000,
+  "bits": 16,
+  "samples_per_channel": 2304000,
+  "seconds": 48.0,
+  "lufs": -13.1146,
+  "dbfs": -1.4381,
+  "true_peak": -1.4102,
+  "true_peak_oversampling": 4,
+  "clipped": 0,
+  "corr": 0.8223,
+  "dc": 8.88771480984158e-09,
+  "touchdown_scrub_gain_db": 12.169,
+  "by_cut": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "lufs": -16.4647,
+      "rms": -17.7113,
+      "true_peak": -3.478,
+      "corr": 0.625
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "lufs": -17.7051,
+      "rms": -18.541,
+      "true_peak": -4.3268,
+      "corr": 0.7361
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "lufs": -14.6533,
+      "rms": -15.8036,
+      "true_peak": -2.501,
+      "corr": 0.8245
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "lufs": -12.064,
+      "rms": -13.4304,
+      "true_peak": -1.6067,
+      "corr": 0.8473
+    },
+    {
+      "start": 16.0,
+      "end": 20.0,
+      "lufs": -11.9899,
+      "rms": -12.9866,
+      "true_peak": -1.7542,
+      "corr": 0.8669
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "lufs": -11.9801,
+      "rms": -13.1964,
+      "true_peak": -1.6214,
+      "corr": 0.8544
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "lufs": -12.5159,
+      "rms": -13.8266,
+      "true_peak": -1.7365,
+      "corr": 0.8378
+    },
+    {
+      "start": 28.0,
+      "end": 32.0,
+      "lufs": -15.8837,
+      "rms": -17.1923,
+      "true_peak": -3.4851,
+      "corr": 0.638
+    },
+    {
+      "start": 32.0,
+      "end": 36.0,
+      "lufs": -11.98,
+      "rms": -13.1494,
+      "true_peak": -1.6002,
+      "corr": 0.8336
+    },
+    {
+      "start": 36.0,
+      "end": 40.0,
+      "lufs": -11.3824,
+      "rms": -12.6725,
+      "true_peak": -1.4102,
+      "corr": 0.8458
+    },
+    {
+      "start": 40.0,
+      "end": 44.0,
+      "lufs": -12.406,
+      "rms": -13.7166,
+      "true_peak": -2.1095,
+      "corr": 0.8507
+    },
+    {
+      "start": 44.0,
+      "end": 48.0,
+      "lufs": -14.9453,
+      "rms": -16.8389,
+      "true_peak": -3.1326,
+      "corr": 0.7981
+    }
+  ],
+  "cues": {
+    "opening": {
+      "start": 0.0,
+      "end": 4.0,
+      "lufs": -16.4647,
+      "rms": -17.7113,
+      "true_peak": -3.478,
+      "corr": 0.625
+    },
+    "glide": {
+      "start": 4.0,
+      "end": 6.7,
+      "lufs": -17.77,
+      "rms": -18.2433,
+      "true_peak": -4.7221,
+      "corr": 0.7535
+    },
+    "ground_roll": {
+      "start": 6.7,
+      "end": 9.66,
+      "lufs": -16.7945,
+      "rms": -18.1312,
+      "true_peak": -3.9525,
+      "corr": 0.7126
+    },
+    "acceleration": {
+      "start": 9.66,
+      "end": 12.0,
+      "lufs": -13.6295,
+      "rms": -14.9348,
+      "true_peak": -2.501,
+      "corr": 0.8648
+    },
+    "liftoff": {
+      "start": 12.0,
+      "end": 16.0,
+      "lufs": -12.064,
+      "rms": -13.4304,
+      "true_peak": -1.6067,
+      "corr": 0.8473
+    },
+    "left_bank": {
+      "start": 16.0,
+      "end": 19.0,
+      "lufs": -11.9721,
+      "rms": -12.9706,
+      "true_peak": -2.1815,
+      "corr": 0.8629
+    },
+    "right_bank": {
+      "start": 19.0,
+      "end": 22.0,
+      "lufs": -12.1575,
+      "rms": -13.1842,
+      "true_peak": -1.7542,
+      "corr": 0.8685
+    },
+    "climbing_turn": {
+      "start": 22.0,
+      "end": 28.0,
+      "lufs": -12.2757,
+      "rms": -13.5829,
+      "true_peak": -1.6214,
+      "corr": 0.8415
+    },
+    "airframe_reveal": {
+      "start": 28.0,
+      "end": 32.0,
+      "lufs": -15.8837,
+      "rms": -17.1923,
+      "true_peak": -3.4851,
+      "corr": 0.638
+    },
+    "dive": {
+      "start": 32.0,
+      "end": 36.0,
+      "lufs": -11.98,
+      "rms": -13.1494,
+      "true_peak": -1.6002,
+      "corr": 0.8336
+    },
+    "low_pullout": {
+      "start": 36.0,
+      "end": 40.0,
+      "lufs": -11.3824,
+      "rms": -12.6725,
+      "true_peak": -1.4102,
+      "corr": 0.8458
+    },
+    "flyaway": {
+      "start": 40.0,
+      "end": 46.0,
+      "lufs": -12.9659,
+      "rms": -14.2689,
+      "true_peak": -2.1095,
+      "corr": 0.8348
+    },
+    "resolution": {
+      "start": 46.0,
+      "end": 48.0,
+      "lufs": -16.5963,
+      "rms": -18.4951,
+      "true_peak": -3.1326,
+      "corr": 0.8196
+    }
+  }
+}
