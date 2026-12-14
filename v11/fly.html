@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a202b">
+<meta name="color-scheme" content="dark">
+<title>飞越中大 · 在线驾驶 CU-11</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;--gold:#ffd78c;--ink:#10232b;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--gap:clamp(18px,4vw,68px);--left:max(var(--gap),env(safe-area-inset-left));--right:max(var(--gap),env(safe-area-inset-right));--top:max(20px,env(safe-area-inset-top));--bottom:max(20px,env(safe-area-inset-bottom))}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+body{font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;color:#fff;background:#102632;overscroll-behavior:none}
+body,main{position:fixed;inset:0;overflow:hidden;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+main{isolation:isolate;background:linear-gradient(164deg,#335468 0,#7199a5 42%,#567476 55%,#163941 85%)}
+button,a,select{font:inherit;color:inherit;cursor:pointer;padding:0;margin:0;border:0;background:none;text-decoration:none;touch-action:manipulation}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+a,button,.line,.brand,.location,header,.row,.key,.readout,.heading,#instruments,#hud,.rail{display:flex;align-items:center;justify-content:center}
+button{min-height:44px;min-width:44px}
+canvas{display:block;width:100%;height:100%;position:absolute;inset:0;touch-action:none;z-index:0}
+#shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(93deg,#021721dc,#051b279e 25%,#09263319 63%,#12384a13),linear-gradient(0deg,#041a25bd,transparent 26%,transparent 82%,#061c273d)}
+header{position:absolute;top:var(--top);left:var(--left);right:var(--right);justify-content:space-between}
+.brand{gap:10px;font:600 14px var(--mono);letter-spacing:.1em;text-shadow:0 1px 6px #0005}
+.brand svg{height:31px;width:36px;color:var(--gold);fill:currentColor;stroke:none}
+.brand small{margin-left:4px;opacity:.83;font:500 12px var(--mono);padding-left:14px;border-left:1px solid #ffffff55}
+.rail{gap:10px}
+.rail a,.rail button,.glass,.key,.location{background:#091d29c9;border:1px solid #ffffff42;border-radius:11px}
+.rail a,.rail button{gap:8px;font-size:14px;min-height:44px;padding:0 15px}
+.rail a svg{width:15px}
+#launch{position:absolute;inset:calc(var(--top) + 70px) auto calc(var(--bottom) + 48px) var(--left);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;width:min(38%,410px)}
+.line{font:600 12px/1.3 var(--mono);letter-spacing:.17em;color:var(--gold);gap:12px}
+.line:before{content:"";width:34px;height:2px;background:currentColor}
+h1{font:700 clamp(42px,5.6vw,84px)/1.28 "Songti SC",STSong,"Noto Serif CJK SC",serif;letter-spacing:.06em;margin:16px 0 10px;text-shadow:0 2px 8px #0d1e2638}
+#desc{margin:0 0 clamp(22px,5vh,50px);font-size:clamp(14px,1.23vw,19px);letter-spacing:.04em;color:#f4f8fa}
+#controls{width:min(100%,295px)}
+.location{gap:8px;min-height:46px;padding:0 14px;justify-content:flex-start;position:relative}
+.location svg{width:17px;color:var(--gold)}
+.location select{width:100%;height:46px;min-width:0;appearance:none;-webkit-appearance:none;font-size:16px;padding-right:16px}
+.location select option,.location select optgroup{color:#fff;background:var(--ink)}
+.location:after{position:absolute;right:16px;top:calc(50% - 5px);content:"";width:6px;height:6px;border:solid #fffc;border-width:0 1.8px 1.8px 0;transform:rotate(45deg);pointer-events:none}
+#start{margin-top:12px;background:var(--gold);color:var(--ink);width:100%;min-height:58px;font-weight:700;font-size:18px;gap:26px;border-radius:11px;box-shadow:0 7px 25px #07151e30}
+#start:disabled{background:#ffffff29;color:#fff;cursor:progress;position:relative;overflow:hidden}
+#start:disabled:after{content:"";position:absolute;inset:auto auto 0 0;height:3px;width:var(--progress,5%);background:var(--gold);transition:width .25s}
+#start:disabled svg{display:none}
+#status{margin:12px 0 0;line-height:1.65;font-size:13px;color:#f4f6f8;text-shadow:0 1px 4px #031c28;overflow-wrap:anywhere}
+#retry{border-bottom:1px solid var(--gold);color:var(--gold)}
+#restart{gap:6px;font-size:14px;margin-top:5px}
+#restart svg{width:16px}
+#credits{position:absolute;bottom:var(--bottom);left:var(--left);right:var(--right);display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#ffffffe6;gap:12px;text-shadow:0 1px 3px #03161e}
+#credits a{min-height:24px;text-decoration:underline;text-underline-offset:3px}
+#pin{position:absolute;pointer-events:none;transform:translate(-50%,-100%);font-size:13px;white-space:nowrap;text-align:center}
+#pin span{display:block;background:#0c2634d9;padding:5px 10px;border-radius:6px}
+#pin:after{display:block;content:"";width:2px;height:20px;background:#ffdc98;margin:auto;box-shadow:0 1px 5px #192e40}
+#hud{position:absolute;inset:var(--top) var(--right) var(--bottom) var(--left);pointer-events:none;align-items:flex-start;justify-content:space-between}
+#hud button,#hud select,#hud .location{pointer-events:auto}
+#hud .location{width:clamp(154px,21vw,245px)}
+#hud .location select{font-size:14px}
+.row{gap:8px}
+#camera,#pause{min-height:48px;min-width:48px;gap:9px}
+#camera{padding:0 13px}
+#pause svg{fill:currentColor;stroke:none}
+#instruments{background:#091e2be6;position:absolute;bottom:3px;left:50%;transform:translateX(-50%);padding:13px 0;border-radius:16px;box-shadow:0 5px 20px #03152028}
+.readout{display:block;padding:0 20px;line-height:1.22;min-width:105px;text-align:center}
+.readout+.readout{border-left:1px solid #ffffff36}
+.readout span{font:500 12px var(--mono);color:#d8e4e9;white-space:nowrap}
+.readout b,.heading b{display:block;font:600 24px var(--mono);margin-bottom:4px}
+.heading{position:absolute;left:50%;top:1px;transform:translateX(-50%);gap:9px;min-height:44px;padding:0 14px}
+.heading b{font-size:16px;margin:0}.heading svg{color:var(--gold);width:15px}
+.key{height:62px;width:68px;touch-action:none;font:400 32px var(--mono)}
+.key.held,button:active:not(:disabled){background:#ffe1a4;color:var(--ink)}
+#power{position:absolute;right:0;bottom:0;display:grid;gap:8px}
+#power small{text-align:center;font:600 12px var(--mono);text-shadow:0 1px 4px #042331}
+#stick{width:138px;height:138px;border-radius:50%;background:#0b213965;border:1px solid #ffffffb8;box-shadow:inset 0 0 0 9px #11283b26;position:absolute;left:0;bottom:0}
+#stick:before,#stick:after{content:"";width:1px;height:82%;position:absolute;top:9%;left:50%;background:linear-gradient(#fffc,transparent 30%,transparent 70%,#fffc)}
+#stick:after{transform:rotate(90deg)}
+#pad{width:34%;height:34%;border-radius:50%;background:#fffdebea;position:absolute;left:33%;top:33%;box-shadow:0 2px 12px #0923317a}
+#tip{position:absolute;bottom:100px;left:50%;transform:translateX(-50%);background:#071d2bcf;padding:7px 15px;border-radius:9px;font-size:14px;max-width:67%;width:max-content;text-align:center}
+@media(hover:hover){button:hover:not(:disabled),.rail a:hover{filter:brightness(1.12)}}
+@media(max-width:720px),(max-aspect-ratio:9/10){
+  #shade{background:linear-gradient(0deg,#031a29f0 0,#061d279c 22%,transparent 41%,transparent 55%,#04223078 76%,#04172284)}
+  #launch{inset:calc(var(--top) + 75px) var(--right) calc(var(--bottom) + 45px) var(--left);width:auto;justify-content:flex-start}
+  h1{font-size:clamp(40px,9vw,74px);margin-top:9px;margin-bottom:4px}
+  #desc{font-size:14px;margin:0}
+  #controls{position:absolute;bottom:0;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #controls .location{min-width:0;padding-left:9px}
+  #controls select{font-size:14px}
+  #start{margin:0;min-height:50px;font-size:16px;gap:9px}
+  #status,#restart,#retry{grid-column:1/-1;margin:0}
+  #credits{font-size:11px}
+  #tip{bottom:168px}
+  .readout{min-width:75px;padding:0 12px}
+  #instruments{bottom:0;padding:9px 0}
+  #power{bottom:83px}.key{width:56px;height:52px}
+  #stick{width:113px;height:113px;bottom:83px}
+}
+@media(max-width:580px){
+  :root{--gap:14px}
+  .brand small,#camera span,.heading,#credits .version{display:none}
+  #camera{padding:0}
+  #tip{bottom:230px;max-width:96%;font-size:13px}
+  #credits{font-size:10px}
+  .rail a{font-size:13px;padding:0 10px}
+  .line{font-size:10px}
+  #desc{display:none}
+}
+@media(max-height:540px) and (orientation:landscape){
+  :root{--top:max(10px,env(safe-area-inset-top));--bottom:max(10px,env(safe-area-inset-bottom))}
+  #launch{inset:calc(var(--top) + 48px) auto calc(var(--bottom) + 27px) var(--left);width:36%;justify-content:center}
+  .line,#desc,.brand small,#camera span,.heading{display:none}
+  h1{margin:0 0 9px;font-size:clamp(26px,8vh,40px)}
+  #controls{position:static;display:block;width:100%;max-width:258px}
+  #start{min-height:42px;margin-top:6px;font-size:16px}
+  #restart{margin:0;min-height:30px}
+  #status{margin:5px 0 0;font-size:11px;line-height:1.3}
+  #power,#stick{bottom:0}#stick{width:110px;height:110px}.key{width:53px;height:46px}
+  #instruments{padding:7px 0}.readout{min-width:76px;padding:0 11px}.readout b{font-size:18px}
+  #tip{bottom:80px;font-size:12px}
+  #shade{background:linear-gradient(90deg,#041c2aec,transparent 68%),linear-gradient(0deg,#031a29ac,transparent 22%)}
+}
+</style>
+</head>
+<body>
+<main id="flight">
+  <canvas id="world" width="8" height="8" aria-label="实时校园飞行画面"></canvas>
+  <div id="pin" hidden><span></span></div>
+  <div id="menu">
+    <div id="shade"></div>
+    <header>
+      <div class="brand"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M20 1q2 0 2.5 4l.5 7 16 9v3l-16-5-1 9 5 3v2l-7-1-7 1v-2l5-3-1-9-16 5v-3l16-9 .5-7Q18 1 20 1Z"/></svg>CU-11<small>CAMPUS FLIGHT</small></div>
+      <div class="rail"><a id="hd" href="./index.html?hd=1">高清版 · 4K<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    </header>
+    <section id="launch">
+      <div class="line">SHA TIN · HONG KONG</div>
+      <h1 id="title">飞越中大</h1>
+      <p id="desc">驾驶 CU-11，探索九所书院与吐露港。</p>
+      <div id="controls">
+        <label class="location" id="choose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-9 8-13a8 8 0 1 0-16 0c0 4 8 13 8 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><select aria-label="出发地点" id="route" disabled><option>校园上空</option></select></label>
+        <button id="start" disabled><span id="cta">准备起飞</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+        <button id="restart" hidden>回到出发点</button>
+        <p id="status" role="status">正在加载轻量校园地图，约 2.8 MB</p>
+        <button id="retry" hidden>重新载入</button>
+        <noscript>请打开 Safari 的 JavaScript 功能后刷新页面。</noscript>
+      </div>
+    </section>
+    <footer id="credits"><span>© 香港特别行政区政府地政总署 <span class="version">· 轻量驾驶</span></span><a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/REFERENCES.md" target="_blank" rel="noopener">数据来源与说明 ↗</a></footer>
+  </div>
+  <div id="hud" hidden>
+    <div id="routeSlot"></div>
+    <div class="heading glass"><svg id="north" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 21l9-5 9 5Z" fill="currentColor"/></svg><b id="bearing"></b></div>
+    <div class="row">
+      <button class="glass" id="camera" aria-label="切换视角"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h5l2-3h4l2 3h5v14H3Z"/><circle cx="12" cy="13" r="4"/></svg><span>跟随</span></button>
+      <button id="pause" class="glass" aria-label="暂停"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1"/><rect x="14" y="4" width="5" height="16" rx="1"/></svg></button>
+    </div>
+    <div id="stick" aria-hidden="true"><div id="pad"></div></div>
+    <div id="instruments" class="glass">
+      <div class="readout"><b id="speed">0</b><span>速度 km/h</span></div>
+      <div class="readout"><b id="alt">0</b><span>离地 m</span></div>
+      <div class="readout"><b id="phase">巡航</b><span id="tag">飞行状态</span></div>
+    </div>
+    <div id="power"><button class="key" id="faster" aria-label="加速">+</button><small>油门</small><button class="key" id="slower" aria-label="减速和刹车">−</button></div>
+    <div role="status" id="tip" hidden></div>
+  </div>
+</main>
+<script>
+  if (location.protocol==='file:') location.replace('./index.html');
+  window.flightFailed = function (message) {
+    document.getElementById('status').textContent=message;
+    document.getElementById('retry').hidden=false;
+  };
+  document.getElementById('retry').onclick=function(){location.reload()};
+  window.waitForFlight=setTimeout(function(){
+    if(document.getElementById('start').disabled) window.flightFailed('加载时间较长，请检查网络。你可以继续等待或重新载入。');
+  },16000);
+</script>
+<script type="module" src="./quick.js" onerror="flightFailed('飞行程序未能下载，请检查网络后重新载入。')"></script>
+</body>
+</html>

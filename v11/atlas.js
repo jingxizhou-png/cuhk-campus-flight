@@ -79,6 +79,7 @@ const style = `
 #atlas #waitMap.fault{pointer-events:auto;z-index:12;padding:20px}
 #atlas #waitMap.fault div{display:none}
 #atlas #waitMap.fault span{max-width:34em;line-height:1.8;letter-spacing:.04em;font-size:14px;overflow-wrap:anywhere}
+#atlas #waitMap a{pointer-events:auto;color:var(--hot);padding:15px 8px;margin:12px auto 0;font-size:14px}
 #atlas #waitMap button{margin:20px auto 0;padding:0 20px;background:var(--hot);color:#10232b;font-weight:600}
 #waitMap span{display:block;margin-top:13px;font:11px var(--mono);letter-spacing:.16em;color:#ced7da}
 #waitMap div{height:3px;width:210px;background:#fff2;margin-top:19px}
@@ -183,7 +184,8 @@ export function setupAtlas(onExit, initial = null, initialTour = false, sound) {
  <footer id="foot"><span id="mapScale"><i id="scaleLeg"></i><span id="scaletext"></span></span><span id="readout"></span><span>© 香港特别行政区政府地政总署 · <a href="https://portal.csdi.gov.hk/" target="_blank" rel="noopener">CSDI</a>　地标 © <a href="https://www.cuhk.edu.hk/english/campus/cuhk-campus-map.html" target="_blank" rel="noopener">CUHK</a></span></footer>
  <div id="stream" hidden></div>
  <div id="waitMap">香港中文大学 · 三维实景<span id="loadMsg" role="status">LOADING CAMPUS</span><div><i id="loadBar"></i></div>
- <button id="retryMap" hidden>以流畅模式重新加载</button></div>`;
+ <button id="retryMap" hidden>以流畅模式重新加载</button>
+ ${!globalThis.campusAssets && location.protocol !== 'file:' ? '<a href="./fly.html">返回轻量驾驶</a>' : ''}</div>`;
   document.body.appendChild(el);
   const setMapFocus = (on) => {
     for (const child of document.body.children)
