@@ -1,0 +1,442 @@
+[
+  {
+    "name": "CUHK Campus v11 - Compare.html",
+    "version": 11,
+    "asset": "CUHK-Campus-v11-Compare.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Compare.html",
+    "size": 139999954,
+    "sha256": "b346fcfadc5f297e3f247d295d6c1af669baf0b4e00053e49277ed840c10f31a"
+  },
+  {
+    "name": "CUHK Campus v11 - Demo.mp4",
+    "version": 11,
+    "asset": "CUHK-Campus-v11-Demo.mp4",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Demo.mp4",
+    "size": 401712204,
+    "sha256": "7fbfb7a33f6f8bf29115012c6edea95837faee62bf109f2e8e5e9be4b4ad50d4"
+  },
+  {
+    "name": "CUHK Campus v11 - Frame Audit.html",
+    "version": 11,
+    "asset": "CUHK-Campus-v11-Frame-Audit.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Frame-Audit.html",
+    "size": 637553,
+    "sha256": "d5dfa0c910b04ac96ecfb369381696283496930a27680667fddc72c017a9ab49"
+  },
+  {
+    "name": "CUHK Campus v11 - Grand Tour.html",
+    "version": 11,
+    "asset": "CUHK-Campus-v11-Grand-Tour.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.html",
+    "size": 472393,
+    "sha256": "7739ba5d51e390f05b06dca176ebabb7b564c3267bfc2d2daabb8b3d4c5416f1"
+  },
+  {
+    "name": "CUHK Campus v11 - Grand Tour.mp4",
+    "version": 11,
+    "asset": "CUHK-Campus-v11-Grand-Tour.mp4",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4",
+    "size": 905097909,
+    "sha256": "e3a2063ba664e2d3a558d12a06c0176a774445d9712afdb715cb96cf8c9f5240"
+  },
+  {
+    "name": "CUHK Campus v11 - Source.zip",
+    "version": 11,
+    "asset": "CUHK-Campus-v11-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Source.zip",
+    "size": 479770398,
+    "sha256": "9e75382774032f9a058ae18fb93af9ce7c909ea1cf1a94fb59965d611851dbd9"
+  },
+  {
+    "name": "CUHK Campus v11.html",
+    "version": 11,
+    "asset": "CUHK-Campus-v11.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html",
+    "size": 622267936,
+    "sha256": "640b9a95dfc47abd291d2077f57abc414fd626b611efdfefc8d4b3eeb284cbd0"
+  },
+  {
+    "name": "CUHK Campus v10 - Compare.html",
+    "version": 10,
+    "asset": "CUHK-Campus-v10-Compare.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v10/CUHK-Campus-v10-Compare.html",
+    "size": 131077990,
+    "sha256": "37defb0ef24ed6777af66e6411c94b86c419f27324363f591d42bd1e8ca43380"
+  },
+  {
+    "name": "CUHK Campus v10 - Demo.mp4",
+    "version": 10,
+    "asset": "CUHK-Campus-v10-Demo.mp4",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v10/CUHK-Campus-v10-Demo.mp4",
+    "size": 401294622,
+    "sha256": "35da7aa166d0dea8708098355ef04c83fc781e2fb94c000d3cf7597b3382c21d"
+  },
+  {
+    "name": "CUHK Campus v10 - Frame Audit.html",
+    "version": 10,
+    "asset": "CUHK-Campus-v10-Frame-Audit.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v10/CUHK-Campus-v10-Frame-Audit.html",
+    "size": 538745,
+    "sha256": "04fb653101d6c8024a86b8b0464020b1b6de9028f3c10a2ae3ff23c511ea5cad"
+  },
+  {
+    "name": "CUHK Campus v10 - Source.zip",
+    "version": 10,
+    "asset": "CUHK-Campus-v10-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v10/CUHK-Campus-v10-Source.zip",
+    "size": 461269185,
+    "sha256": "cc39c13f21c022cda1ad2b6c4c765cad46315aa532912b75629108d14ed2da77"
+  },
+  {
+    "name": "CUHK Campus v10.html",
+    "version": 10,
+    "asset": "CUHK-Campus-v10.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v10/CUHK-Campus-v10.html",
+    "size": 598605325,
+    "sha256": "53be8ee6316edc21176700d3680f401cb9322189f8dbcf6304c44cfd08b1c6f9"
+  },
+  {
+    "name": "CUHK Campus v9 - Compare.html",
+    "version": 9,
+    "asset": "CUHK-Campus-v9-Compare.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v9/CUHK-Campus-v9-Compare.html",
+    "size": 188650814,
+    "sha256": "cb891d86f5c031e27d852fa7d41dcd23c51dbe84726d3dc6f28ce03523673166"
+  },
+  {
+    "name": "CUHK Campus v9 - Demo.mp4",
+    "version": 9,
+    "asset": "CUHK-Campus-v9-Demo.mp4",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v9/CUHK-Campus-v9-Demo.mp4",
+    "size": 402411054,
+    "sha256": "ba679d79abe955b769650ff87845770408dbce1e188d912c144cdec5e321cf63"
+  },
+  {
+    "name": "CUHK Campus v9 - Frame Audit.html",
+    "version": 9,
+    "asset": "CUHK-Campus-v9-Frame-Audit.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v9/CUHK-Campus-v9-Frame-Audit.html",
+    "size": 474044,
+    "sha256": "95aa1c3b74b041f732c448f60401a7b753a00f22ebdecff1b2d6084de91d9e85"
+  },
+  {
+    "name": "CUHK Campus v9 - Source.zip",
+    "version": 9,
+    "asset": "CUHK-Campus-v9-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v9/CUHK-Campus-v9-Source.zip",
+    "size": 507561301,
+    "sha256": "736497ff9325a2b95e2afdaecb5ec9d42aec81e5da183030d311550dacda0d0d"
+  },
+  {
+    "name": "CUHK Campus v9.html",
+    "version": 9,
+    "asset": "CUHK-Campus-v9.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v9/CUHK-Campus-v9.html",
+    "size": 662360543,
+    "sha256": "847dc6957bd845ad8a751930ee1a8fb017181b3df3dd2f15270dc9464d5170ca"
+  },
+  {
+    "name": "CUHK Campus v8 - 4K.mp4",
+    "version": 8,
+    "asset": "CUHK-Campus-v8-4K.mp4",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v8/CUHK-Campus-v8-4K.mp4",
+    "size": 235707937,
+    "sha256": "7dbba2a385d288d5674f10535de54d0154461a827905ba20618dc9731ae35f16"
+  },
+  {
+    "name": "CUHK Campus v8 - Compare.html",
+    "version": 8,
+    "asset": "CUHK-Campus-v8-Compare.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v8/CUHK-Campus-v8-Compare.html",
+    "size": 111154296,
+    "sha256": "cf45f0fb0859d0e6355aa3c8f3bdb8ec53f2a84ecd391fc8f0979ceb468a6938"
+  },
+  {
+    "name": "CUHK Campus v8 - Frame Audit.html",
+    "version": 8,
+    "asset": "CUHK-Campus-v8-Frame-Audit.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v8/CUHK-Campus-v8-Frame-Audit.html",
+    "size": 357742,
+    "sha256": "7fd7641fb5afa76b3d34b73e6d2fdfeed86cd8a5339c07c620169027171f90b9"
+  },
+  {
+    "name": "CUHK Campus v8 - Source.zip",
+    "version": 8,
+    "asset": "CUHK-Campus-v8-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v8/CUHK-Campus-v8-Source.zip",
+    "size": 411720641,
+    "sha256": "a6359b3ab51f09a348dfcd50f5270cab9d05a4da5adc77f5628535a8f97d24d8"
+  },
+  {
+    "name": "CUHK Campus v8.html",
+    "version": 8,
+    "asset": "CUHK-Campus-v8.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v8/CUHK-Campus-v8.html",
+    "size": 537980371,
+    "sha256": "e17c9ea2aea08381cee2369e79c21763409788803244cf54500470cd25be309a"
+  },
+  {
+    "name": "CUHK Campus v7 - CW Chu.jpg",
+    "version": 7,
+    "asset": "CUHK-Campus-v7-CW-Chu.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v7/CUHK-Campus-v7-CW-Chu.jpg",
+    "size": 711119,
+    "sha256": "9d4074ae64db8d8a04350d65632444a9a017d13c1b7c98313a7660ad1a90dc20"
+  },
+  {
+    "name": "CUHK Campus v7 - Compare.html",
+    "version": 7,
+    "asset": "CUHK-Campus-v7-Compare.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v7/CUHK-Campus-v7-Compare.html",
+    "size": 32981753,
+    "sha256": "45d66ac1e0a1cae18b737ca1b3d7bf6ae256d5fc30265f0c5f14de44ddd96dff"
+  },
+  {
+    "name": "CUHK Campus v7 - Low Flight.mp4",
+    "version": 7,
+    "asset": "CUHK-Campus-v7-Low-Flight.mp4",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v7/CUHK-Campus-v7-Low-Flight.mp4",
+    "size": 90292562,
+    "sha256": "89a8b7d308734ec164531cdcc34d71b16962d4f86bee4aa6a23ff5f11cf67f62"
+  },
+  {
+    "name": "CUHK Campus v7 - Source.zip",
+    "version": 7,
+    "asset": "CUHK-Campus-v7-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v7/CUHK-Campus-v7-Source.zip",
+    "size": 403218696,
+    "sha256": "e52ee5185b55108944191479cab1a5b9c263b5c67f88fea033a4e2e6c895ab81"
+  },
+  {
+    "name": "CUHK Campus v7.html",
+    "version": 7,
+    "asset": "CUHK-Campus-v7.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v7/CUHK-Campus-v7.html",
+    "size": 537881601,
+    "sha256": "030f79a689418c86885f353d01f26d9c647528c85a5c1bcbbc173f0b4a3fe943"
+  },
+  {
+    "name": "CUHK Campus v6 - Flight.mp4",
+    "version": 6,
+    "asset": "CUHK-Campus-v6-Flight.mp4",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v6/CUHK-Campus-v6-Flight.mp4",
+    "size": 63490776,
+    "sha256": "5efd84d63704280d1101195e48d8c1cbdcf712ad4ba1978ddea6c183fad7e53f"
+  },
+  {
+    "name": "CUHK Campus v6 - Lake.jpg",
+    "version": 6,
+    "asset": "CUHK-Campus-v6-Lake.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v6/CUHK-Campus-v6-Lake.jpg",
+    "size": 932067,
+    "sha256": "ac67e4bb4b4940d1ec4a1a451d67e56af265df50e3f17e0d63bb8c2bff187d57"
+  },
+  {
+    "name": "CUHK Campus v6 - Source.zip",
+    "version": 6,
+    "asset": "CUHK-Campus-v6-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v6/CUHK-Campus-v6-Source.zip",
+    "size": 265198656,
+    "sha256": "d4b42abb22493f208d2c41479fb1136fb9e77409b72962fbe8a999c4edf2ec22"
+  },
+  {
+    "name": "CUHK Campus v6 - University Mall.jpg",
+    "version": 6,
+    "asset": "CUHK-Campus-v6-University-Mall.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v6/CUHK-Campus-v6-University-Mall.jpg",
+    "size": 1118067,
+    "sha256": "fb65e4a6ba2e66103f58ffad652e4e992a82c11359faff43a17dafe90745f3bd"
+  },
+  {
+    "name": "CUHK Campus v6.html",
+    "version": 6,
+    "asset": "CUHK-Campus-v6.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v6/CUHK-Campus-v6.html",
+    "size": 353934404,
+    "sha256": "629ec175d578ab3fa188663b22e8d8ad6e3ce85773feae6d1f4580d692069e2f"
+  },
+  {
+    "name": "CUHK Campus v5 - Aerial Tour.mp4",
+    "version": 5,
+    "asset": "CUHK-Campus-v5-Aerial-Tour.mp4",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v5/CUHK-Campus-v5-Aerial-Tour.mp4",
+    "size": 63509494,
+    "sha256": "ffe47310dba454455da9a4a53a68da2c41a1d2a164ad02ace645ee664763b3bf"
+  },
+  {
+    "name": "CUHK Campus v5 - Central Campus.jpg",
+    "version": 5,
+    "asset": "CUHK-Campus-v5-Central-Campus.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v5/CUHK-Campus-v5-Central-Campus.jpg",
+    "size": 505006,
+    "sha256": "0f627175684a70a016b1670433659c832b08c7f9c879a1f733d311462286c3a4"
+  },
+  {
+    "name": "CUHK Campus v5 - Lake.jpg",
+    "version": 5,
+    "asset": "CUHK-Campus-v5-Lake.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v5/CUHK-Campus-v5-Lake.jpg",
+    "size": 480016,
+    "sha256": "9c28b805d5fe4a05160a2245614dcb73358ba9488eadb03ae7b54f31e2c08673"
+  },
+  {
+    "name": "CUHK Campus v5 - Source.zip",
+    "version": 5,
+    "asset": "CUHK-Campus-v5-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v5/CUHK-Campus-v5-Source.zip",
+    "size": 170916428,
+    "sha256": "1fc17982b53de2a16920ae8ada99d8e5cd0dbf07109f0fbe0bcc7af770108349"
+  },
+  {
+    "name": "CUHK Campus v5.html",
+    "version": 5,
+    "asset": "CUHK-Campus-v5.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v5/CUHK-Campus-v5.html",
+    "size": 230912822,
+    "sha256": "143b32b6523467d78cc5672487375ef13bf0e86b8ce951e8bca81f56785965d2"
+  },
+  {
+    "name": "CUHK Campus v4 - Atlas.jpg",
+    "version": 4,
+    "asset": "CUHK-Campus-v4-Atlas.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v4/CUHK-Campus-v4-Atlas.jpg",
+    "size": 643296,
+    "sha256": "1ffc5ca0dd3d78956c6fe6a689a7045fa19de91bd7e567b3af96ad5dc05cddac"
+  },
+  {
+    "name": "CUHK Campus v4 - Flight.jpg",
+    "version": 4,
+    "asset": "CUHK-Campus-v4-Flight.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v4/CUHK-Campus-v4-Flight.jpg",
+    "size": 355373,
+    "sha256": "50bfcbdcebd2619780b55c3f0f506eee1cc9cf698f5c02023235d3b206ba76a8"
+  },
+  {
+    "name": "CUHK Campus v4 - Menu.jpg",
+    "version": 4,
+    "asset": "CUHK-Campus-v4-Menu.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v4/CUHK-Campus-v4-Menu.jpg",
+    "size": 468145,
+    "sha256": "86d725c51e0b2307a209b2b3997d44d9dda1f0d429f648ac65d722ad877077f9"
+  },
+  {
+    "name": "CUHK Campus v4 - Source.zip",
+    "version": 4,
+    "asset": "CUHK-Campus-v4-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v4/CUHK-Campus-v4-Source.zip",
+    "size": 157644463,
+    "sha256": "17b0041be1556ff2f5d9dbb24d0d673be0c0f27bdfefc082c65fdfe736049e90"
+  },
+  {
+    "name": "CUHK Campus v4.html",
+    "version": 4,
+    "asset": "CUHK-Campus-v4.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v4/CUHK-Campus-v4.html",
+    "size": 212469027,
+    "sha256": "cb588c79261a89d4cfd75c236b9ea8019a4ca8635df694b13a5c94f71882878d"
+  },
+  {
+    "name": "CUHK Campus v3 - Campus.jpg",
+    "version": 3,
+    "asset": "CUHK-Campus-v3-Campus.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v3/CUHK-Campus-v3-Campus.jpg",
+    "size": 2637717,
+    "sha256": "ff0acb759c1a00dbceb1dc3b73c1f71e5c3566070cc74f0432ca7d16a67097e7"
+  },
+  {
+    "name": "CUHK Campus v3 - Library.jpg",
+    "version": 3,
+    "asset": "CUHK-Campus-v3-Library.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v3/CUHK-Campus-v3-Library.jpg",
+    "size": 1673191,
+    "sha256": "fadf59fe52aa69616c0e01bf8c6ceaf801d2317a42362cbd305ba3f2b979ba5c"
+  },
+  {
+    "name": "CUHK Campus v3 - Mall.jpg",
+    "version": 3,
+    "asset": "CUHK-Campus-v3-Mall.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v3/CUHK-Campus-v3-Mall.jpg",
+    "size": 1776824,
+    "sha256": "1b89c292d8def6e4189b371eda8321ce1c255fb14c4d837ba6ea1214fba0a919"
+  },
+  {
+    "name": "CUHK Campus v3 - Overview.jpg",
+    "version": 3,
+    "asset": "CUHK-Campus-v3-Overview.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v3/CUHK-Campus-v3-Overview.jpg",
+    "size": 2224077,
+    "sha256": "dca8d9c4d7c5c2f68e9625200b086d5bd341c8e60bf1dc187ccd560bb339bca0"
+  },
+  {
+    "name": "CUHK Campus v3 - Source.zip",
+    "version": 3,
+    "asset": "CUHK-Campus-v3-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v3/CUHK-Campus-v3-Source.zip",
+    "size": 157620203,
+    "sha256": "6074edeb0bf421b8885a45dc9d71480c2af3b535b30e5b9d0357d037ca5990c9"
+  },
+  {
+    "name": "CUHK Campus v3 - United College.jpg",
+    "version": 3,
+    "asset": "CUHK-Campus-v3-United-College.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v3/CUHK-Campus-v3-United-College.jpg",
+    "size": 2004406,
+    "sha256": "b492fab357909ffa34f34b9680e35ea51a95bd9c789933f6dea3cd8108def654"
+  },
+  {
+    "name": "CUHK Campus v3.html",
+    "version": 3,
+    "asset": "CUHK-Campus-v3.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v3/CUHK-Campus-v3.html",
+    "size": 212423491,
+    "sha256": "6ab034d2225c4b84399a4b6acac9ce4c87632c013d3eab00a1ad73960538565c"
+  },
+  {
+    "name": "CUHK Tactical Ops v2 - Source.zip",
+    "version": 2,
+    "asset": "CUHK-Tactical-Ops-v2-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v2/CUHK-Tactical-Ops-v2-Source.zip",
+    "size": 93108,
+    "sha256": "04c2716665c43af479aebc694a2b42d63260db393f454d8f4ae3b0c7ffd1d692"
+  },
+  {
+    "name": "CUHK Tactical Ops v2 - University Mall.jpg",
+    "version": 2,
+    "asset": "CUHK-Tactical-Ops-v2-University-Mall.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v2/CUHK-Tactical-Ops-v2-University-Mall.jpg",
+    "size": 573287,
+    "sha256": "e9a5f7bb48f2204cb9efe8a5fdaf3713d8d25607b1047fb5bb82eeb13554b33e"
+  },
+  {
+    "name": "CUHK Tactical Ops v2.html",
+    "version": 2,
+    "asset": "CUHK-Tactical-Ops-v2.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v2/CUHK-Tactical-Ops-v2.html",
+    "size": 661735,
+    "sha256": "407da82e019f03407237db7ae35e5c674a3a496a5e50037194fd29a006efd449"
+  },
+  {
+    "name": "CUHK Tactical Ops - Gameplay.jpg",
+    "version": 1,
+    "asset": "CUHK-Tactical-Ops-Gameplay.jpg",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v1/CUHK-Tactical-Ops-Gameplay.jpg",
+    "size": 543441,
+    "sha256": "e6c6ce50a9cfe945870f957ff2d1a03aeaabd48914c1c758edbef4e0be357db9"
+  },
+  {
+    "name": "CUHK Tactical Ops - Source.zip",
+    "version": 1,
+    "asset": "CUHK-Tactical-Ops-Source.zip",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v1/CUHK-Tactical-Ops-Source.zip",
+    "size": 62390,
+    "sha256": "10affe93ae7bddd312a247b6a55080e207e2ee09e60d6095e2e5ce073075aa7e"
+  },
+  {
+    "name": "CUHK Tactical Ops.html",
+    "version": 1,
+    "asset": "CUHK-Tactical-Ops.html",
+    "url": "https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v1/CUHK-Tactical-Ops.html",
+    "size": 640935,
+    "sha256": "91abf7ea69a16aa803b69e623e67d81abc9637186682f6ec3f446b6d8e75357f"
+  }
+]

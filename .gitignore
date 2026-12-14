@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+__pycache__/
+outputs/
+*.tmp
+*.wav
+**/readframes
+**/filmcam.html
+**/orthos.html
+GrandTour/*.mp4
+v11/Film/*.mp4
+downloads/
