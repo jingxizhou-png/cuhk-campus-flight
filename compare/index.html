@@ -191,8 +191,8 @@ const sites=[
   ['东面窗列','观察上层窄窗、横向开口与外墙边角。'],
   ['屋顶俯瞰','对照屋顶高差、边沿及侧面的空中连廊。']]],
  ['百万大道','百万大道',[
-  ['向东低飞','沿中轴线望向邵逸夫堂，比较两侧树冠和屋檐。'],
-  ['邵逸夫堂前','观察树冠边缘与建筑立面交叠处的细节。'],
+  ['向东低飞','沿中轴线望向科学馆，比较两侧树冠和屋檐。'],
+  ['邵逸夫堂前','拖动分界线，查看树干下方的空隙、铺地边缘、前庭和外墙题字。'],
   ['向西回望','从步道上方回望图书馆，比较道路和两侧树列。']]]
 ];
 const $=id=>document.getElementById(id), view=$('view'), divider=$('divider');
@@ -293,6 +293,9 @@ async function show(id){
  id=(id+shots.length)%shots.length;
  const request=++serial,shot=shots[id],camera=id+88;
  index=id;
+ if(location.protocol.startsWith('http') && (location.hash || id>0)){
+   try{ history.replaceState(null,'','#'+(id+1)) }catch{}
+ }
  $('jump').value=id;
  for(const chip of $('sections').children)
   chip.setAttribute('aria-current',id>=chip.dataset.start&&id<chip.dataset.end);
@@ -388,7 +391,12 @@ document.addEventListener('keydown',e=>{
 });
 new ResizeObserver(draw).observe(view);
 window.addEventListener('resize',draw);
-show(0);
+function fromLink(){
+ const n=Number(location.hash.slice(1));
+ return Number.isInteger(n)&&n>=1&&n<=shots.length?n-1:0;
+}
+window.addEventListener('hashchange',()=>show(fromLink()));
+show(fromLink());
 </script>
 </body>
 </html>
