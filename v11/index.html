@@ -14,6 +14,7 @@
       :root {
         color-scheme: dark;
         --gold: #ffb536;
+        --cover: url('cover.jpg');
         --ivory: #faf9ed;
         --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
         --cond: 'DIN Condensed', 'Arial Narrow', Impact, Arial, sans-serif;
@@ -560,6 +561,34 @@
         font-size: 15px;
         letter-spacing: 0.15em;
       }
+      #loading {
+        padding: 24px;
+        text-align: center;
+        line-height: 1.7;
+      }
+      #loading.source {
+        background: linear-gradient(#04131bcc, #04131bef), var(--cover) center / cover;
+        overflow: auto;
+        letter-spacing: .04em;
+        user-select: text;
+        -webkit-user-select: text;
+      }
+      #loading.source:before { animation: none }
+      #loading.source strong { font-size: 24px }
+      #loading.source p { max-width: 28em; font-weight: 400; margin: 14px auto }
+      #loading.source label {
+        position: relative;
+        background: var(--gold);
+        color: #071118;
+        padding: 12px 23px;
+        margin-top: 8px;
+        border-radius: 7px;
+      }
+      #loading.source input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer }
+      #loading.source label:focus-within { outline: 3px solid white }
+      #loading.source summary { cursor: pointer; color: #ccdbde }
+      #loading.source a { color: var(--gold) }
+      #loading.source code { overflow-wrap: anywhere }
       #loading:before {
         content: '';
         display: block;
@@ -1705,7 +1734,7 @@
         background:
           linear-gradient(90deg, #041921ee, #051b27ba 32%, transparent 65%),
           linear-gradient(0deg, #0418209c, transparent 24%, transparent 76%, #06171c73),
-          url('cover.jpg') 60% center / cover no-repeat;
+          var(--cover) 60% center / cover no-repeat;
       }
       #menu.menu[data-tour] :is(#wordmark, #map, #controls, .slashes),
       #menu.menu[data-tour]::before,
@@ -1760,6 +1789,14 @@
         color: #e8f0f0;
         margin: 0 0 0.4em;
       }
+      #flightHelp label {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+        cursor: pointer;
+      }
+      #flightHelp input { width: 15px; height: 15px; margin: 0; accent-color: var(--gold) }
       #flightHelp #inspectStart {
         display: inline-flex;
         align-items: center;
@@ -1947,6 +1984,7 @@
               >拖动转向与升降
             </span>
             <span class="keys"><kbd>W S</kbd>调速</span>
+            <label title="显存不足时请关闭，飞行中可按 U 切换"><input id="start4k" type="checkbox">4K 画质</label>
             <button id="inspectStart">校园近景 ↗</button>
           </div>
           <button id="deploy">
@@ -2096,6 +2134,7 @@
     <div id="padGuide" hidden><i id="padDot"></i></div>
     <div id="fpsBox" hidden></div>
     <div id="loading">正在加载校园场景</div>
+    <!-- game entry -->
     <script type="importmap">
       {
         "imports": {
@@ -2104,6 +2143,21 @@
         }
       }
     </script>
-    <script type="module" src="./main.js"></script>
+    <script>
+      const startup = document.getElementById('loading');
+      if (location.protocol === 'file:') {
+        const helper = document.createElement('script');
+        helper.src = './local-source.js';
+        helper.onerror = () => {
+          startup.textContent = '请先完整解压项目，再从 v11 文件夹打开 index.html。';
+        };
+        document.head.appendChild(helper);
+      } else {
+        import('./main.js').catch(error => {
+          console.error(error);
+          startup.textContent = '游戏程序加载失败，请检查网络或本地服务器后刷新。';
+        });
+      }
+    </script>
   </body>
 </html>

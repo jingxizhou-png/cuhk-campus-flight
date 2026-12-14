@@ -861,7 +861,8 @@ export function addCWChu(scene) {
      vec3 dir=normalize(v);
      vec3 n=normalize(cross(dFdx(v),dFdy(v)));
      vec2 uv=vec2(worldCW.x+worldCW.z,worldCW.y);
-     float grain=speck(floor(uv*65.))-.5;
+     float footprint=length(fwidth(uv));
+     float grain=(speck(floor(uv*65.))-.5)*(1.-smoothstep(.008,.025,footprint));
      float broad=speck(floor(uv*3.))-.5;
      diffuseColor.rgb*=1.+.124*grain+.055*broad;
      vec2 cam=worldCW.xz-vec2(155.,-640.);

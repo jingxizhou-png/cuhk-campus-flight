@@ -88,11 +88,18 @@ float lightShade(vec3 pos,float d){
  if(edge>.494||abs(q.z-.5)>.245)return 1.;
  vec2 at=(q.xy+vec2(float(i%3),float(i/3)))/3.;
  vec2 px=1./vec2(textureSize(sunAtlas,0));
+ // Shift the quadratic weights continuously as the receiver crosses a
+ // depth texel. Nine comparisons suffice and never blend raw depths.
+ vec2 f=fract(at/px)-.5;
+ vec2 base=at-f*px;
  float amount=0.;
  for(int j=-1;j<=1;j++)for(int k=-1;k<=1;k++){
-  float dz=q.z-texture2D(sunAtlas,at+px*vec2(float(j),float(k))).r;
-  amount+=smoothstep(.00047,.00113,dz)*(1.-smoothstep(.21,.254,dz));
+  vec2 tap=vec2(float(j),float(k));
+  vec2 dist=abs(tap-f);
+  vec2 weight=mix(.75-dist*dist,.5*(1.5-dist)*(1.5-dist),step(vec2(.5),dist));
+  float dz=q.z-texture2D(sunAtlas,base+px*tap).r;
+  amount+=weight.x*weight.y*smoothstep(.00047,.00113,dz)*(1.-smoothstep(.21,.254,dz));
  }
- return 1.-.023*amount*(1.-smoothstep(.412,.492,edge))*(1.-smoothstep(212.,325.,d));
+ return 1.-.207*amount*(1.-smoothstep(.412,.492,edge))*(1.-smoothstep(212.,325.,d));
 }
 `;

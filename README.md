@@ -8,7 +8,15 @@
 
 ## 第一次飞行
 
-用支持 WebGL 2 的桌面版 Chrome 打开[在线游戏](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/)，选择「环校飞行」并点击「开始飞行」。首次进入三维地图时会加载约 470 MB 数据。也可以下载[离线版](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html)，用浏览器打开 HTML 即可驾驶。
+用支持 WebGL 2 的桌面版 Chrome 打开[在线游戏](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/)，选择「环校飞行」并点击「开始飞行」。首次进入三维地图时会加载约 470 MB 数据。内存或显存紧张时，先取消勾选「4K 画质」，飞行中可按 **U** 切换。
+
+### 离线驾驶
+
+1. 下载[当前版 ZIP](https://github.com/jingxizhou-png/cuhk-campus-flight/archive/refs/heads/main.zip)，将整个压缩包解压到本机。
+2. 用桌面版 Chrome 打开 `v11/index.html`，点击「选择并运行 v11 文件夹」，选中刚解压的 `v11` 目录。仅选择可信的项目目录。游戏会在本机读取代码和地图，无需上传。
+3. 如果拿到的是已打包的 `CUHK-Campus-Offline` 文件夹，保留 `data` 目录，直接打开同级 `index.html` 即可。
+
+[V11 原版单文件](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html)保留在历史发布中。它需要先解析约 606 MB 的内容才能运行游戏代码。已下载原版时，可以用[离线启动器](v11/README.md#模块化工程)直接读取其中的地图和照片。
 
 | 操作 | 按键 |
 | --- | --- |
@@ -40,7 +48,7 @@
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-访问 [本地首页](http://127.0.0.1:8080/) 或 [本地游戏](http://127.0.0.1:8080/v11/)。独立 HTML 已打包游戏全部资源，可直接离线打开。
+访问 [本地首页](http://127.0.0.1:8080/) 或 [本地游戏](http://127.0.0.1:8080/v11/)。本机服务器也可以断网使用。详见[打包方法](v11/README.md#模块化工程)和[离线测试](v11/QA/README.md#离线启动测试)。
 
 ## 批量下载
 

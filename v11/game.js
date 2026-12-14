@@ -295,6 +295,8 @@ export function start(requestMap) {
       localStorage.setItem('cuhk-quality', $('detail').checked ? 'ultra' : 'normal');
     } catch {}
   };
+  $('start4k').checked = !matchMedia('(pointer: coarse)').matches &&
+    (navigator.deviceMemory ?? 8) > 4 && location.hash !== '#smooth';
   setupMenu(
     sound,
     deploy,
@@ -729,7 +731,16 @@ export function start(requestMap) {
       lastCell = cell;
     }
   }
+  // The flight menu has an opaque photographic cover. Avoid uploading the
+  // separate ground scene, shadows and multisample buffers behind it.
+  for (const button of document.querySelectorAll('[data-format]')) {
+    button.addEventListener('click', () => { dirty = true; });
+  }
   function render() {
+    if (mode === 'menu' && league.fly) {
+      dirty = false;
+      return;
+    }
     if (mode === 'menu') {
       let [name, cn, x, y, z, X, Y, Z, fov] = views[index];
       if (index < 4) X *= clamp(camera.aspect / 1.65, 0.35, 1.35);

@@ -41,14 +41,32 @@ void main() {
     return;
   }
   vec3 raw=rgb(uv0);
-  vec2 off = pixel*1.25;
-  vec3 avg = (rgb(uv0+off)+rgb(uv0-off)+rgb(uv0+vec2(off.x,-off.y))+rgb(uv0-vec2(off.x,-off.y)))*.25;
+  // Reuse the four contrast samples to find the local edge tangent. The
+  // flight target has no MSAA at 4K or on touch screens. Sample along a
+  // sloped edge there instead of boosting the staircase with sharpening.
+  vec2 diag = vec2(pixel.x,-pixel.y);
+  float ne = luma(rgb(uv0+pixel)), sw = luma(rgb(uv0-pixel));
+  float se = luma(rgb(uv0+diag)),  nw = luma(rgb(uv0-diag));
   float lum = luma(raw);
-  // Soft local contrast with a bounded slope. Strong roof edges retain
-  // the survey samples instead of taking on a white outline.
-  float delta=lum-luma(avg);
-  float detail = delta*(1.-smoothstep(.036,.154,abs(delta)));
-  vec3 c=raw+detail*.58;
+  float low = min(lum,min(min(ne,sw),min(nw,se)));
+  float high = max(lum,max(max(ne,sw),max(nw,se)));
+  float span = high-low;
+  float delta = lum-(ne+nw+se+sw)*.25;
+  // Preserve local colour and limit overshoot in small lettering and leaves.
+  float detail = clamp(delta*.67,-.026,.026)*(1.-smoothstep(.043,.135,abs(delta)));
+  vec3 c = raw+clamp(detail,low-lum-.003,high-lum+.003);
+  vec2 tangent = vec2(nw+ne-sw-se,nw+sw-ne-se);
+  float strength = max(abs(tangent.x),abs(tangent.y));
+  if(span>max(.065,high*.115) && strength>.055){
+    vec2 stepUV = pixel*tangent/strength;
+    vec3 along = .5*(rgb(uv0+.72*stepUV)+rgb(uv0-.72*stepUV));
+    // Suppress isolated outliers and protect the silhouette against clear
+    // pixels in the colour buffer. The backdrop is rendered separately.
+    float difference = abs(luma(along)-lum);
+    float blend = smoothstep(.055,.23,strength)*(1.-smoothstep(.34,.66,difference/max(span,.01)));
+    if(blend>.01 && max(depthAt(uv0+stepUV),depthAt(uv0-stepUV))<farClip*.998)
+      c = mix(c,along,blend*.63);
+  }
   float green=smoothstep(.012,.088,c.g-c.r*.68-c.b*.32);
   c=mix(vec3(luma(c)),c,1.034);
   c*=vec3(1.026,1.011,.972);
@@ -73,7 +91,7 @@ void main() {
   if(pos.x>416. && pos.x<551. && pos.z>322. && pos.z<454. && abs(pos.y-3.88)<.8 && raw.b>raw.r){
     float water=(1.-smoothstep(.27,.77,abs(pos.y-3.87)))*smoothstep(.012,.055,raw.b-raw.r);
     water*=1.-smoothstep(.31,.50,lum);
-    if(water>.015){
+    if(water>.015 && ray.y < -.001){
       vec3 surf=eye+ray*((3.9-eye.y)/ray.y);
       vec2 p=surf.xz;
       float waves=sin(dot(p,vec2(2.17,4.1))+seconds*2.+sin(p.x*1.75))+
@@ -88,7 +106,12 @@ void main() {
         vec2 coord=vec2(.5)-.5*hit.xy/hit.z/vec2(unproject[0][0],unproject[1][1]);
         if(coord.x<.005||coord.x>.995||coord.y<.005||coord.y>.995)break;
         float dz=-hit.z-depthAt(coord);
-        if(dz>0.&&dz<14.){refl=rgb(coord);break;}
+        if(dz>0.&&dz<14.){
+          vec2 edge=min(coord,1.-coord);
+          float trust=smoothstep(.005,.074,min(edge.x,edge.y))*(1.-smoothstep(6.,14.,dz));
+          refl=mix(refl,rgb(coord),trust);
+          break;
+        }
       }
       float fresnel=.09+.63*pow(1.+dir.y,3.);
       c=mix(c,mix(c*vec3(.91,1.09,1.055)+vec3(0.,.014,.012),refl,fresnel)+.004*waves,water);
@@ -97,7 +120,7 @@ void main() {
   // Blend to the satellite landscape only at the survey boundary and
   // far clip. The near haze scatters light, without replacing buildings
   // or trees with a translucent copy of the mountains behind them.
-  float fog=1.-exp(-max(0.,d-78.)*.00053);
+  float fog=1.-exp(-max(0.,d-102.)*.000465);
   vec3 air=mix(vec3(.644,.742,.837),vec3(.835,.781,.723),warmth);
   c=mix(c,air,fog);
   float sea=(1.-smoothstep(.8,2.4,abs(pos.y)))*(1.-smoothstep(.24,.37,lum));
@@ -183,7 +206,7 @@ export function makeLens() {
     uniforms.seconds.value = seconds;
     uniforms.focus.value = distance;
     uniforms.warmth.value = warmth;
-    uniforms.relief.value = backdrop.draw(renderer, cam, w, h);
+    uniforms.relief.value = backdrop.draw(renderer, cam, w, h, seconds);
     renderer.setRenderTarget(target);
     renderer.render(world, cam);
     renderer.setRenderTarget(null);

@@ -34,28 +34,10 @@ function imageSize(data, start, length) {
 // University's map pin for the University Library as the horizontal origin.
 // Each texture is the original image stored in the LandsD b3dm, including
 // the UV mapping and baked colours of the aerial survey.
-async function binary(progress) {
-  const packs = document.querySelectorAll('script.tilepack');
-  if (!packs.length) return survey(progress);
-  const last = tiles.at(-1),
-    data = new Uint8Array(last[1] + last[2] + last[3]);
-  let n = 0;
-  for (const e of packs) {
-    const p = e.textContent;
-    if (Uint8Array.fromBase64) {
-      const a = Uint8Array.fromBase64(p);
-      data.set(a, n);
-      n += a.length;
-    } else {
-      const a = atob(p);
-      for (let i = 0; i < a.length; i++) data[n++] = a.charCodeAt(i);
-    }
-    e.remove();
-  }
-  return data;
-}
 export async function loadEarth(scene, notify, redraw) {
-  const [raw] = await Promise.all([binary(notify), loadSurfaces(), photosReady()]);
+  const [raw] = await Promise.all([survey(notify), loadSurfaces(), photosReady()]);
+  const last = tiles[tiles.length - 1];
+  if (raw.size !== last[1] + last[2] + last[3]) throw Error('地图与游戏版本不匹配');
   const tour = { value: false };
   const cast = roadShadow10;
   const records = [];
@@ -65,7 +47,8 @@ export async function loadEarth(scene, notify, redraw) {
   scene.add(group);
   async function mesh(r) {
     const [name, off, sz, bytes, count, indices, wide, X, Y, Z, sx, sy, szv] = r;
-    const stream = new Blob([raw.subarray(off, off + sz)])
+    const chunk = new Uint8Array(await raw.slice(off, off + sz + bytes).arrayBuffer());
+    const stream = new Blob([chunk.subarray(0, sz)])
       .stream()
       .pipeThrough(new DecompressionStream('deflate'));
     const data = await new Response(stream).arrayBuffer();
@@ -149,13 +132,16 @@ export async function loadEarth(scene, notify, redraw) {
     #ifdef USE_MAP
     // Recover small edges from the original linearised survey texture. Fade
     // the filter when the pixel footprint spans multiple source samples.
-    if(wall>.025 && distance(cameraPosition,p)<190.){
+    vec2 texels=vMapUv*vec2(textureSize(map,0));
+    vec2 footprint=fwidth(texels);
+    float resolved=1.-smoothstep(.72,2.,max(footprint.x,footprint.y));
+    if(wall*resolved>.025 && distance(cameraPosition,p)<190.){
       vec2 dx=vec2(1./float(textureSize(map,0).x),0.);
       vec2 dy=vec2(0.,1./float(textureSize(map,0).y));
       vec3 neighbours=(texture(map,vMapUv+dx).rgb+texture(map,vMapUv-dx).rgb+
                        texture(map,vMapUv+dy).rgb+texture(map,vMapUv-dy).rgb)*.25;
       vec3 limit=.018+c*.072;
-      c+=clamp(c-neighbours,-limit,limit)*wall*.68*(1.-smoothstep(90.,190.,distance(cameraPosition,p)));
+      c+=clamp(c-neighbours,-limit,limit)*wall*resolved*.68*(1.-smoothstep(90.,190.,distance(cameraPosition,p)));
     }
     #endif
     diffuseColor.rgb=c;
@@ -168,10 +154,11 @@ export async function loadEarth(scene, notify, redraw) {
     obj.visible = false;
     obj.name = name;
     group.add(obj);
-    const [width, height] = imageSize(raw, off + sz, bytes);
+    const [width, height] = imageSize(chunk, sz, bytes);
+    const type = chunk[sz] === 137 ? 'image/png' : 'image/jpeg';
     records.push({
       name,
-      off: off + sz,
+      blob: raw.slice(off + sz, off + sz + bytes, type),
       len: bytes,
       width,
       height,
@@ -202,11 +189,7 @@ export async function loadEarth(scene, notify, redraw) {
     t.loading = true;
     active++;
     try {
-      const bytes = raw.subarray(t.off, t.off + t.len);
-      const png = bytes[0] === 137;
-      // Reuse the encoded bytes across LOD changes. Rebuilding a Blob on each
-      // turn can exhaust the browser's quota before collection runs.
-      const blob = (t.blob ??= new Blob([bytes], { type: png ? 'image/png' : 'image/jpeg' }));
+      const blob = t.blob;
       const opts = { premultiplyAlpha: 'none', colorSpaceConversion: 'none' };
       if (lv < t.width) {
         opts.resizeWidth = lv;
@@ -243,6 +226,12 @@ export async function loadEarth(scene, notify, redraw) {
       tex.colorSpace = T.SRGBColorSpace;
       tex.wrapS = tex.wrapT = T.RepeatWrapping;
       tex.anisotropy = lv >= 512 ? 16 : 6;
+      // Uploaded tiles are immutable. Retain the encoded Blob for LOD
+      // changes, but release the separate RGBA bitmap once the GPU has it.
+      tex.onUpdate = texture => {
+        texture.image.close?.();
+        texture.onUpdate = null;
+      };
       tex.needsUpdate = true;
       const m = t.obj.material;
       if (m.map) {

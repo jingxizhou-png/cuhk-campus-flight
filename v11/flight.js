@@ -115,7 +115,7 @@ export function createTour({ atlas, scene, canvas, leave, mark, showMap, sound, 
   atlas.append(ui);
   const deck = flightDeck(scene, sound);
   let manual = true,
-    high = !matchMedia('(pointer: coarse)').matches,
+    high = $('start4k').checked,
     help = false,
     tipTimer,
     showTip = false;
@@ -351,6 +351,7 @@ export function createTour({ atlas, scene, canvas, leave, mark, showMap, sound, 
     controls();
   }
   function open(resume = false, direct = false) {
+    high = $('start4k').checked;
     showTip = !resume;
     if (resume) {
       on = true;
@@ -428,6 +429,7 @@ export function createTour({ atlas, scene, canvas, leave, mark, showMap, sound, 
   $('tcMode').onclick = mode;
   $('tcQuality').onclick = () => {
     high = !high;
+    $('start4k').checked = high;
     if (details.active) details.refresh();
     quality(high);
     focusTime = 0;
