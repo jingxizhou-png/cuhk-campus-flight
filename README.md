@@ -1,6 +1,6 @@
 # 飞越中大 · CUHK Campus Flight
 
-[**在线体验与观看**](https://jingxizhou-png.github.io/cuhk-campus-flight/)　·　[**开始驾驶**](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/)　·　[**4K 加长版**](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4)　·　[全部 55 个文件](ARCHIVE.md)
+[**在线体验与观看**](https://jingxizhou-png.github.io/cuhk-campus-flight/)　·　[**开始驾驶**](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/fly.html)　·　[**4K 加长版**](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4)　·　[全部 55 个文件](ARCHIVE.md)
 
 [![CU-11 飞越香港中文大学和吐露港](poster.jpg)](https://jingxizhou-png.github.io/cuhk-campus-flight/)
 
@@ -8,7 +8,9 @@
 
 ## 第一次飞行
 
-用支持 WebGL 2 的桌面版 Chrome 打开[在线游戏](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/)，选择「环校飞行」并点击「开始飞行」。首次进入三维地图时会加载约 470 MB 数据。内存或显存紧张时，先取消勾选「4K 画质」，飞行中可按 **U** 切换。
+**iPad 和手机**　用 Safari 或其他现代浏览器打开[轻量驾驶](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/fly.html)，选择出发地点，点「开始飞行」。拖动画面转向和升降，按住右侧 **＋ / −** 调速。轻量版首次下载约 2.8 MB，无需 WebGL。校园由测绘数据简化而来，保留九所书院和三处起降练习。
+
+**桌面高清版**　用支持 WebGL 2 的桌面浏览器打开[完整三维场景](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/index.html?hd=1)，选择「环校飞行」并点击「开始飞行」。地图约 470 MB，包含建筑近景和更多机位。按 **U** 切换画质，加载期间可点「返回轻量驾驶」。
 
 ### 离线驾驶
 
@@ -18,11 +20,13 @@
 
 [V11 原版单文件](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html)保留在历史发布中。它需要先解析约 606 MB 的内容才能运行游戏代码。已下载原版时，可以用[离线启动器](v11/README.md#模块化工程)直接读取其中的地图和照片。
 
+### 键盘驾驶
+
 | 操作 | 按键 |
 | --- | --- |
 | 升降、转向 | **↑ ↓**、**← →** |
 | 加速、减速 | **W**、**S** |
-| 切换视角、查看帮助 | **C**、**/** |
+| 切换视角、查看帮助 | **C**、**/**（高清版） |
 | 公路进场 | **L**，也可以从「地点」选择百万大道步行区 |
 
 按住 **↓** 持续下降，触地后按 **S** 制动。起飞时持续按住 **W + ↑** 加速并抬轮。详见[驾驶指南](v11/README.md)。场景和飞行参数仅用于游戏。

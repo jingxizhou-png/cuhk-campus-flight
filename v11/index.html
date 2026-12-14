@@ -573,6 +573,12 @@
         user-select: text;
         -webkit-user-select: text;
       }
+      #lightReturn {
+        position: fixed; z-index: 8; top: max(24px,env(safe-area-inset-top));
+        right: 24px; background: #14313d; border-radius: 10px; padding: 14px;
+      }
+      #loading[hidden] + #lightReturn { display: none }
+      #lightReturn, #flightHelp a { color: var(--gold); font-size: 14px }
       #loading.source:before { animation: none }
       #loading.source strong { font-size: 24px }
       #loading.source p { max-width: 28em; font-weight: 400; margin: 14px auto }
@@ -1986,6 +1992,7 @@
             <span class="keys"><kbd>W S</kbd>调速</span>
             <label title="显存不足时请关闭，飞行中可按 U 切换"><input id="start4k" type="checkbox">4K 画质</label>
             <button id="inspectStart">校园近景 ↗</button>
+            <a hidden id="lightMenu" href="./fly.html">轻量版</a>
           </div>
           <button id="deploy">
             <span id="action">Deploy</span
@@ -2134,6 +2141,7 @@
     <div id="padGuide" hidden><i id="padDot"></i></div>
     <div id="fpsBox" hidden></div>
     <div id="loading">正在加载校园场景</div>
+    <a id="lightReturn" href="./fly.html" hidden>返回轻量驾驶</a>
     <!-- game entry -->
     <script type="importmap">
       {
@@ -2152,7 +2160,11 @@
           startup.textContent = '请先完整解压项目，再从 v11 文件夹打开 index.html。';
         };
         document.head.appendChild(helper);
+      } else if (new URLSearchParams(location.search).get('hd') !== '1' && location.hash !== '#smooth') {
+        location.replace('./fly.html');
       } else {
+        document.getElementById('lightReturn').hidden = false;
+        document.getElementById('lightMenu').hidden = false;
         import('./main.js').catch(error => {
           console.error(error);
           startup.textContent = '游戏程序加载失败，请检查网络或本地服务器后刷新。';
