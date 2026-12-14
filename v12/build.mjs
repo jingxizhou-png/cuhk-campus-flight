@@ -39,7 +39,7 @@ for (const m of JSON.parse(read('mats/sources.json', 'utf8'))) {
 for(const name of readdirSync('photos').filter(x=>x.endsWith('.jpg')).sort()){
   append(out, '<script type="application/octet-stream" id="photo-'+name+'">'+read('photos/'+name).toString('base64')+'</script>\n');
 }
-const bytes = Buffer.concat(JSON.parse(read('map/manifest.json', 'utf8')).map(p => read('map/' + p.name)));
+const bytes = Buffer.concat(JSON.parse(read('../v11/map/manifest.json', 'utf8')).map(p => read('../v11/map/' + p.name)));
 for (let off = 0; off < bytes.length; off += 1048576)
   append(
     out,

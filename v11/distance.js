@@ -26,7 +26,7 @@ export function horizon() {
     cam = new T.PerspectiveCamera(40, 1, 12, 15900);
   const m = new T.ShaderMaterial({
     side: T.DoubleSide,
-    uniforms: { sat: { value: photo } },
+    uniforms: { sat: { value: photo }, seconds: { value: 0 } },
     vertexShader: `
       varying float light;
       varying vec3 at;
@@ -39,6 +39,7 @@ export function horizon() {
       varying float light;
       varying vec3 at;
       uniform sampler2D sat;
+      uniform float seconds;
       float hash(vec2 p){
         vec3 p3=fract(vec3(p.xyx)*.1031);
         p3+=dot(p3,p3.yzx+33.33);
@@ -58,11 +59,29 @@ export function horizon() {
         float lum=dot(albedo,vec3(.2126,.7152,.0722));
         float wet=(1.-smoothstep(.5,9.,at.y))*(1.-smoothstep(.15,.31,lum));
         vec2 q=at.xz+.17*at.y;
-        float canopy=.045*grain(q*.082)+.055*grain(q*.23);
+        // Attenuate detail smaller than a pixel to keep mountain forests
+        // and ripples stable during banks, especially at the horizon.
+        vec2 footprint=fwidth(q);
+        float mpp=max(footprint.x,footprint.y);
+        float canopy=.038*grain(q*.035)*(1.-smoothstep(13.,30.,mpp))+
+                     .055*grain(q*.082)*(1.-smoothstep(5.,15.,mpp))+
+                     .055*grain(q*.23)*(1.-smoothstep(1.6,5.,mpp));
         vec3 land=mix(vec3(lum),albedo,.7)*vec3(.94,1.07,1.09);
         land=land*(.76+.23*light)+vec3(.045,.06,.061)+canopy*1.7*(1.-smoothstep(2500.,7000.,d));
-        land=min(land,vec3(.53,.54,.55)) + .065*grain(q*.33); vec3 sea=albedo*.16+vec3(.151,.289,.375);
-        sea+=.048*grain(q*.003)+.019*grain(q*vec2(.047,.41));
+        land=min(land,vec3(.53,.54,.55))+.055*grain(q*.33)*(1.-smoothstep(1.,3.,mpp));
+        vec3 sea=albedo*.16+vec3(.103,.265,.331);
+        if(wet>.001){
+          vec3 view=normalize(cameraPosition-at);
+          float grazing=pow(1.-clamp(view.y,0.,1.),4.);
+          vec2 wind=q+seconds*vec2(.68,-.38);
+          float swell=grain(wind*vec2(.022,.095))*(1.-smoothstep(5.,12.,mpp));
+          float chop=grain((wind+vec2(0.,seconds*.66))*vec2(.047,.41))*(1.-smoothstep(1.,3.,mpp));
+          float streaks=grain(wind*vec2(.006,.032))*(1.-smoothstep(17.,40.,mpp));
+          sea+=.045*grain(q*.003)+.041*streaks+.046*swell+.052*chop;
+          sea=mix(sea,vec3(.64,.79,.88),(.28+.12*swell)*grazing);
+          float glint=dot(view.xz,vec2(-.844,-.537));
+          sea+=vec3(1.,.89,.68)*.19*smoothstep(.80,.995,glint)*smoothstep(.06,.37,swell+.65*chop);
+        }
         vec3 c=mix(land,sea,wet);
         float fog=.18+.82*(1.-exp(-.00021*d));
         float haze=max(fog,.93*smoothstep(5800.,10700.,d));
@@ -106,8 +125,10 @@ export function horizon() {
     buf?.dispose();
     buf = null;
   }
-  function draw(renderer, source, w, h) {
-    const scale = Math.min(1, 2048 / w, 1280 / h);
+  function draw(renderer, source, w, h, seconds = 0) {
+    m.uniforms.seconds.value = seconds;
+    const full = !matchMedia('(pointer: coarse)').matches && w * h > 3100000;
+    const scale = full ? Math.min(1, 3072 / w, 1728 / h) : Math.min(1, 2048 / w, 1280 / h);
     w = Math.max(1, Math.floor(w * scale));
     h = Math.max(1, Math.floor(h * scale));
     if (!buf || w !== buf.width || h !== buf.height) {

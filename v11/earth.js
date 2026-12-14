@@ -1,3 +1,5 @@
+import {streaming} from './hd-files.js';
+import {streamEarth} from './hd-earth.js';
 import {survey} from './stream.js';
 import {engineeringClip11} from './engineering11.js';
 import {medClip11} from './med11.js';
@@ -30,45 +32,8 @@ function imageSize(data, start, length) {
   return [1024, 1024];
 }
 
-// The local coordinate system is east/up/south, in metres with the
-// University's map pin for the University Library as the horizontal origin.
-// Each texture is the original image stored in the LandsD b3dm, including
-// the UV mapping and baked colours of the aerial survey.
-async function binary(progress) {
-  const packs = document.querySelectorAll('script.tilepack');
-  if (!packs.length) return survey(progress);
-  const last = tiles.at(-1),
-    data = new Uint8Array(last[1] + last[2] + last[3]);
-  let n = 0;
-  for (const e of packs) {
-    const p = e.textContent;
-    if (Uint8Array.fromBase64) {
-      const a = Uint8Array.fromBase64(p);
-      data.set(a, n);
-      n += a.length;
-    } else {
-      const a = atob(p);
-      for (let i = 0; i < a.length; i++) data[n++] = a.charCodeAt(i);
-    }
-    e.remove();
-  }
-  return data;
-}
-export async function loadEarth(scene, notify, redraw) {
-  const [raw] = await Promise.all([binary(notify), loadSurfaces(), photosReady()]);
-  const tour = { value: false };
-  const cast = roadShadow10;
-  const records = [];
-  let progress = 0;
-  const group = new T.Group();
-  group.userData.surveyBase = true;
-  scene.add(group);
-  async function mesh(r) {
-    const [name, off, sz, bytes, count, indices, wide, X, Y, Z, sx, sy, szv] = r;
-    const stream = new Blob([raw.subarray(off, off + sz)])
-      .stream()
-      .pipeThrough(new DecompressionStream('deflate'));
-    const data = await new Response(stream).arrayBuffer();
+function tileGeometry(data, r) {
+    const [,,,,count,indices,wide,X,Y,Z,sx,sy,szv]=r;
     const point = new Uint16Array(data, 0, count * 3);
     const pos = new Float32Array(point.length);
     for (let i = 0; i < point.length; i += 3) {
@@ -89,9 +54,15 @@ export async function loadEarth(scene, notify, redraw) {
     g.setIndex(new T.BufferAttribute(idx, 1));
     g.computeBoundingSphere();
     g.computeBoundingBox();
+    return g;
+}
+
+function tileMaterial(tour, cast, distant = false) {
     const mat = new T.MeshBasicMaterial({ side: T.DoubleSide, toneMapped: false });
+    mat.vertexColors = !!distant;
     mat.onBeforeCompile = (shader) => {
       Object.assign(shader.uniforms, stoneMaps);
+      if (distant) shader.uniforms.hdOverview = { value: distant };
       shader.uniforms.scenic = tour;
       shader.uniforms.flyShadow = cast;
       shader.vertexShader =
@@ -102,6 +73,7 @@ export async function loadEarth(scene, notify, redraw) {
         );
 
       shader.fragmentShader =
+        (distant ? 'uniform sampler2D hdOverview;\n' : '') +
         detail9 +
         'varying vec3 surveyPosition; uniform bool scenic; uniform vec4 flyShadow;\n' +
         shader.fragmentShader.replace(
@@ -125,7 +97,20 @@ export async function loadEarth(scene, notify, redraw) {
     if(p.y>5.64 && p.y<11.65 && distance(p.xz,vec2(453.96,381.55))<3.68) discard;
     if(abs(p.x - (450.76 + .207 * (p.z-361.14))) < 1.16 && abs(p.z - 361.14) < 5.15 && p.y<5.2) discard;
     if(abs(p.x-47.67)<1.78 && abs(p.z-1.23)<3.78 && p.y>100.83 && p.y<105.5) discard;
-    #include <map_fragment>
+    #ifdef USE_COLOR
+      // Preserve fine roof and canopy detail between distant vertices.
+      vec3 albedo=sRGBTransferEOTF(vec4(vColor,1.)).rgb;
+      vec2 siteUV=(p.xz+vec2(800.,1024.))/2048.;
+      vec3 overhead=texture2D(hdOverview,siteUV).rgb;
+      vec3 normalLOD=normalize(cross(dFdx(p),dFdy(p)));
+      float roof=smoothstep(.23,.83,abs(normalLOD.y));
+      float same=1.-smoothstep(.18,.73,length(albedo-overhead));
+      if (dot(overhead,overhead)>.0002)
+        albedo=mix(albedo,overhead,(.24+.59*roof)*(.48+.52*same));
+      diffuseColor.rgb=albedo;
+    #else
+      #include <map_fragment>
+    #endif
     // Project the glider silhouette onto the actual survey surface along
     // the same direction as its sunlight, softening it with height.
     if(scenic && flyShadow.y>p.y){
@@ -149,13 +134,16 @@ export async function loadEarth(scene, notify, redraw) {
     #ifdef USE_MAP
     // Recover small edges from the original linearised survey texture. Fade
     // the filter when the pixel footprint spans multiple source samples.
-    if(wall>.025 && distance(cameraPosition,p)<190.){
+    vec2 texels=vMapUv*vec2(textureSize(map,0));
+    vec2 footprint=fwidth(texels);
+    float resolved=1.-smoothstep(.72,2.,max(footprint.x,footprint.y));
+    if(wall*resolved>.025 && distance(cameraPosition,p)<190.){
       vec2 dx=vec2(1./float(textureSize(map,0).x),0.);
       vec2 dy=vec2(0.,1./float(textureSize(map,0).y));
       vec3 neighbours=(texture(map,vMapUv+dx).rgb+texture(map,vMapUv-dx).rgb+
                        texture(map,vMapUv+dy).rgb+texture(map,vMapUv-dy).rgb)*.25;
       vec3 limit=.018+c*.072;
-      c+=clamp(c-neighbours,-limit,limit)*wall*.68*(1.-smoothstep(90.,190.,distance(cameraPosition,p)));
+      c+=clamp(c-neighbours,-limit,limit)*wall*resolved*.68*(1.-smoothstep(90.,190.,distance(cameraPosition,p)));
     }
     #endif
     diffuseColor.rgb=c;
@@ -163,15 +151,47 @@ export async function loadEarth(scene, notify, redraw) {
     if (!scenic) diffuseColor.rgb=clamp(c*1.046-vec3(.012,.014,.017),0.,1.);
    `,
         );
+      if (distant) shader.fragmentShader = shader.fragmentShader.replace('#include <color_fragment>','');
     };
+    return mat;
+}
+
+// The local coordinate system is east/up/south, in metres with the
+// University's map pin for the University Library as the horizontal origin.
+// Each texture is the original image stored in the LandsD b3dm, including
+// the UV mapping and baked colours of the aerial survey.
+export async function loadEarth(scene, notify, redraw) {
+  if (streaming) return streamEarth(scene, notify, redraw, {
+    tileGeometry, tileMaterial, imageSize, loadSurfaces, photosReady, cast: roadShadow10,
+  });
+  const [raw] = await Promise.all([survey(notify), loadSurfaces(), photosReady()]);
+  const last = tiles[tiles.length - 1];
+  if (raw.size !== last[1] + last[2] + last[3]) throw Error('地图与游戏版本不匹配');
+  const tour = { value: false };
+  const cast = roadShadow10;
+  const records = [];
+  let progress = 0;
+  const group = new T.Group();
+  group.userData.surveyBase = true;
+  scene.add(group);
+  async function mesh(r) {
+    const [name, off, sz, bytes] = r;
+    const chunk = new Uint8Array(await raw.slice(off, off + sz + bytes).arrayBuffer());
+    const stream = new Blob([chunk.subarray(0, sz)])
+      .stream()
+      .pipeThrough(new DecompressionStream('deflate'));
+    const data = await new Response(stream).arrayBuffer();
+    const g = tileGeometry(data, r);
+    const mat = tileMaterial(tour, cast);
     const obj = new T.Mesh(g, mat);
     obj.visible = false;
     obj.name = name;
     group.add(obj);
-    const [width, height] = imageSize(raw, off + sz, bytes);
+    const [width, height] = imageSize(chunk, sz, bytes);
+    const type = chunk[sz] === 137 ? 'image/png' : 'image/jpeg';
     records.push({
       name,
-      off: off + sz,
+      blob: raw.slice(off + sz, off + sz + bytes, type),
       len: bytes,
       width,
       height,
@@ -202,11 +222,7 @@ export async function loadEarth(scene, notify, redraw) {
     t.loading = true;
     active++;
     try {
-      const bytes = raw.subarray(t.off, t.off + t.len);
-      const png = bytes[0] === 137;
-      // Reuse the encoded bytes across LOD changes. Rebuilding a Blob on each
-      // turn can exhaust the browser's quota before collection runs.
-      const blob = (t.blob ??= new Blob([bytes], { type: png ? 'image/png' : 'image/jpeg' }));
+      const blob = t.blob;
       const opts = { premultiplyAlpha: 'none', colorSpaceConversion: 'none' };
       if (lv < t.width) {
         opts.resizeWidth = lv;
@@ -243,6 +259,12 @@ export async function loadEarth(scene, notify, redraw) {
       tex.colorSpace = T.SRGBColorSpace;
       tex.wrapS = tex.wrapT = T.RepeatWrapping;
       tex.anisotropy = lv >= 512 ? 16 : 6;
+      // Uploaded tiles are immutable. Retain the encoded Blob for LOD
+      // changes, but release the separate RGBA bitmap once the GPU has it.
+      tex.onUpdate = texture => {
+        texture.image.close?.();
+        texture.onUpdate = null;
+      };
       tex.needsUpdate = true;
       const m = t.obj.material;
       if (m.map) {

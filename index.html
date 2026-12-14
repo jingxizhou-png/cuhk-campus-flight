@@ -188,10 +188,10 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
   </figure>
   <div class="begin">
    <div class="actions">
-    <a class="launch" href="./v11/">在线驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    <a class="guide" href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/README.md">驾驶指南<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="launch" href="./v11/hd.html">4K 驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="guide" href="./v11/fly.html">轻量驾驶<svg aria-hidden="true"><use href="#arrow"/></svg></a>
    </div>
-   <p>首次加载约 470 MB，推荐桌面版 Chrome（WebGL 2）。</p>
+   <p id="launchNote">原版支持 iPad 触控，按视野载入实景。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/v11/README.md">驾驶指南 ↗</a></p>
   </div>
  </div>
  <section aria-labelledby="files">
@@ -200,9 +200,9 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
    <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/blob/main/ARCHIVE.md">全部版本<svg aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
   <div class="downloads">
-   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html">
+   <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/archive/refs/heads/main.zip">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12c2 0 2.5 2 3 5l1 6c.3 2.5-2.3 3.8-3.9 1.9L15 15H9l-3.1 3.9C4.3 20.8 1.7 19.5 2 17l1-6c.5-3 1-5 3-5Z"/><path d="M6 10.5h4M8 8.5v4M17.5 9h.1M15.5 12h.1" stroke-width="1.8"/></svg>
-    <div><strong>离线游戏</strong><small>HTML · 593 MiB</small></div>
+    <div><strong>离线游戏</strong><small>当前版 ZIP · 含源码和地图</small></div>
     <svg aria-hidden="true"><use href="#down"/></svg>
    </a>
    <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Grand-Tour.mp4">
@@ -216,7 +216,7 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
     <svg aria-hidden="true"><use href="#down"/></svg>
    </a>
   </div>
-  <p class="hint">离线版下载后用浏览器打开，选择「环校飞行」进入驾驶。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/tag/v11">查看分镜播放器与逐帧报告</a></p>
+  <p class="hint">完整解压 ZIP，用桌面版 Chrome 打开 v11/index.html，选择刚解压的 v11 文件夹。<a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html">V11 原版单文件（622 MB）</a> · <a href="https://github.com/jingxizhou-png/cuhk-campus-flight/releases/tag/v11">分镜播放器与逐帧报告</a></p>
  </section>
 </main>
 <footer>
@@ -224,6 +224,12 @@ footer span{font:11px var(--mono);letter-spacing:.1em;white-space:nowrap}
  <span>CUHK CAMPUS FLIGHT &nbsp;/&nbsp; V11</span>
 </footer>
 <script>
+if(location.protocol==='file:'){
+ document.querySelector('.launch').href='./v11/index.html';
+ document.querySelector('.guide').style.display='none';
+ document.querySelector('.launch').firstChild.textContent='离线驾驶';
+ document.getElementById('launchNote').textContent='请先完整解压，选择本机的 v11 文件夹。';
+}
 const video=document.getElementById('tour'), start=document.getElementById('start');
 const steps=[...document.querySelectorAll('.step')];
 const share=document.getElementById('share'), label=share.querySelector('span');

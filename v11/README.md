@@ -1,12 +1,30 @@
 # 香港中文大学三维校园 · CUHK Campus v11
 
-用支持 WebGL 2 的桌面版 Chrome 打开独立版 `CUHK Campus v11.html`，选择「环校飞行」，点击「开始飞行」。首次进入时需要解码本地测绘数据，建议开启硬件加速。地图、模型和纹理随文件提供，可离线驾驶。使用源码时请按文末的[模块化工程](#模块化工程)说明启动本地服务器。
+## 原版 4K 驾驶
+
+在 iPad Safari 或桌面浏览器中打开[原版 4K 驾驶](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/hd.html)。保持「4K 画质」勾选，点击「开始飞行」，或直接进入「校园近景」。此入口需要 WebGL 2、导入映射和 DecompressionStream。
+
+此页直接进入原版飞行场景，只创建一个三维画布。首批地形、地面高度和建筑材质共约 18.4 MB，另需下载程序、植被、底图和当前视野内的细节。远处使用简化三维网格，近处按字节范围从原始测绘文件读取模型和纹理。底部细线表示仍在补图。网络中断时可继续飞行，等网络恢复后点击图块提示重试。用支持 HTTP Range 的静态服务器可避免整块下载。
+
+如果设备在启动时自动重载，可取消勾选 4K 或打开[流畅画质](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/hd.html#smooth)，同一三维场景仍会加载近处原始测绘图块。飞行中点画质按钮或按 **U** 切换。实际绘制尺寸受屏幕比例、显卡和像素预算限制。
+
+## 轻量驾驶
+
+[iPad / 手机 / 桌面在线驾驶](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/fly.html)首次加载约 2.8 MB。地图就绪后，点「开始飞行」。用手指在画面上左右拖动转向，上下拖动升降。按住右侧 **＋ / −** 调速，点左上角可换地点。切到后台会自动暂停。使用键盘时，方向键、**W / S**、**C** 和 **L** 可用，空格暂停或继续。
+
+轻量版用 Canvas 2D 绘制从校园测绘图块提取的地表高度和颜色，沿用高清版的飞行模型和三段起降道路。楼面与树冠经过简化，建筑近景、巡航和录像功能请使用高清版。
+
+## 全量桌面版与离线版
+
+用支持 WebGL 2 的桌面版 Chrome 打开[高清版](https://jingxizhou-png.github.io/cuhk-campus-flight/v11/index.html?hd=1&full=1)，选择「环校飞行」，点击「开始飞行」。首次进入时需要解码本地测绘数据，建议开启硬件加速。桌面浏览器一般默认开启「4K 画质」。触屏设备或浏览器报告内存不超过 4 GB 时，默认使用流畅模式。可在主菜单修改或在飞行中按 **U** 切换。实际分辨率受屏幕比例、显卡和窗口尺寸影响。
+
+- **已打包的离线文件夹**　完整解压，打开 `CUHK-Campus-Offline/index.html`，保留旁边的 `data` 目录。若出现缺失文件名，请重新解压整个包。
+- **仓库源码**　打开 `v11/index.html`，选择对应的 `v11` 文件夹。浏览器通常限制本地网页直接读取模块和地图。选择目录后游戏会执行其中的程序，仅选择自己信任的项目目录。也可用[本机服务器](#模块化工程)。
+- **已有 V11 原版单文件**　用下面的启动器打开后，选择完整的 `CUHK-Campus-v11.html`。启动器仅从原版读取地图和照片。若文件大小不符，请核对下载是否完整。
 
 初次驾驶可按 **L** 练习公路起降，按 **C** 切换镜头。想先看建筑，可以从菜单直接进入「校园近景」，从第 **69** 号机位开始浏览 V11 新增的 20 个角度。
 
-仓库版使用 `../v12/map/manifest.json` 和 24 个分块保存原始 `atlas.bin`，按字节拼接后与发布的源码包一致。在线运行时会显示地图加载量。下载完整 [V11 源码包](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Source.zip) 即可使用单一数据文件的原始工程。
-
-目前请从[新版入口](../v12/)浏览本轮更新。
+仓库版使用 `map/manifest.json` 和 24 个分块保存原始 `atlas.bin`，按字节拼接后与发布的源码包一致。在线运行时会显示地图加载量。下载完整 [V11 源码包](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11-Source.zip) 即可使用单一数据文件的原始工程。
 
 ## 第一次练习起降
 
@@ -43,7 +61,7 @@
 
 飞行中按 V 进入近景，再按 V 返回原来的位置和暂停状态。点「附近驾驶」会从附近的预设起点开始驾驶。
 
-桌面默认开启 **4K**，触屏默认使用「流畅」。按 U 或点画质按钮切换。把鼠标停在按钮上可查看渲染尺寸。在支持的显卡上，16∶9 横屏的飞行及近景以 3840 × 2160 像素渲染，16∶10 为 3840 × 2400。其他比例会保持视野，受渲染目标最大边长 6144 像素、总量约 1049 万像素和硬件上限约束。最终在窗口中能看到的细节还受屏幕分辨率和显示缩放限制。画质按钮不改变实景地图浏览和地面模式的渲染设置。
+按视野加载的入口默认开启 **4K**。全量版在桌面默认开启 **4K**，触屏默认使用「流畅」。按 U 或点画质按钮切换。把鼠标停在按钮上可查看渲染尺寸。在支持的显卡上，16∶9 横屏的飞行及近景以 3840 × 2160 像素渲染，16∶10 为 3840 × 2400。其他比例会保持视野，受渲染目标最大边长 6144 像素、总量约 1049 万像素和硬件上限约束。最终在窗口中能看到的细节还受屏幕分辨率和显示缩放限制。画质按钮不改变实景地图浏览和地面模式的渲染设置。
 
 | 操作 | 校园近景 |
 | --- | --- |
@@ -156,15 +174,34 @@
 
 「操作设置」中的自适应画质会依据近期帧率调整地面画面的渲染分辨率。可单独打开帧率显示，或关闭增强光影以减轻图形处理负荷。画质变化不影响计分和移动输入。
 
+## 重建按视野加载的数据
+
+线上所需的预生成文件已随仓库提交。更新原始测绘分块、照片或模型后，可在仓库根目录用 Node.js 24 重新生成并检查。原始分块仍用于近处精细模型，请保留整个 `v11/map` 目录。
+
+```sh
+npm install --no-save --package-lock=false sharp@0.34.5 meshoptimizer@0.24.0
+node v11/bake-hd.mjs
+node v11/hd-materials.mjs
+node --test v11/QA/hd.test.mjs
+```
+
 ## 模块化工程
 
-解压后在含 index.html 的目录执行以下命令，再打开 [本地页面](http://127.0.0.1:8080/)。Three.js r170 和实景数据均已包含。
+轻量版的静态资源已包含在仓库内。如需从原始测绘数据重新生成，在仓库根目录运行 `npm install --no-save --package-lock=false sharp@0.34.5` 和 `node v11/bake-quick.mjs`。
+
+解压后在含 index.html 的 v11 目录执行以下命令，再打开[本地轻量版](http://127.0.0.1:8080/fly.html)或[本地高清版](http://127.0.0.1:8080/index.html?hd=1&full=1)。Three.js r170 和实景数据均已包含。
 
 ```sh
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-已安装 Node.js 和 esbuild 时，可在同一目录运行 `node build.mjs` 重新生成离线单文件。脚本从系统 PATH 或环境变量 ESBUILD 查找 esbuild 程序。
+用 Node.js 22 或更新版本在 `v11` 目录运行下列任一命令。脚本从系统 PATH 或环境变量 ESBUILD 查找 esbuild 程序。每个命令末尾可以另加输出目录或文件名。
+
+| 命令 | 产物 |
+| --- | --- |
+| `node build.mjs --folder` | 推荐。生成 `CUHK-Campus-Offline/`，启动页与地图分开，进入三维场景时才加载地图。分发时保留整个目录。 |
+| `node build.mjs --reader` | 生成 `CUHK-Flight-Launcher.html`，与 [GitHub 原版 V11](https://github.com/jingxizhou-png/cuhk-campus-flight/releases/download/v11/CUHK-Campus-v11.html)（622,267,936 字节）配合使用。 |
+| `node build.mjs` | 生成 `CUHK Campus v11.html`，逐块解码，更新解包进度。文件仍较大，内存紧张时优先用离线文件夹。 |
 
 | 文件 | 用途 |
 | --- | --- |
@@ -200,3 +237,12 @@ python3 -m http.server 8080 --bind 127.0.0.1
 | bots.js、models.js、audio.js、fx.js | 对战角色及视听效果 |
 
 数据来源和局限详见 [REFERENCES.md](REFERENCES.md)。Three.js 采用 MIT 许可证，详见 THREE-LICENSE。
+
+### 轻量版回归测试
+
+在仓库根目录用 Node.js 24 执行以下命令。测试会解码实际地图，在模拟的横竖屏窗口检查启动下载量、双指转向和油门、暂停、切换视角、三处起降与资源加载失败。测试环境为 jsdom 和软件画布，仍需在真机上检查 Safari 的排版和性能。
+
+```sh
+npm install --no-save --package-lock=false jsdom@31.3.0 @napi-rs/canvas@1.2.1
+node v11/QA/quick-ui.mjs
+```

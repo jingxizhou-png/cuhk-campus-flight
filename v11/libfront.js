@@ -1,5 +1,6 @@
 import { paper9, stoneMaps, detail9 } from './skin9.js';
 import * as T from 'three';
+import { streaming } from './hd-files.js';
 // Lands Department, HKSAR. Plan section cut at y=113 through 22 folded bays.
 // Splayed window arrangement, material and curtain wall from the CUHK photo
 // https://www.cpr.cuhk.edu.hk/wp-content/uploads/resource/videoandphoto/photo-03.jpg
@@ -411,10 +412,11 @@ export function addLibraryFront(scene) {
     }
   // The bilingual lettering is in the survey texture to the right of the door.
   const canvas = document.createElement('canvas');
-  canvas.width = 4096;
-  canvas.height = 1280;
+  const signScale = streaming ? 2 : 4;
+  canvas.width = 1024 * signScale;
+  canvas.height = 320 * signScale;
   const ctx = canvas.getContext('2d');
-  ctx.scale(4, 4);
+  ctx.scale(signScale, signScale);
   ctx.textAlign = 'center';
   ctx.fillStyle = '#27232d';
   ctx.shadowColor = '#201c2580';

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hans" data-hd-flight>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10212b">
+<link rel="icon" href="data:,">
+<title>飞越中大 · 原版 4K 驾驶</title>
+<style>
+:root{color-scheme:dark;--gold:#ffd78c;--ink:#0c202b;--ivory:#faf9ed;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--edge:clamp(24px,6vw,105px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;font:15px Arial,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--ink);color:#fff;user-select:none;-webkit-user-select:none}
+button,input,select{font:inherit;color:inherit;border:none;cursor:pointer;touch-action:manipulation}
+button{background:none;display:inline-flex;justify-content:center;align-items:center;margin:0;padding:0}
+svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;flex-shrink:0}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+canvas{display:block}
+#lobby{position:fixed;inset:0;overflow:auto;background:linear-gradient(90deg,#04131df5,#071824ab 36%,#0b1e2a16 80%),linear-gradient(0deg,#061822e0,transparent 29%,transparent 78%,#07192466),url(cover.jpg) center/cover;display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:max(26px,env(safe-area-inset-top)) max(var(--edge),env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(var(--edge),env(safe-area-inset-left))}
+#lobby header,#lobby footer,#lobby .row,.brand{display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{font:600 15px var(--mono);letter-spacing:.12em;gap:11px}
+.brand svg{width:36px;height:32px;stroke:none;fill:var(--gold)}
+#lobby a{color:inherit;text-decoration:none}
+#lobby header a,#lobby .row button{border-radius:10px;border:1px solid #ffffff56;background:#0b202ac7;padding:13px 17px}
+#lobby section{max-width:440px}
+#lobby small{font:600 12px var(--mono);letter-spacing:.16em;color:var(--gold)}
+h1{font:700 clamp(50px,6.2vw,90px)/1.22 "Songti SC",STSong,"Noto Serif CJK SC",serif;margin:14px 0;letter-spacing:.045em}
+#lobby p{line-height:1.75;margin:0 0 26px}
+#lobby .row{justify-content:flex-start;gap:10px;margin-top:18px;flex-wrap:wrap}
+#lobby .row button{font-size:16px;min-height:55px;padding:0 24px}
+#lobby #deploy{background:var(--gold);color:#102431;font-weight:700;gap:24px;min-width:180px}
+#lobby #deploy svg{width:21px;height:21px}
+#lobby button:disabled{opacity:.67;cursor:wait}
+#lobby label{display:inline-flex;align-items:center;gap:9px;min-height:40px;cursor:pointer}
+#start4k{width:20px;height:20px;margin:0;accent-color:var(--gold)}
+#qualityHint{font-size:13px;opacity:.88}
+#lobby #status{margin:14px 0 0;color:#f7f8f9;font-size:14px}
+#recovery{margin-top:12px;line-height:1.65}
+#recovery a{display:inline-block;padding:9px 0;color:var(--gold);text-decoration:underline;margin-right:20px}
+#lobby footer{font-size:12px;color:#ffffffcf;line-height:1.6;flex-wrap:wrap}
+#lobby footer a{text-decoration:underline;text-underline-offset:3px}
+#atlas #waitMap a{color:var(--gold)}
+#atlas #hdStream{min-height:0;pointer-events:none;position:absolute;bottom:0;left:0;height:3px;background:#ffcf78;z-index:8}
+#atlas #hdStream.fault{left:50%;transform:translateX(-50%);height:auto;margin-bottom:5px;border-radius:6px;background:#102431ed;padding:7px 14px;color:#ffe0a4;font-size:12px;white-space:nowrap;pointer-events:auto}
+@media(max-aspect-ratio:1/1){#lobby{background:linear-gradient(0deg,#03151dfc 5%,#041b27c2 41%,#08243729 79%,#04141ecc),url(cover.jpg) 60% center/cover}#lobby section{margin-top:auto}}
+@media(max-width:520px){.brand span{display:none}#lobby .row button{padding:0 16px}#lobby #deploy{min-width:145px;gap:14px}#lobby footer{font-size:11px;gap:8px}#qualityHint{font-size:12px}}
+@media(max-height:565px){#lobby{padding-top:10px;padding-bottom:12px;gap:8px}#lobby h1{font-size:42px;margin:4px 0}#lobby small,#lobby p.intro,#lobby footer{display:none}#lobby .row{margin-top:4px}#lobby section{margin:auto 0}}
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/three.module.js",
+    "three/addons/": "./vendor/three/addons/",
+    "./airview.js": "./airview.js?hd=3",
+    "./atlas.js": "./atlas.js?hd=3",
+    "./earth.js": "./earth.js?hd=3",
+    "./libfront.js": "./libfront.js?hd=3",
+    "./photo10.js": "./photo10.js?hd=3",
+    "./skin9.js": "./skin9.js?hd=3",
+    "./sun8.js": "./sun8.js?hd=3",
+    "./trees.js": "./trees.js?hd=3"
+  }
+}
+</script>
+</head>
+<body>
+<main id="lobby">
+  <header>
+    <div class="brand"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M20 1q2 0 2.5 4l.5 7 16 9v3l-16-5-1 9 5 3v2l-7-1-7 1v-2l5-3-1-9-16 5v-3l16-9 .5-7Q18 1 20 1Z"/></svg>CU-11 <span> / CAMPUS FLIGHT</span></div>
+    <a href="./fly.html">轻量驾驶 ↗</a>
+  </header>
+  <section>
+    <small>CUHK　/　3D SURVEY　·　V11</small>
+    <h1>飞越中大</h1>
+    <p class="intro">沿百万大道起飞，穿过九所书院，远眺吐露港。</p>
+    <label><input id="start4k" type="checkbox" checked><strong>4K 画质</strong><span id="qualityHint"></span></label>
+    <div class="row">
+      <button id="deploy">开始飞行 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></button>
+      <button id="inspectStart">校园近景</button>
+      <button id="sound" hidden aria-label="切换声音"></button>
+    </div>
+    <p id="status" role="status">原版三维场景 · 需要 WebGL 2。近处模型会随飞行逐步载入。</p>
+    <div id="recovery" hidden>
+      <a href="./hd.html#smooth">用原版流畅画质重试</a>
+      <a href="./hd.html">重新载入</a>
+    </div>
+    <noscript>请开启 JavaScript 后重新载入。</noscript>
+  </section>
+  <footer>
+    <span>© 香港特别行政区政府地政总署　·　非官方模拟项目</span>
+    <a href="./index.html?hd=1&amp;full=1">完整桌面版 · 全量下载 ↗</a>
+  </footer>
+</main>
+<script type="module" src="./hd-launch.js" onerror="document.getElementById('status').textContent='启动程序未能载入，请检查网络。';document.getElementById('recovery').hidden=false"></script>
+</body>
+</html>

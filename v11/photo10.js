@@ -1,20 +1,50 @@
 import * as T from 'three';
-const files = new Map(), loads = [];
-export function sitePhoto(name){
-  if(files.has(name))return files.get(name);
-  const data=document.getElementById('photo-'+name), im=new Image();
-  const tex=new T.Texture(im);tex.userData.originalSize=new T.Vector2(1,1);
-  tex.colorSpace=T.SRGBColorSpace;
-  tex.name=name;tex.anisotropy=16;
-  tex.magFilter=T.LinearFilter;
-  tex.minFilter=T.LinearMipmapLinearFilter;
-  im.src=data?'data:image/jpeg;base64,'+data.textContent:'./photos/'+name;
-  if(data)data.remove();
-  loads.push(im.decode().then(()=>{tex.userData.originalSize.set(im.naturalWidth,im.naturalHeight);tex.needsUpdate=true;}));
-  files.set(name,tex);
+import { streaming, prepareMaterials } from './hd-files.js';
+const files = new Map();
+// Limit simultaneous full-resolution decodes. The largest photo alone is
+// 64 megapixels, even though only a small region is used by the GPU.
+const lanes = [Promise.resolve(), Promise.resolve()];
+async function decodePhoto(tex, name, crop) {
+  const im = tex.image;
+  const plate=streaming ? (await prepareMaterials())(name) : null;
+  const url = plate ? URL.createObjectURL(plate.blob) : globalThis.campusAssets
+    ? URL.createObjectURL(await campusAssets.read('photos/' + name))
+    : './photos/' + name;
+  try {
+    im.src = url;
+    await im.decode();
+    if (crop && !plate) {
+      const [x, y, w, h] = crop;
+      const region = document.createElement('canvas');
+      region.width = w;
+      region.height = h;
+      region.getContext('2d', { alpha: false }).drawImage(im, x, y, w, h, 0, 0, w, h);
+      tex.image = region;
+    }
+    if (plate?.detail) tex.userData.detail=plate.detail;
+    tex.userData.originalSize.set(plate?.width ?? tex.image.width, plate?.height ?? tex.image.height);
+    tex.needsUpdate = true;
+  } catch (error) {
+    throw Error('建筑照片加载失败 · ' + name, { cause: error });
+  } finally {
+    if (url.startsWith('blob:')) URL.revokeObjectURL(url);
+  }
+}
+export function sitePhoto(name, crop) {
+  if (files.has(name)) return files.get(name);
+  const tex = new T.Texture(new Image());
+  tex.userData.originalSize = new T.Vector2(1, 1);
+  tex.colorSpace = T.SRGBColorSpace;
+  tex.name = name;
+  tex.anisotropy = 16;
+  tex.magFilter = T.LinearFilter;
+  tex.minFilter = T.LinearMipmapLinearFilter;
+  const lane = files.size % lanes.length;
+  lanes[lane] = lanes[lane].then(() => decodePhoto(tex, name, crop));
+  files.set(name, tex);
   return tex;
 }
-export function photosReady(){return Promise.all(loads)}
+export function photosReady() { return Promise.all(lanes); }
 // Project the image plane onto each side of a building using homogeneous
 // coordinates. Dividing AFTER interpolation keeps lines straight through
 // the shared diagonal even for strongly converging source photographs.
