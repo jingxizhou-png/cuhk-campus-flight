@@ -19,21 +19,43 @@ export async function survey(progress) {
   }
   async function load(i, attempt) {
     const p = parts[i];
-    update(i, 0);
-    const res = await fetch('./map/' + p.name, {
-      cache: attempt ? 'reload' : 'default',
-      signal: AbortSignal.timeout?.(180000)
-    });
-    if (!res.ok) throw Error('Map part ' + p.name + ' HTTP ' + res.status);
-    const reader = res.body.getReader();
+    // Slow connections can take several minutes per part. Only time out
+    // stalled reads, then resume from the last received byte if possible.
+    const controller = new AbortController();
+    let timer;
+    function arm() {
+      clearTimeout(timer);
+      timer = setTimeout(() => controller.abort(), 90000);
+    }
+    let used = loaded[i] === p.size ? 0 : loaded[i];
     const part = buffer.subarray(p.start, p.start + p.size);
-    let used = 0;
-    while (true) {
-      const {value, done} = await reader.read();
-      if (done) break;
-      part.set(value, used);
-      used += value.length;
-      update(i, used);
+    arm();
+    try {
+      const res = await fetch('./map/' + p.name, {
+        cache: attempt ? 'reload' : 'default',
+        headers: used ? { Range: 'bytes=' + used + '-' } : {},
+        signal: controller.signal
+      });
+      if (!res.ok) throw Error('Map part ' + p.name + ' HTTP ' + res.status);
+      if (res.status === 206) {
+        if (!res.headers.get('Content-Range')?.startsWith('bytes ' + used + '-')) {
+          update(i, 0);
+          throw Error('Invalid map byte range');
+        }
+      } else {
+        used = 0;
+      }
+      const reader = res.body.getReader();
+      while (true) {
+        arm();
+        const {value, done} = await reader.read();
+        if (done) break;
+        part.set(value, used);
+        used += value.length;
+        update(i, used);
+      }
+    } finally {
+      clearTimeout(timer);
     }
     if (used !== p.size) throw Error('Incomplete map data');
     if (globalThis.crypto?.subtle) {
