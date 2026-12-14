@@ -4,15 +4,9 @@ export const surfaceNames = ['sky0','sky1','sky2'];
 export const stoneMaps = Object.fromEntries(surfaceNames.map((n) => ['u9' + n, { value: null }]));
 let ready;
 async function readMap(name) {
-  const embedded = document.getElementById('skin-' + name);
   let blob;
-  if (embedded) {
-    const s = embedded.textContent;
-    const bytes = Uint8Array.fromBase64
-      ? Uint8Array.fromBase64(s)
-      : Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
-    blob = new Blob([bytes], { type: 'image/jpeg' });
-    embedded.remove();
+  if (globalThis.campusAssets) {
+    blob = await campusAssets.read('mats/' + name + '.jpg');
   } else {
     const response = await fetch('./mats/' + name + '.jpg');
     if (!response.ok) throw new Error(name + ' material missing');
